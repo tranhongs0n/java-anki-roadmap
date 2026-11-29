@@ -11,7 +11,7 @@
    "type": "basic",
    "front": "Does the JVM have a <code>byte</code> add instruction?",
    "back": "No — <code>iadd</code> adds the values after promotion to <code>int</code>",
-   "extra": "JVMS Table 2.11.1-A leaves the <code>byte</code> and <code>short</code> columns blank for add, subtract and multiply; only <code>iadd</code>, <code>ladd</code>, <code>fadd</code> and <code>dadd</code> exist. <code>javap -c</code> on a byte-argument method shows <code>iload</code>, <code>iload</code>, <code>iadd</code>.",
+   "extra": "Both operands arrive on the operand stack as <code>int</code> and a single <code>iadd</code> adds them; there is no <code>badd</code> or <code>sadd</code>. <code>javap -c</code> on a byte-argument method shows <code>iload</code>, <code>iload</code>, <code>iadd</code>.",
    "tags": [
     "type::gotcha"
    ],
@@ -21,7 +21,7 @@
    "type": "basic",
    "front": "Why does the JVM lack dedicated <code>byte</code> and <code>short</code> arithmetic instructions?",
    "back": "One-byte opcodes leave no room for every typed operation, so the set is deliberately non-orthogonal",
-   "extra": "JVMS §2.11.1 explains that encoding types into one-byte opcodes places pressure on the instruction set. Rather than a form of every instruction for every type, small integer values are handled as computational <code>int</code>, with conversion instructions where needed.",
+   "extra": "The choice lives in the instruction set, not in the host CPU: the JVM specification describes an abstract machine, so every implementation handles byte and short arithmetic through int opcodes. Conversion instructions bridge the unsupported types.",
    "tags": [
     "type::rule"
    ],
