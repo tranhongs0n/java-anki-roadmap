@@ -72,16 +72,6 @@
    "example": "<pre>byte b = -1;\nint i = b;   // -1, not 255: widening sign-extends</pre>"
   },
   {
-   "type": "cloze",
-   "text": "<code>&gt;&gt;</code> is an {{c1::arithmetic}} shift that copies the sign bit; <code>&gt;&gt;&gt;</code> is a {{c2::logical}} shift that fills with zeros.",
-   "extra": "So <code>-8 &gt;&gt; 1</code> is −4, while <code>-8 &gt;&gt;&gt; 1</code> is 2147483644 — the second one treats the value as unsigned.",
-   "source": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html",
-   "tags": [
-    "type::syntax"
-   ],
-   "example": "<pre>int x = -8;\nSystem.out.println(x >> 1);    // -4: the sign bit is copied in\nSystem.out.println(x >>> 1);   // 2147483644: zeros are shifted in</pre>"
-  },
-  {
    "type": "basic",
    "front": "Why is <code>Integer.MAX_VALUE + 1</code> equal to <code>Integer.MIN_VALUE</code>?",
    "back": "<b>Two's complement wraparound</b> — Java integer arithmetic overflows silently",

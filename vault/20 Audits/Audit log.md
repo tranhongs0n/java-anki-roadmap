@@ -155,3 +155,8 @@ Front dùng "yields" nên gợi nhớ đáp án "yield" (spoiler), và trùng fa
 ### 2026-11-29 — thẻ 1795760548021 (jv-70-3e4310545b)
 
 Danh sách 5 công dụng của dấu hai chấm: ternary (`jv-0001-925944fa9f`), enhanced for (`jv-0001-b88c9c74a5`), labelled break/continue (`jv-70-f397328846`, `jv-3004-8f8a45a318`), switch label (nhiều thẻ switch) và method reference `::` (`jv-0005-43c66ef425`) đều đã có thẻ riêng. Chỉ "assert cond : expr" chưa có — đã tách thành `jv-0001-84c2b67dc1` (JLS 14.10, kiểm chứng bằng java -ea) rồi xóa thẻ danh sách.
+
+
+### 2026-11-29 — thẻ 1795740938961/2 (jv-0001-c17dfee507)
+
+Cloze này đã sinh sẵn 2 card (c1 arithmetic, c2 logical), nhưng cả hai fact và ví dụ -8 >> 1 = -4, -8 >>> 1 = 2147483644 đều có ở `jv-0001-91e1a191ec` (3 reviews, source dev.java). `jv-3003-6450a4b8f0` cũng so sánh trực tiếp. Đã xóa note trùng (ord0 có 2 reviews, ord1 có 0) thay vì tách tiếp.
