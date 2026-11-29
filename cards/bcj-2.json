@@ -235,18 +235,6 @@
   },
   {
    "type": "basic",
-   "front": "What are the five uses of the colon in Java?",
-   "back": "<ul><li><b>Ternary</b> — <code>cond ? a : b</code></li><li><b>Enhanced for</b> — <code>for (T x : xs)</code></li><li><b>Label</b> — <code>outer:</code> before the loop it names</li><li><b>switch label</b> — <code>case 1:</code> and <code>default:</code></li><li><b>Assertion detail</b> — <code>assert x &gt; 0 : \"msg\"</code></li></ul>",
-   "extra": "Each form joins two things: <code>?:</code> separates the true and false branches; the enhanced for joins the loop variable and the Iterable; a label names the statement after it and is the target of <code>break label;</code>; a <code>case</code> or <code>default</code> label ends with a colon; and <code>assert</code> separates the boolean test from the message passed to <code>AssertionError</code>. Note that <code>::</code> is not a scope-resolution operator in Java — it is the method-reference operator.",
-   "source": "baeldung.com — java-colon",
-   "tags": [
-    "type::catalogue"
-   ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
-   "example": "<pre>int x = 0; int[] xs = {1, 2};\nouter: for (int v : xs) { if (v == 2) break outer; }\nint t = x > 0 ? 1 : 2;\nswitch (t) { case 1: break; default: break; }\nassert x >= 0 : \"msg\";</pre>"
-  },
-  {
-   "type": "basic",
    "front": "What makes a variable name illegal for a lambda parameter you do not use?",
    "back": "Nothing — Java 21+ allows <code>_</code> as an <b>unnamed variable</b>",
    "extra": "It documents intent: <code>catch (Exception _)</code> says \"not used\". Unnamed patterns extend this to record deconstruction.",

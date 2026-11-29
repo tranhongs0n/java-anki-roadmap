@@ -1,0 +1,21 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+ "source": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.10",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::basic-syntax"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "What does the colon supply in <code>assert cond : expr</code>?",
+   "back": "The <b>detail message</b> of the <code>AssertionError</code> when the test fails",
+   "extra": "JLS 14.10 says that when the test is false, the expression after the colon is evaluated and its value becomes the <code>AssertionError</code>'s detail message; without a second expression the error carries no detail message. Verified with <code>java -ea</code>: a failed <code>assert x &gt; 0 : \"x must be positive\"</code> prints <code>AssertionError: x must be positive</code>.",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>class Ex {\n    static void check(int x) {\n        assert x > 0 : \"x must be positive\";\n    }\n}\n// java -ea Ex  ->  AssertionError: x must be positive</pre>"
+  }
+ ]
+}
