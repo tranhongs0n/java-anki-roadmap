@@ -171,3 +171,8 @@ Thẻ gộp 3 escape (
 ### 2026-11-29 — thẻ 1795746762348 (jv-4009-f551ab2569)
 
 Front có prefix "Effective Java Item 68" — số item của sách không phải là kiến thức cần nhớ, và Source field đã có citation. Back lại là danh sách 3 ví dụ (getX/isX/MAX_SIZE) đã có thẻ riêng (`jv-0001-2ada645111`, `jv-0001-348f599258`, `jv-0001-6d66616b8d`). Đã thay bằng `jv-0001-35a4934ccc`: "Why follow Java naming conventions?" với Back là một câu lý do, nguồn Oracle Code Conventions §9. Thẻ cũ có 2 reviews; thẻ mới bắt đầu từ 0.
+
+
+### 2026-11-29 — bài bit masking
+
+Giữ thẻ đọc bit `jv-70-375459ceed`. Thay thẻ gộp `jv-70-ba5df2c082` (Back là danh sách, Extra nhét cả 4 công thức) bằng 5 thẻ atomic: set `jv-0001-ad5c659ba9`, clear `jv-0001-423d0d3ff1`, toggle `jv-0001-8a3323ff33`, trích kênh đỏ ARGB `jv-0001-dc325e7fdb`, và lý do gói flag `jv-0001-fab30be218`. Mọi công thức đã chạy javac; EnumSet/BitSet giữ nguyên (đã có thẻ riêng).

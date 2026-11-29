@@ -331,18 +331,6 @@
   },
   {
    "type": "basic",
-   "front": "What is bit masking used for?",
-   "back": "Isolating, setting or clearing specific bits with AND, OR and XOR against a mask",
-   "extra": "<code>n | (1 &lt;&lt; k)</code> sets bit k, <code>n &amp; ~(1 &lt;&lt; k)</code> clears it, <code>(n &gt;&gt; k) &amp; 1</code> reads it.",
-   "source": "baeldung.com — java-bitmasking",
-   "tags": [
-    "type::catalogue"
-   ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
-   "example": "<pre>int flags = 0b0000_1010;\nSystem.out.println(flags & 0b0000_0010);   // isolate bit 1 -> 2\nSystem.out.println(flags | 0b0000_0101);   // set bits -> 15\nSystem.out.println(flags ^ 0b0000_1010);   // toggle bits -> 0</pre>"
-  },
-  {
-   "type": "basic",
    "front": "What must <code>compareTo</code> return?",
    "back": "A negative, zero or positive int — only the <b>sign</b> is specified, never the magnitude",
    "extra": "Returning a difference can overflow: <code>a - b</code> on large ints gives the wrong sign. Use <code>Integer.compare</code>.",

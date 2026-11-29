@@ -1,0 +1,65 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::03 Data Types",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::data-types"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "How do you set bit k of an integer to 1 without changing other bits?",
+   "back": "<code>n | (1 << k)</code>",
+   "extra": "The shifted 1 is a mask with only bit k set. OR forces that bit to 1 and leaves every other bit untouched, because OR with 0 keeps the original value.",
+   "source": "https://baeldung.com/java-integer-specify-single-multiple-bits",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int n = 0b1010;\nn |= (1 << 2);   // 0b1110: bit 2 forced to 1</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How do you clear bit k of an integer to 0 without changing other bits?",
+   "back": "<code>n & ~(1 << k)</code>",
+   "extra": "Inverting the shifted 1 gives a mask that is 0 only at bit k. AND with that mask forces bit k to 0 and keeps the other bits, since AND with 1 preserves them.",
+   "source": "https://www.geeksforgeeks.org/dsa/all-about-bit-manipulation/",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int n = 0b1110;\nn &= ~(1 << 2);   // 0b1010: bit 2 forced to 0</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How do you flip bit k of an integer?",
+   "back": "<code>n ^ (1 << k)</code>",
+   "extra": "XOR with 1 flips a bit: 0 becomes 1 and 1 becomes 0; XOR with 0 leaves a bit alone. The shifted 1 therefore flips only bit k.",
+   "source": "https://baeldung.com/java-flip-bits-number",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int n = 0b1010;\nn ^= (1 << 2);   // 0b1110\nn ^= (1 << 2);   // 0b1010 again</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How do you extract the red channel from a 32-bit ARGB int?",
+   "back": "<code>(argb >> 16) & 0xFF</code>",
+   "extra": "Bits 16-23 hold red, so shifting right by 16 brings that byte into the low 8 bits. AND with 0xFF keeps those 8 bits and discards alpha and the lower channels.",
+   "source": "https://baeldung.com/java-rgb-color-representation",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int argb = (255 << 24) | (100 << 16) | (150 << 8) | 200;\nint red = (argb >> 16) & 0xFF;  // 100</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why store several booleans as bits in one integer?",
+   "back": "Each bit can hold one true/false value, so one int stores up to 32 flags",
+   "extra": "Bit 0 can mean read, bit 1 write and bit 2 delete. Testing, setting and clearing one flag is a single bitwise operation, and all the flags travel together in one value.",
+   "source": "https://baeldung.com/java-bitmasking",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>final int READ = 1, WRITE = 2, DELETE = 4;\nint perms = READ | WRITE;                // 0b011\nboolean canWrite = (perms & WRITE) != 0; // true</pre>"
+  }
+ ]
+}
