@@ -124,3 +124,11 @@ Hành động: xoá note khỏi Anki, xoá entry khỏi `cards/devjava-CHUNK-0.j
 
 - Các deck `40 Effective Java` và nhiều deck video/Baeldung đều là deck cũ nhưng có merge_into sống nên fill_examples.py push bình thường; không tạo deck rác.
 - `jv-60-9affc59d7f` trước đây ghi "added or reordered members" là binary compatible — đã thu hẹp lại.
+
+### Subagents wave 13/14 (2026-11-28–29) — review
+
+Đã sửa 4 chỗ: race condition là truy cập shared state không đồng bộ (critical section là cách sửa), class unload cần loader + Class object + mọi instance đều unreachable, Task/Service chạy off UI thread (Service tự quản executor), và Stack kế thừa Vector nhưng một số method như empty() không tự synchronized.
+
+- `jv-70-bd03775622` (nested monitor lockout) — Back nói "no circular dependency to break by ordering" nhưng ví dụ subagent lại là circular wait (T1 giữ a chờ b, T2 giữ b chờ a). Chờ review kỹ trước khi sửa.
+- `jv-70-1a51194cab` đã sửa; `jv-70-0c0135e242` đã sửa.
+- Các snippet JavaFX/Jackson/Gson/module-info dùng skip_javac vì thiếu jar/module — đúng ngoại lệ.
