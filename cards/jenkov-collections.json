@@ -56,7 +56,7 @@
   {
    "type": "basic",
    "front": "Why is <code>java.util.Stack</code> considered legacy?",
-   "back": "It extends <code>Vector</code>, so every method is synchronized, and it exposes index-based access that breaks the stack abstraction",
+   "back": "It extends <code>Vector</code>, whose methods are synchronized (some Stack methods such as <code>empty()</code> merely call them), and it exposes index-based access that breaks the stack abstraction",
    "extra": "Use <code>Deque</code> (<code>ArrayDeque</code>) with <code>push</code>/<code>pop</code>/<code>peek</code> instead.",
    "source": "jenkov.com — Java Collections / Generics tutorial",
    "tags": [

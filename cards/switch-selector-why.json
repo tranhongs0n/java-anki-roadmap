@@ -1,0 +1,56 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+ "source": "https://dev.java/learn/language/constructs/basics/switch-statement/",
+ "tags": [
+  "roadmap::java",
+  "devjava",
+  "sec::01-foundations",
+  "topic::basic-syntax"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "Why can't a <code>boolean</code> selector be used in a standard <code>switch</code>?",
+   "back": "Switch matches one value against distinct case constants; a boolean is a two-way condition",
+   "extra": "JLS 14.11 permits char, byte, short and int primitives as selectors (plus reference types), and dev.java says a switch tests a single integer, enum or String - it does not support boolean labels. Use if/else for a true/false test. A later preview (JEP 532) adds case true and case false, but that is not standard Java 21.",
+   "source": "https://dev.java/learn/language/constructs/basics/switch-statement/",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>class Ex {\n    void m(boolean ready) {\n        if (ready) { } else { }   // use if/else for a true/false test\n        // switch (ready) { }     // error: selector type boolean is not allowed\n    }\n}</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why is a <code>long</code> selector rejected by a standard <code>switch</code>?",
+   "back": "byte/short/char widen to int losslessly; long to int is a narrowing cast that can overflow",
+   "extra": "Standard switch compares integral case constants at int width, and JLS 14.11 lists only char, byte, short and int as primitive selectors. 4_000_000_000L cannot fit in an int and becomes -294967296 if cast, so silently narrowing the selector could match the wrong case. JEP 532's preview allows long selectors by requiring long case constants instead of casting.",
+   "source": "https://openjdk.org/jeps/532",
+   "tags": [
+    "type::gotcha"
+   ],
+   "example": "<pre>class Ex {\n    void m() {\n        long big = 4_000_000_000L;\n        // switch (big) { }             // error: selector type long is not allowed\n        System.out.println((int) big); // -294967296: why a cast would lie\n    }\n}</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why can't <code>float</code> or <code>double</code> be a standard <code>switch</code> selector?",
+   "back": "Casting either to int truncates the fraction and can overflow, so case labels could match the wrong value",
+   "extra": "JLS 14.11 restricts primitive selectors to char, byte, short and int; no floating-point value converts to that set without loss. (int) 1.9 is 1, so a switch would silently treat 1.9 as case 1. JEP 532's preview admits float and double only with same-type case constants such as 0f, precisely to avoid lossy conversions.",
+   "source": "https://openjdk.org/jeps/532",
+   "tags": [
+    "type::gotcha"
+   ],
+   "example": "<pre>class Ex {\n    void m() {\n        // switch (1.9) { }   // error: selector type double is not allowed\n        System.out.println((int) 1.9);  // 1 - the fraction is lost\n    }\n}</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why do <code>byte</code>, <code>short</code> and <code>char</code> work as <code>switch</code> selectors?",
+   "back": "Each widens to int without losing any value, so case labels can be compared at int width",
+   "extra": "JLS 14.11 lists char, byte, short and int as the permitted primitive selector types. A byte, short or char selector is promoted to int before the match, which is lossless; the rejected types - long, float and double - would need a narrowing cast instead.",
+   "source": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.11",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>class Ex {\n    void m() {\n        byte b = 2;\n        switch (b) { case 2: break; }  // b widens to int 2 and matches\n    }\n}</pre>"
+  }
+ ]
+}

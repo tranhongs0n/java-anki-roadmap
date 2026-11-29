@@ -152,7 +152,7 @@
   {
    "type": "basic",
    "front": "When can a loaded class be unloaded?",
-   "back": "When its defining class loader becomes unreachable and is collected",
+   "back": "When its defining loader, the <code>Class</code> object and every instance are all unreachable and collected",
    "extra": "Classes from the bootstrap loader are never unloaded, so in a normal application class unloading effectively does not happen.",
    "source": "cesarsotovalero.net — The Execution Lifecycle of a Java Application",
    "tags": [

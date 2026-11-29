@@ -32,7 +32,7 @@
   {
    "type": "basic",
    "front": "What is a race condition?",
-   "back": "The result depends on the <b>timing</b> of thread interleavings inside a critical section",
+   "back": "The result depends on the timing of thread interleavings over shared unsynchronized state — a critical section is the usual <i>fix</i>, not the cause",
    "extra": "Same input, different output, depending on scheduling. It may pass a thousand runs and fail in production.",
    "source": "jenkov.com — Java Concurrency tutorial",
    "tags": [

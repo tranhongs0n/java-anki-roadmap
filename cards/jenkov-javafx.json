@@ -164,7 +164,7 @@
   {
    "type": "basic",
    "front": "How do you run work in the background in JavaFX?",
-   "back": "A <code>Task</code> or <code>Service</code> on an <code>ExecutorService</code>, updating the UI from its handlers",
+   "back": "A <code>Task</code> or <code>Service</code> runs work off the UI thread — a Task may be submitted to an <code>ExecutorService</code>, a Service manages its own — while UI updates happen in handlers",
    "extra": "<code>Task</code> exposes <code>updateProgress</code>/<code>updateMessage</code>, which are safe to call from the worker thread.",
    "source": "jenkov.com — JavaFX tutorial",
    "tags": [
