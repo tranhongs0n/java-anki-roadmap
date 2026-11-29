@@ -582,16 +582,6 @@
    "cards": [
     {
      "type": "basic",
-     "front": "Which primitive selector types does a <code>switch</code> <b>not</b> accept?",
-     "back": "<code>boolean</code>, <code>long</code>, <code>float</code> and <code>double</code>",
-     "extra": "The accepted primitives are <code>byte</code>, <code>short</code>, <code>char</code> and <code>int</code>. Wrapper types, enums and <code>String</code> are also accepted.",
-     "tags": [
-      "type::rule"
-     ],
-     "example": "<pre>switch (2) { case 1: break; }   // int selector: fine\n// switch (7L)   { }            // error: long is not a selector type\n// switch (1.5)  { }            // error: double is not a selector type</pre>"
-    },
-    {
-     "type": "basic",
      "front": "Name the selector types a <code>switch</code> <b>does</b> accept.",
      "back": "<code>int</code>, <code>char</code> and their wrappers, plus enums and <code>String</code>",
      "extra": "The wrappers are <code>Character</code>, <code>Byte</code>, <code>Short</code> and <code>Integer</code>. <code>String</code> selectors are allowed since Java SE 7.",
