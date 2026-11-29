@@ -140,7 +140,7 @@
   {
    "type": "basic",
    "front": "Why are <code>Dictionary</code>, <code>Hashtable</code> and <code>Vector</code> legacy?",
-   "back": "They predate the collections framework, are fully synchronized, and expose old-style APIs",
+   "back": "They predate the collections framework and expose old-style APIs; <code>Hashtable</code> and <code>Vector</code> are synchronized, but <code>Dictionary</code> is an abstract base with unsynchronized methods",
    "extra": "Use HashMap, ArrayList and the concurrent collections instead; Iteration over Vector/Hashtable is not fail-fast in the modern sense.",
    "source": "tutorialspoint.com — Java Tutorial",
    "tags": [

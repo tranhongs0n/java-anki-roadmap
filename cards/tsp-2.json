@@ -200,7 +200,7 @@
   {
    "type": "basic",
    "front": "What is the difference between interrupt and stop?",
-   "back": "<code>interrupt()</code> is <b>cooperative</b> — it sets a flag or throws <code>InterruptedException</code>; <code>stop()</code> was removed as unsafe",
+   "back": "<code>interrupt()</code> is cooperative — it sets a flag or throws <code>InterruptedException</code>; <code>stop()</code> is deprecated for removal and throws <code>UnsupportedOperationException</code> on JDK 21",
    "extra": "Code must check the flag or handle the exception. An interrupt does not by itself kill a running thread.",
    "source": "tutorialspoint.com — Java Tutorial",
    "tags": [
