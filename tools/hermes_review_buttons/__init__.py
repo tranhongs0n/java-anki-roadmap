@@ -36,6 +36,7 @@ def config() -> dict:
     cfg.setdefault("audit_label", "Audit / fix")
     cfg.setdefault("flag_explain", 1)
     cfg.setdefault("flag_audit", 2)
+    cfg.setdefault("auto_sync", True)
     return cfg
 
 
@@ -130,12 +131,32 @@ def build_payload(action: str, card) -> dict:
     }
 
 
-def report(text: str) -> None:
+def sync_now() -> None:
+    """Pull the cards Hermes just pushed on Windows into this collection."""
+    def run():
+        try:
+            if hasattr(mw, "unifiedSync"):
+                mw.unifiedSync()
+            elif hasattr(mw, "onSync"):
+                mw.onSync()
+            else:
+                status("Hermes: tap Sync on the iPad to get new cards")
+        except Exception as exc:
+            status("Hermes sync failed: %s" % exc)
+    try:
+        mw.taskman.run_on_main(run)
+    except Exception:
+        QTimer.singleShot(0, run)
+
+
+def report(text: str, then_sync: bool = False) -> None:
     def show():
         try:
             QMessageBox.information(mw, "Hermes", text[:4000])
         except Exception:
             tooltip(text[:200])
+        if then_sync:
+            sync_now()
     try:
         mw.taskman.run_on_main(show)
     except Exception:
@@ -215,7 +236,7 @@ def send(action: str, card) -> None:
     answer = result.get("answer") or result.get("error") or "(no answer)"
     if not result.get("ok", False):
         answer = "Hermes reported a problem:\n" + answer
-    report(answer)
+    report(answer, then_sync=bool(result.get("ok")) and bool(cfg.get("auto_sync", True)))
 
 
 def on_js_message(handled, message, context):

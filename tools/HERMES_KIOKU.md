@@ -56,7 +56,9 @@ local network.
      card itself is untouched.
    - **Audit / fix**: six-gate grade and duplicate sweep. Mechanical defects are
      fixed in the repo; deletions and Front rewrites wait for your approval.
-4. After a run, tap Sync in Kioku to receive any new cards.
+4. After a successful run the add-on calls Kioku's sync automatically, so new
+   cards arrive without a manual tap. Set `auto_sync` to false in the add-on
+   config if you prefer to sync yourself.
 
 ## Operating rules
 

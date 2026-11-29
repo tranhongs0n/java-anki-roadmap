@@ -3,5 +3,6 @@
   "secret": "__SECRET__",
   "timeout_seconds": 900,
   "explain_label": "Explain + cards",
-  "audit_label": "Audit / fix"
+  "audit_label": "Audit / fix",
+  "auto_sync": true
 }
