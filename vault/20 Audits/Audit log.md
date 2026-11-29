@@ -145,3 +145,8 @@ Chờ quyết định riêng (không chặn việc example): `jv-70-9ab149d23e` 
 ### 2026-11-29 — thẻ 1795706077247 (jv-0001-0437911091)
 
 Front dùng "yields" nên gợi nhớ đáp án "yield" (spoiler), và trùng fact với `jv-0001-ab281d2c60` (reps 5; Front dùng "produces", Extra nêu đúng: `break` targets switch statement, `yield` targets switch expression). Đã xóa note và entry repo; ledger không có key cũ. `jv-70-d37b3fd2f3` (reps 0, nguồn dạng label) cũng cùng fact — chờ quyết định riêng.
+
+
+### 2026-11-29 — thẻ 1795706077234 (jv-0001-8f3603cc56)
+
+Đã xóa sau khi tách: primitive selector types nằm ở `jv-0001-ea9a381094` + ba thẻ giải thích loại bị từ chối; wrapper/String/enum selector nằm ở `jv-0001-fb0ec25669`, `jv-0005-182333f073`, `jv-0001-9cbd22b23e`. Fact còn thiếu duy nhất ("String selectors từ Java SE 7") đã tách thành `jv-0001-726dd18ce4` trước khi xóa.

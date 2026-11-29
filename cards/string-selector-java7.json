@@ -1,0 +1,21 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+ "source": "https://dev.java/learn/language/constructs/basics/switch-statement/",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::basic-syntax"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "Since which Java release can a <code>String</code> be a <code>switch</code> selector?",
+   "back": "<b>Java SE 7</b>",
+   "extra": "Before Java SE 7 the compiler rejects a String selector outright; from SE 7 onward <code>switch (s)</code> is legal. The boundary only matters when maintaining code that targets older releases, not when writing new code.",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>class Ex {\n    static void m(String day) {\n        switch (day) {   // legal from Java SE 7 onward\n            case \"MON\": break;  // earlier releases: compile error\n        }\n    }\n}</pre>"
+  }
+ ]
+}

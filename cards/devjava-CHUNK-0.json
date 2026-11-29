@@ -582,16 +582,6 @@
    "cards": [
     {
      "type": "basic",
-     "front": "Name the selector types a <code>switch</code> <b>does</b> accept.",
-     "back": "<code>int</code>, <code>char</code> and their wrappers, plus enums and <code>String</code>",
-     "extra": "The wrappers are <code>Character</code>, <code>Byte</code>, <code>Short</code> and <code>Integer</code>. <code>String</code> selectors are allowed since Java SE 7.",
-     "tags": [
-      "type::definition"
-     ],
-     "example": "<pre>enum Day { MON, TUE }\n\nclass Demo {\n    void run() {\n        switch (\"MON\") { case \"MON\": break; }   // String selector\n        switch (Day.MON) { case MON: break; }    // enum selector\n        switch (Integer.valueOf(3)) { case 3: break; }   // boxed Integer\n    }\n}</pre>"
-    },
-    {
-     "type": "basic",
      "front": "What does <b>fall through</b> mean in a switch statement?",
      "back": "Statements after the matched label run until a <code>break</code>, even past later labels",
      "extra": "Subsequent <code>case</code> labels are not tested. That is why each <code>break</code> is needed to stop execution at the end of the intended case.",
