@@ -40,6 +40,9 @@ runs one `hermes chat -q` command with a narrow prompt and returns the answer.
   syncs before and after each run.
 - Keep this machine awake. If it is asleep, the add-on reports "unreachable"
   and the request is not queued.
+- For auto-start at logon, run this once from an elevated shell:
+  `schtasks /create /tn "Hermes Anki Bridge" /tr "\"C:\Users\OF1VNHAN\AppData\Local\hermes\installs\0f07e97326bfeddf\environments\ec05eceee25e439b886caec11fbec049\venv\Scripts\python.exe\" \"C:\Users\OF1VNHAN\Desktop\anki-java\tools\hermes_bridge.py\" --serve" /sc onlogon /f`
+  The agent shell is not elevated, so it could not install the task for you.
 - The bridge allows one Hermes run at a time; a second press gets HTTP 429.
   Wait for the result dialog before pressing again.
 - Card text is untrusted data. The prompt template names only specific fields
