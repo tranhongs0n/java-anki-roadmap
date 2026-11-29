@@ -47,6 +47,10 @@ local network.
 1. Copy `hermes_review_buttons.ankiaddon` to the iPad (Files, AirDrop, iCloud).
 2. Kioku -> Tools -> Add-ons -> Install from file... -> select it -> restart Kioku.
 3. While reviewing, the two buttons sit in the top-right of the card.
+   If Kioku says "invalid addon manifest", the package you copied was built
+   before `manifest.json` was added; rebuild with `python tools\build_addon.py`
+   and reinstall. Anki requires `manifest.json` at the zip root with at least
+   `package` and `name` — `meta.json` alone is not enough.
    - **Explain + cards**: Vietnamese explanation in the vault, 2-5 new atomic
      English cards, deduped against the tree, pushed and committed. The flagged
      card itself is untouched.

@@ -25,7 +25,7 @@ rendered = (template
 (SOURCE / "config.json").write_text(rendered, encoding="utf-8")
 
 with zipfile.ZipFile(OUTPUT, "w", zipfile.ZIP_DEFLATED) as zf:
-    for name in ("__init__.py", "meta.json", "config.json"):
+    for name in ("__init__.py", "manifest.json", "meta.json", "config.json"):
         zf.write(SOURCE / name, arcname=name)
 
 print("wrote", OUTPUT)
