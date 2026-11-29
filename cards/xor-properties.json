@@ -1,0 +1,87 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::03 Data Types",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::data-types"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "What does bitwise XOR return when two bits at a position are equal?",
+   "back": "<code>0</code> - different bits give <code>1</code>",
+   "extra": "Each bit position is independent: 0 ^ 0 and 1 ^ 1 produce 0, while 0 ^ 1 and 1 ^ 0 produce 1. This is the whole truth table behind every XOR trick.",
+   "source": "https://www.baeldung.com/java-xor-operator",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int a = 0 ^ 0;  // 0\nint b = 1 ^ 1;  // 0\nint c = 0 ^ 1;  // 1</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What is the value of <code>x ^ x</code>?",
+   "back": "<code>0</code>",
+   "extra": "Both operands have the same bit at every position, so every result bit is 0. Equal values cancel completely, whatever x is.",
+   "source": "https://www.baeldung.com/cs/search-unpaired-element-arrays",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int x = 5;\nint z = x ^ x;   // 0</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What is the value of <code>x ^ 0</code>?",
+   "back": "<code>x</code> - every bit is unchanged",
+   "extra": "XOR with 0 keeps a bit as it is: 0 ^ 0 is 0 and 1 ^ 0 is 1. That is why XOR scans start their accumulator at 0.",
+   "source": "https://www.baeldung.com/cs/search-unpaired-element-arrays",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int x = -7;\nint same = x ^ 0;   // -7</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What is the value of <code>(x ^ k) ^ k</code>?",
+   "back": "<code>x</code> - XORing the same key twice undoes itself",
+   "extra": "By associativity this is x ^ (k ^ k), and k ^ k is 0, so the expression collapses to x ^ 0. The key cancels without any inverse operation.",
+   "source": "https://en.wikipedia.org/wiki/XOR_cipher",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int x = 5, k = 9;\nint back = (x ^ k) ^ k;   // 5</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How do you find the one unpaired value when every other array value appears twice?",
+   "back": "XOR all elements - pairs cancel to 0 and the unpaired value survives",
+   "extra": "Start with 0 and XOR each element into the accumulator: x ^ x removes a matching pair and 0 ^ x keeps the survivor. It is one pass with no map.",
+   "source": "https://www.baeldung.com/cs/search-unpaired-element-arrays",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int[] a = {4, 3, 2, 4, 3};\nint ans = 0;\nfor (int v : a) ans ^= v;   // 2</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why can the same XOR key both encrypt and decrypt?",
+   "back": "Because <code>(data ^ key) ^ key</code> is <code>data</code>",
+   "extra": "Applying the key a second time cancels it by the involution law, so encryption and decryption are the same operation. A repeated key is simple but not a secure cipher.",
+   "source": "https://en.wikipedia.org/wiki/XOR_cipher",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int data = 7, key = 3;\nint encrypted = data ^ key;\nint decrypted = encrypted ^ key;   // 7</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How can two <code>int</code> variables be swapped without a temporary variable?",
+   "back": "<code>a ^= b; b ^= a; a ^= b;</code>",
+   "extra": "Each assignment relies on x ^ x = 0 and x ^ 0 = x: after the first line a holds the combined value, and the next two lines extract the original values. It works for integral types, not objects.",
+   "source": "https://baeldung.com/java-swap-two-variables",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>int a = 5, b = 9;\na ^= b;\nb ^= a;   // 5\na ^= b;   // 9</pre>"
+  }
+ ]
+}
