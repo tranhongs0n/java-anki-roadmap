@@ -1,0 +1,21 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+ "source": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/arrays.html",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::basic-syntax"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "Which class holds Java's standard utility methods for arrays?",
+   "back": "<code>java.util.Arrays</code>",
+   "extra": "Java SE puts the common array manipulations - copying, sorting and searching - in <code>java.util.Arrays</code>. You call them as static methods, for example <code>Arrays.sort(a)</code> or <code>Arrays.binarySearch(a, key)</code>; the class also supplies <code>copyOfRange</code> and <code>fill</code>.",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>import java.util.Arrays;\n\nclass Ex {\n    static void m() {\n        int[] a = {3, 1, 2};\n        Arrays.sort(a);                    // now {1, 2, 3}\n        int i = Arrays.binarySearch(a, 2); // 1\n    }\n}</pre>"
+  }
+ ]
+}
