@@ -1,0 +1,31 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+ "source": "https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-2.html#jvms-2.11.1",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::basic-syntax"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "Does the JVM have a <code>byte</code> add instruction?",
+   "back": "No — <code>iadd</code> adds the values after promotion to <code>int</code>",
+   "extra": "JVMS Table 2.11.1-A leaves the <code>byte</code> and <code>short</code> columns blank for add, subtract and multiply; only <code>iadd</code>, <code>ladd</code>, <code>fadd</code> and <code>dadd</code> exist. <code>javap -c</code> on a byte-argument method shows <code>iload</code>, <code>iload</code>, <code>iadd</code>.",
+   "tags": [
+    "type::gotcha"
+   ],
+   "example": "<pre>class Ex {\n    static int avg(byte a, byte b) {\n        return (a + b) / 2;   // javac emits iload, iload, iadd, idiv\n    }\n}</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why does the JVM lack dedicated <code>byte</code> and <code>short</code> arithmetic instructions?",
+   "back": "One-byte opcodes leave no room for every typed operation, so the set is deliberately non-orthogonal",
+   "extra": "JVMS §2.11.1 explains that encoding types into one-byte opcodes places pressure on the instruction set. Rather than a form of every instruction for every type, small integer values are handled as computational <code>int</code>, with conversion instructions where needed.",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>class Ex {\n    static int add(byte a, byte b) {\n        return a + b;   // one iadd, not a byte-specific opcode\n    }\n}</pre>"
+  }
+ ]
+}
