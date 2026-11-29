@@ -140,3 +140,8 @@ Hành động: xoá note khỏi Anki, xoá entry khỏi `cards/devjava-CHUNK-0.j
 34 thẻ cuối (W3Schools + static) tự viết và push qua javac gate: backlog 0, 3.640 ví dụ trong cây, audit 0 defect, 0 render failure. Commit 7295893.
 
 Chờ quyết định riêng (không chặn việc example): `jv-70-9ab149d23e` (Front hỏi sự khác biệt exception/error nhưng Back chỉ định nghĩa exception), `jv-70-fadc6acbc7` ("fully abstract class" là wording cũ trước Java 8), `jv-70-bd03775622` (nested monitor lockout vs circular wait), `jv-70-7778ca8d88` (three pattern-matching constructs), `jv-70-a6ffcbe4b4` (Period.P10D), `jv-0013-2b4b90209a` (kinit -password), và vài thẻ Extra dính từ thẻ khác.
+
+
+### 2026-11-29 — thẻ 1795706077247 (jv-0001-0437911091)
+
+Front dùng "yields" nên gợi nhớ đáp án "yield" (spoiler), và trùng fact với `jv-0001-ab281d2c60` (reps 5; Front dùng "produces", Extra nêu đúng: `break` targets switch statement, `yield` targets switch expression). Đã xóa note và entry repo; ledger không có key cũ. `jv-70-d37b3fd2f3` (reps 0, nguồn dạng label) cũng cùng fact — chờ quyết định riêng.

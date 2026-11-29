@@ -725,16 +725,6 @@
     },
     {
      "type": "basic",
-     "front": "Which statement yields the value of a switch expression from a <b>block</b> body?",
-     "back": "<code>yield</code>",
-     "extra": "<code>return</code> was rejected because it is ambiguous between leaving the method and leaving the switch expression. <code>yield</code> is a branch statement, valid in any case block.",
-     "tags": [
-      "type::syntax"
-     ],
-     "example": "<pre>int n = switch (day) {\n    case \"MON\" -> {\n        System.out.println(\"Monday\");   // error: switch rule completes without providing a value\n    }\n    default -> 0;\n};</pre>"
-    },
-    {
-     "type": "basic",
      "front": "What does a switch <b>expression</b> require that a switch statement does not?",
      "back": "<b>Exhaustiveness</b> - a matching label for every possible value",
      "extra": "A non-exhaustive statement silently does nothing. Non-exhaustive expressions are a compile-time error, which turns a hidden bug into a build failure.",
