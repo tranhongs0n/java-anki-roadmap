@@ -1,0 +1,87 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::03 Data Types",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::data-types"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "How should you construct a <code>BigDecimal</code> for money?",
+   "back": "Use <code>new BigDecimal(\"0.1\")</code> or <code>BigDecimal.valueOf(0.1)</code> - never <code>new BigDecimal(0.1)</code>",
+   "extra": "The double constructor copies the binary rounding error of 0.1 into the object, giving 0.1000000000000000055... The String constructor and valueOf both go through the decimal text, so the value is the one you wrote.",
+   "source": "https://www.baeldung.com/java-bigdecimal-biginteger",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>BigDecimal a = new BigDecimal(\"0.1\");\nBigDecimal b = BigDecimal.valueOf(0.1);\n// BigDecimal bad = new BigDecimal(0.1);  // carries the double error</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What happens when <code>BigDecimal.divide</code> has no exact result?",
+   "back": "It throws <code>ArithmeticException</code> unless you supply a scale and <code>RoundingMode</code>",
+   "extra": "Dividing 100.00 by 3 has a non-terminating decimal expansion, so the one-argument divide refuses to guess. The three-argument overload takes the scale and rounding mode and returns 33.33 here.",
+   "source": "https://www.baeldung.com/java-bigdecimal-biginteger",
+   "tags": [
+    "type::gotcha"
+   ],
+   "example": "<pre>BigDecimal hundred = new BigDecimal(\"100.00\");\nBigDecimal three = new BigDecimal(\"3\");\n// hundred.divide(three);  // ArithmeticException\nBigDecimal split = hundred.divide(three, 2, RoundingMode.HALF_UP);  // 33.33</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What does <code>RoundingMode.HALF_UP</code> do at a tie?",
+   "back": "Rounds to the nearest neighbour, and rounds up when exactly halfway",
+   "extra": "At a tie the digit dropped is 5, so 1.5 rounded to an integer becomes 2 while 1.4 becomes 1. Baeldung notes this mode is specified by US tax rules for rounding to whole dollars.",
+   "source": "https://www.baeldung.com/java-bigdecimal-biginteger",
+   "tags": [
+    "type::definition"
+   ],
+   "example": "<pre>new BigDecimal(\"1.5\").setScale(0, RoundingMode.HALF_UP);  // 2\nnew BigDecimal(\"1.4\").setScale(0, RoundingMode.HALF_UP);  // 1</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How do you add or compare <code>BigDecimal</code> values?",
+   "back": "Call methods such as <code>add()</code> and <code>compareTo()</code> - operators do not work on objects",
+   "extra": "BigDecimal does not overload +, -, * or the relational operators, and each operation returns a new object because the value is immutable. compareTo compares numeric value and ignores scale.",
+   "source": "https://www.baeldung.com/java-bigdecimal-biginteger",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>BigDecimal a = new BigDecimal(\"4.0\");\nBigDecimal b = new BigDecimal(\"2.0\");\nBigDecimal sum = a.add(b);       // 6.0\nint cmp = a.compareTo(b);        // &gt; 0</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "How can money be stored exactly in a <code>long</code>?",
+   "back": "Store the smallest currency unit - for example $10.50 as <code>1050L</code> cents",
+   "extra": "The decimal point is implicit, so all arithmetic stays in exact integers. You convert to a display amount only at the boundary; the JavaMoney FastMoney implementation uses exactly this minor-unit model.",
+   "source": "https://raw.githubusercontent.com/JavaMoney/jsr354-ri/master/moneta-core/src/main/java/org/javamoney/moneta/FastMoney.java",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>long priceCents = 1050L;   // $10.50\nlong taxCents = 200L;      // $2.00\nlong totalCents = priceCents + taxCents;   // 1250L = $12.50</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "Why choose <code>long</code> minor units over <code>BigDecimal</code>?",
+   "back": "Integer arithmetic is primitive, allocation-free and much faster than BigDecimal object operations",
+   "extra": "JavaMoney's FastMoney documents a 10-15x performance advantage over its BigDecimal-based Money, at the price of less precision. That trade only pays off in very high-volume arithmetic.",
+   "source": "https://raw.githubusercontent.com/JavaMoney/jsr354-ri/master/moneta-core/src/main/java/org/javamoney/moneta/FastMoney.java",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>long a = 10L, b = 20L;\nlong sum = a + b;   // one primitive add, no object allocated</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "When are <code>long</code> minor units not enough for money?",
+   "back": "When the scale varies - interest, tax rates or conversion need decimals beyond the fixed unit",
+   "extra": "Fixed-point long assumes every amount has the same number of decimal places. JavaMoney notes the price of the long model is less precision, so calculations that need extra digits belong in BigDecimal.",
+   "source": "https://raw.githubusercontent.com/JavaMoney/jsr354-ri/master/moneta-core/src/main/java/org/javamoney/moneta/FastMoney.java",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>long totalCents = 100L;\n// long share = totalCents / 3;  // 33, remainder lost\n// a rate or split needs BigDecimal with a RoundingMode</pre>"
+  }
+ ]
+}
