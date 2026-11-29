@@ -26,7 +26,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List<String> list = new java.util.ArrayList<>(java.util.List.of(\"b\", \"a\"));\nlist.sort(String::compareTo);   // [a, b]</pre>"
   },
   {
    "type": "basic",
@@ -37,7 +38,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>int a = 3, b = 5;\nint max = a > b ? a : b;   // 5</pre>"
   },
   {
    "type": "basic",
@@ -48,7 +50,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays"
+   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays",
+   "example": "<pre>int[][] grid = new int[3][4];\ngrid[0][1] = 5;   // row 0, column 1</pre>"
   },
   {
    "type": "basic",
@@ -59,7 +62,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>int n = -1;\nif (n < 0) throw new ArithmeticException(\"negative n\");</pre>"
   },
   {
    "type": "basic",
@@ -70,7 +74,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>java.util.List<Integer> nums = new java.util.ArrayList<>();\nnums.add(5);   // int 5 is boxed into an Integer object</pre>"
   }
  ]
 }

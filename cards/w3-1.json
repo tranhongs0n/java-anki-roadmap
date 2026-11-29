@@ -14,7 +14,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String s = \"abc\";\nString r = new StringBuilder(s).reverse().toString();   // cba</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String s = \"level\";\nboolean ok = new StringBuilder(s).reverse().toString().equals(s);   // true</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int n = 97;\nboolean prime = true;\nfor (int d = 2; d * d <= n; d++) if (n % d == 0) { prime = false; break; }</pre>"
   },
   {
    "type": "basic",
@@ -59,7 +62,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>int a = 1, b = 2;\nint temp = a; a = b; b = temp;   // a=2, b=1</pre>"
   },
   {
    "type": "basic",
@@ -70,7 +74,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays"
+   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays",
+   "example": "<pre>int[] a = {3, 1, 2};\njava.util.Arrays.sort(a);\nSystem.out.println(java.util.Arrays.toString(a));   // [1, 2, 3]</pre>"
   },
   {
    "type": "basic",
@@ -93,7 +98,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>Integer[] a = {1, 2, 1, 3};\nInteger[] unique = new java.util.LinkedHashSet<>(java.util.Arrays.asList(a)).toArray(new Integer[0]);\nSystem.out.println(java.util.Arrays.toString(unique));   // [1, 2, 3]</pre>"
   },
   {
    "type": "basic",
@@ -104,7 +110,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays"
+   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays",
+   "example": "<pre>int[] a = {5, 3, 9, 7};\nint max = Integer.MIN_VALUE, second = Integer.MIN_VALUE;\nfor (int n : a) { if (n > max) { second = max; max = n; } else if (n > second && n < max) second = n; }\nSystem.out.println(second);   // 7</pre>"
   },
   {
    "type": "basic",
@@ -127,7 +134,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>char[] a = \"abc\".toCharArray(), b = \"cab\".toCharArray();\njava.util.Arrays.sort(a); java.util.Arrays.sort(b);\nboolean same = java.util.Arrays.equals(a, b);   // true</pre>"
   },
   {
    "type": "basic",
@@ -138,7 +146,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int a = 48, b = 18;\nwhile (b != 0) { int t = b; b = a % b; a = t; }\nSystem.out.println(a);   // 6</pre>"
   },
   {
    "type": "basic",
@@ -149,7 +158,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int n = 123, sum = 0;\nwhile (n > 0) { sum += n % 10; n /= 10; }\nSystem.out.println(sum);   // 6</pre>"
   },
   {
    "type": "basic",
@@ -160,7 +170,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int n = 123, rev = 0;\nwhile (n > 0) { rev = rev * 10 + n % 10; n /= 10; }\nSystem.out.println(rev);   // 321</pre>"
   },
   {
    "type": "basic",
@@ -171,7 +182,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int lo = 1, hi = 10;\nint n = (int) (Math.random() * (hi - lo + 1)) + lo;   // 1..10</pre>"
   },
   {
    "type": "basic",
@@ -182,7 +194,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>Integer[] a = {1, 2, 3, 4};\njava.util.Collections.shuffle(java.util.Arrays.asList(a));</pre>"
   },
   {
    "type": "basic",
@@ -205,7 +218,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>java.util.Map<String, Integer> m = new java.util.HashMap<>();\nfor (var e : m.entrySet()) System.out.println(e.getKey() + \"=\" + e.getValue());</pre>"
   },
   {
    "type": "basic",
@@ -216,7 +230,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>enum Color { RED, GREEN }\nclass Demo { void run() { for (Color c : Color.values()) System.out.println(c); } }</pre>"
   },
   {
    "type": "basic",
@@ -227,7 +242,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>class Demo {\n    public static final int MAX = 10;   // public: access; static final: non-access\n}</pre>"
   },
   {
    "type": "basic",
@@ -238,7 +254,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::17 Serialization"
+   "merge_into": "00 Java Roadmap::17 Serialization",
+   "example": "<pre>class Demo implements java.io.Serializable {\n    transient int cache;   // skipped by serialization\n    int value;\n}</pre>"
   },
   {
    "type": "basic",
@@ -249,7 +266,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List<String> l = new java.util.ArrayList<>();\njava.util.Set<String> s = new java.util.HashSet<>();\njava.util.Queue<String> q = new java.util.LinkedList<>();\njava.util.Map<String, String> m = new java.util.HashMap<>();</pre>"
   },
   {
    "type": "basic",
@@ -260,7 +278,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::07 Variables and Scopes"
+   "merge_into": "00 Java Roadmap::01 Foundations::07 Variables and Scopes",
+   "example": "<pre>var count = 0;   // inferred int, fixed for the variable's whole life</pre>"
   },
   {
    "type": "basic",
@@ -271,7 +290,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Demo {\n    void run() throws java.io.IOException {\n        try (var w = new java.io.BufferedWriter(new java.io.FileWriter(\"a.txt\"))) {\n            w.write(\"hello\"); w.newLine();   // platform line separator\n        }\n    }\n}</pre>"
   },
   {
    "type": "basic",
@@ -282,7 +302,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations",
+   "example": "<pre>class Demo {\n    void run() throws java.io.IOException {\n        var p = java.nio.file.Path.of(\"a.txt\");\n        java.nio.file.Files.writeString(p, \"hi\");   // create or replace\n    }\n}</pre>"
   },
   {
    "type": "basic",
@@ -293,7 +314,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::05 Nested Classes"
+   "merge_into": "00 Java Roadmap::02 Object Model::05 Nested Classes",
+   "example": "<pre>class Outer {\n    int x;\n    class Inner { int get() { return x; } }              // holds an Outer reference\n    static class Nested { int get() { return 0; } }       // no Outer needed\n}</pre>"
   },
   {
    "type": "basic",
@@ -304,7 +326,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>java.util.Map<String, Integer> m = new java.util.TreeMap<>();\nm.put(\"b\", 2); m.put(\"a\", 1);\nSystem.out.println(m.keySet());   // [a, b], sorted by key</pre>"
   }
  ]
 }
