@@ -79,11 +79,22 @@ def on_webview_will_set_content(web_content, context) -> None:
 
 
 def current_card(context):
-    getter = getattr(context, "card", None)
+    candidates = [getattr(context, "card", None)]
     try:
-        return getter() if callable(getter) else None
+        candidates.append(getattr(mw.reviewer, "card", None))
     except Exception:
-        return None
+        pass
+    for card in candidates:
+        if card is None:
+            continue
+        if callable(card):
+            try:
+                card = card()
+            except Exception:
+                continue
+        if card is not None:
+            return card
+    return None
 
 
 def build_payload(action: str, card) -> dict:
