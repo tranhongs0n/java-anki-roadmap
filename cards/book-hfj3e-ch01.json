@@ -137,17 +137,6 @@
     "type::definition"
    ],
    "example": "<pre>String[] pets = {\"Fido\", \"Zeus\", \"Bin\"};\nSystem.out.println(pets[1]);   // Zeus — arrays are zero-based\nSystem.out.println(pets[0]);   // Fido</pre>"
-  },
-  {
-   "type": "basic",
-   "front": "What does <code>pets.length</code> return for an array?",
-   "back": "The number of elements — a field, not a method",
-   "extra": "No parentheses: <code>pets.length</code> is correct, <code>pets.length()</code> is not. Strings differ: <code>s.length()</code> is a method call.",
-   "source": "Head First Java 3E — ch 1, p. 57",
-   "tags": [
-    "type::gotcha"
-   ],
-   "example": "<pre>String[] pets = {\"Fido\", \"Zeus\", \"Bin\"};\nSystem.out.println(pets.length);   // 3 — a field, not a method like length()</pre>"
   }
  ],
  "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
