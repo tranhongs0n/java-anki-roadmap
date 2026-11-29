@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>try {\n  java.sql.Connection conn = java.sql.DriverManager.getConnection(\"jdbc:example:test\", \"u\", \"p\");\n  java.sql.PreparedStatement ps = conn.prepareStatement(\"select * from users where id = ?\");\n  ps.setInt(1, 7);   // precompiled and parameterised, not string-concatenated\n  ps.executeQuery();\n} catch (java.sql.SQLException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>class Jdbc { void call(java.sql.Connection c) throws Exception {\n    java.sql.CallableStatement cs = c.prepareCall(\"{call proc(?, ?)}\");\n    cs.setInt(1, 7); cs.registerOutParameter(2, java.sql.Types.VARCHAR);\n    cs.execute(); System.out.println(cs.getString(2));\n} }</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>class Ex {\n  static void read(java.sql.ResultSet rs) throws Exception {\n    while (rs.next()) System.out.println(rs.getString(1));   // cursor advances one row per call\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>try {\n    var conn = java.sql.DriverManager.getConnection(\"jdbc:example:db\");\n    var st = conn.createStatement();\n    st.addBatch(\"INSERT INTO t VALUES (1)\"); st.addBatch(\"INSERT INTO t VALUES (2)\");\n    st.executeBatch();   // many statements, one round trip\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>try (var conn = java.sql.DriverManager.getConnection(\"jdbc:example:db\")) {\n    conn.setAutoCommit(false);                                  // start transaction\n    conn.createStatement().executeUpdate(\"INSERT INTO t VALUES (1)\");\n    conn.commit();                                             // or rollback() on error\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>try {\n    java.sql.DatabaseMetaData md = java.sql.DriverManager.getConnection(\"jdbc:example:db\").getMetaData();\n    System.out.println(md.getTables(null, null, \"%\", null)); // tables in the schema\n    System.out.println(md.getDriverVersion());               // driver version\n    System.out.println(md.supportsTransactions());           // a supported capability\n} catch (java.sql.SQLException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>String[] driverTypes = {\n  \"Type 1: JDBC-ODBC bridge\", \"Type 2: native API\",\n  \"Type 3: middleware\", \"Type 4: pure Java\"\n};</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC"
+   "merge_into": "00 Java Roadmap::08 Persistence::02 Java JDBC",
+   "example": "<pre>// Connection: a session with the database from which statements are created\nString url = \"jdbc:example:db\";\ntry (java.sql.Connection c = java.sql.DriverManager.getConnection(url);\n     java.sql.Statement s = c.createStatement()) { s.execute(\"SELECT 1\"); }\ncatch (java.sql.SQLException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>// JUL: Logger (API), Handler (destination), Formatter (layout), Filter (accept/reject)\njava.util.logging.Logger log = java.util.logging.Logger.getLogger(\"demo\");\njava.util.logging.Handler h = new java.util.logging.ConsoleHandler();\nh.setFormatter(new java.util.logging.SimpleFormatter());\nh.setFilter(record -&gt; record.getMessage().contains(\"keep\"));\nlog.addHandler(h); log.info(\"keep this\");</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>// JUL levels, increasing severity\njava.util.logging.Level[] levels = {java.util.logging.Level.FINEST, java.util.logging.Level.FINER,\n    java.util.logging.Level.FINE, java.util.logging.Level.CONFIG, java.util.logging.Level.INFO,\n    java.util.logging.Level.WARNING, java.util.logging.Level.SEVERE};\nSystem.out.println(java.util.Arrays.toString(levels));</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>java.util.logging.Logger child = java.util.logging.Logger.getLogger(\"com.example.App\");   // name = class name\njava.util.logging.Logger parent = java.util.logging.Logger.getLogger(\"com.example\");\nchild.setLevel(null);   // level inherited from parent by dotted-name hierarchy\nSystem.out.println((child.getParent() == parent) + \" \" + child.getLevel());</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>java.util.logging.Logger log = java.util.logging.Logger.getLogger(\"demo\");\njava.util.logging.Handler h = new java.util.logging.ConsoleHandler();   // console destination\nlog.addHandler(h);   // also FileHandler, SocketHandler, MemoryHandler\nlog.info(\"LogRecord delivered to the handler\");</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>java.util.logging.LogRecord r = new java.util.logging.LogRecord(java.util.logging.Level.INFO, \"hello\");\nr.setSourceClassName(\"Demo\");\nr.setSourceMethodName(\"run\");\nr.setThrown(new IllegalStateException(\"boom\"));   // timestamp is taken at construction</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>try {\n  java.util.logging.LogManager mgr = java.util.logging.LogManager.getLogManager();\n  java.util.logging.Logger root = mgr.getLogger(\"\");   // owns the logger hierarchy\n  mgr.readConfiguration();   // reads the logging configuration file\n  System.out.println(root.getName());\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>try {\n    var mapper = new com.fasterxml.jackson.databind.ObjectMapper();\n    String json = mapper.writeValueAsString(new int[]{1, 2});  // object -> JSON\n    int[] back = mapper.readValue(json, int[].class);          // JSON -> object\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>// JsonNode: a Jackson JSON document as a navigable, modifiable tree (needs jackson-databind)\ncom.fasterxml.jackson.databind.JsonNode root = new com.fasterxml.jackson.databind.ObjectMapper()\n    .readTree(\"{\\\"name\\\":\\\"Ada\\\"}\");\nSystem.out.println(root.get(\"name\").asText());</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>com.fasterxml.jackson.core.JsonParser p = new com.fasterxml.jackson.core.JsonFactory().createParser(\"{\\\"a\\\":1}\");\nwhile (p.nextToken() != null) System.out.println(p.currentToken()); // streaming: one token at a time, no tree in memory</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>com.google.gson.Gson gson = new com.google.gson.Gson();\nString json = gson.toJson(new int[]{1, 2});     // object -> JSON\nint[] back = gson.fromJson(json, int[].class);  // JSON -> object</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>class Parse { static void run() throws Exception {\n  org.w3c.dom.Document dom = javax.xml.parsers.DocumentBuilderFactory.newInstance().newDocumentBuilder().newDocument();   // DOM tree\n  org.xml.sax.helpers.DefaultHandler sax = new org.xml.sax.helpers.DefaultHandler();   // SAX push callbacks\n  javax.xml.stream.XMLStreamReader stax = javax.xml.stream.XMLInputFactory.newInstance().createXMLStreamReader(new java.io.StringReader(\"&lt;x/&gt;\"));   // StAX pull\n  System.out.println(dom + \" \" + sax + \" \" + (stax != null));\n} }</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>try {\n    javax.xml.parsers.DocumentBuilder b = javax.xml.parsers.DocumentBuilderFactory.newInstance().newDocumentBuilder();\n    org.w3c.dom.Document dom = b.parse(new java.io.ByteArrayInputStream(\"&lt;root/&gt;\".getBytes(\"UTF-8\"))); // whole tree in memory\n    System.out.println(dom.getDocumentElement().getNodeName());\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>class Sax { static void run() throws Exception {\n  org.xml.sax.helpers.DefaultHandler h = new org.xml.sax.helpers.DefaultHandler() {\n    public void startElement(String u,String n,String q,org.xml.sax.Attributes a) { System.out.println(\"start \" + n); }\n    public void characters(char[] c,int s,int l) { System.out.println(\"text \" + new String(c,s,l)); }\n    public void endElement(String u,String n,String q) { System.out.println(\"end \" + n); } };\n  javax.xml.parsers.SAXParserFactory.newInstance().newSAXParser().parse(new java.io.ByteArrayInputStream(\"&lt;x&gt;hi&lt;/x&gt;\".getBytes()), h); } }</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>try {\n    javax.xml.parsers.SAXParserFactory.newInstance().newSAXParser().parse(new java.io.File(\"a.xml\"), new org.xml.sax.helpers.DefaultHandler() { public void startElement(String u, String l, String q, org.xml.sax.Attributes a) { System.out.println(q); } });  // SAX pushes events\n    var pull = javax.xml.stream.XMLInputFactory.newFactory().createXMLEventReader(new java.io.FileReader(\"a.xml\"));\n    while (pull.hasNext()) pull.nextEvent();   // StAX: pull one at a time\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::12 JSON and XML",
+   "example": "<pre>class Ex {\n  static void read() throws Exception {\n    var cursor = javax.xml.stream.XMLInputFactory.newFactory().createXMLStreamReader(new java.io.StringReader(\"<a/>\"));  // cursor API\n    var events = javax.xml.stream.XMLInputFactory.newFactory().createXMLEventReader(new java.io.StringReader(\"<a/>\"));   // iterator API\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -267,7 +290,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::06 Regular Expressions"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::06 Regular Expressions",
+   "example": "<pre>// Pattern is the compiled, reusable regex; Matcher is one attempt on one input\njava.util.regex.Pattern p = java.util.regex.Pattern.compile(\"[a-z]+\");\njava.util.regex.Matcher m1 = p.matcher(\"abc\"), m2 = p.matcher(\"123\");\nSystem.out.println(m1.matches() + \" \" + m2.matches()); // true false</pre>"
   },
   {
    "type": "basic",
@@ -278,7 +302,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::06 Regular Expressions"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::06 Regular Expressions",
+   "example": "<pre>java.util.regex.Matcher m = java.util.regex.Pattern.compile(\"[a-z]+\").matcher(\"abc123\");\nboolean whole = m.matches();  // false: whole input must match\nboolean part = m.find();      // true: \"abc\" found</pre>"
   },
   {
    "type": "basic",
@@ -289,7 +314,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::06 Regular Expressions"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::06 Regular Expressions",
+   "example": "<pre>java.util.regex.Matcher m = java.util.regex.Pattern.compile(\"(\\\\d+)-(\\\\d+)\").matcher(\"12-34\");\nif (m.matches()) {\n    System.out.println(m.group(0));                    // 12-34, the whole match\n    System.out.println(m.group(1) + \" \" + m.group(2)); // the captured groups\n}</pre>"
   }
  ]
 }

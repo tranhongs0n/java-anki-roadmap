@@ -14,7 +14,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>try {\n    new java.io.FileInputStream(\"missing.txt\").close();\n} catch (java.io.IOException lowLevel) {\n    throw new IllegalStateException(\"cannot open input\", lowLevel); // higher-level exception carries the low-level cause\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>try {\n    throw new IllegalStateException(\"original\");\n} catch (IllegalStateException e) {\n    e.addSuppressed(new IllegalArgumentException(\"order 42: context added\")); // enrich the same exception\n    throw e;    // rethrow it; no new wrapper created\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>java.io.InputStream in = new java.io.ByteArrayInputStream(new byte[]{1});\ntry {\n    throw new IllegalStateException(\"original exception\");\n} finally {\n    try { in.close(); } catch (java.io.IOException e) { }  // cleanup must not throw: it would mask the original\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>// Java 7 multi-catch: several exception types in one block\ntry { if (System.nanoTime() &gt; 0) throw new java.io.IOException(\"io\"); else throw new java.sql.SQLException(\"db\"); }\ncatch (java.io.IOException | java.sql.SQLException e) { System.out.println(e.getMessage()); }</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>class Checked extends Exception { }        // must be declared or caught\nclass Unchecked extends RuntimeException { }   // programming error\nclass Demo { void f() throws Checked { throw new Checked(); }\n             void g() { throw new Unchecked(); } }   // no declaration needed</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>interface Handler { void handle(Exception e); }\nclass Component {\n    Handler h;   // injected handler: callers decide how exceptions are treated\n    Component(Handler h) { this.h = h; }\n    void run() { try { throw new Exception(\"boom\"); } catch (Exception e) { h.handle(e); } }\n}</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>class Service { void call() throws Exception { throw new Exception(\"boom\"); } }\nclass Middle { void handle() throws Exception { try { new Service().call(); } catch (Exception e) { throw e; } } }  // catch without logging\nclass Api { void boundary() {\n    try { new Middle().handle(); }\n    catch (Exception e) { java.util.logging.Logger.getLogger(\"Api\").log(java.util.logging.Level.SEVERE, \"failed\", e); }  // log at the boundary\n} }</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>class Errors {\n  static class Failure extends Exception { }\n  static class ReadFailure extends Failure { }\n  static void read() throws ReadFailure { throw new ReadFailure(); }   // throw specific subtype\n  static void handle() { try { read(); } catch (Failure f) { } }       // one catch for the family\n}</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting",
+   "example": "<pre>long start = System.nanoTime();\nfor (int i = 0; i &lt; 100_000; i++) { int x = i * 2; } // first runs interpreted; JIT may eliminate this\nSystem.out.println(System.nanoTime() - start); // naive timing measures warm-up, not steady state</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting",
+   "example": "<pre>byte[] ring = new byte[1024];           // preallocated circular array\nint write = 0, read = 0;\nring[write++ & 1023] = 42;            // write index wraps around\nbyte v = ring[read++ & 1023];         // read index: no allocation, no GC pressure\nSystem.out.println(v);</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting",
+   "example": "<pre>java.util.List&lt;String&gt; tasks = java.util.List.of(\"a\", \"b\", \"c\");\nSystem.out.println(String.join(\",\", tasks));   // one output operation for the whole batch</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting",
+   "example": "<pre>int[] xs = {1, 2, 3};\nfor (int x : xs) { if (x == 2) System.out.println(x); }\nswitch (xs.length) { case 3: System.out.println(\"three\"); break; default: break; }\n// which form is faster depends on the JIT and the input distribution</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting",
+   "example": "<pre>int[] data = new int[1000000];                  // contiguous array\nint sum = 0;\nfor (int i = 0; i < data.length; i++) sum += data[i]; // sequential walk: a cache line brings in neighbouring values\nSystem.out.println(sum);                       // far faster than chasing pointers</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams",
+   "example": "<pre>java.util.function.Function<java.util.function.IntUnaryOperator, java.util.function.IntUnaryOperator> ho =\n    f -> x -> f.applyAsInt(f.applyAsInt(x));  // a function returned\njava.util.function.IntUnaryOperator plus1 = x -> x + 1;             // a function passed in\nSystem.out.println(ho.apply(plus1).applyAsInt(3));                  // 5</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams",
+   "example": "<pre>java.util.function.Function&lt;Integer, Integer&gt; f = x -> x + 1, g = x -> x * 2;\nSystem.out.println(f.andThen(g).apply(3));   // 8: (3 + 1) * 2\nSystem.out.println(f.compose(g).apply(3));   // 7: (3 * 2) + 1</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams",
+   "example": "<pre>interface Op { int apply(int a, int b); } // exactly one abstract method: functional\nclass Ex { static void m() { Op add = (a, b) -&gt; a + b; System.out.println(add.apply(2, 3)); } }</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::04 Streams",
+   "example": "<pre>java.util.stream.Stream&lt;Integer&gt; s = java.util.stream.Stream.of(1, 2, 3).map(x -> { System.out.println(\"map \" + x); return x; });\nSystem.out.println(\"before terminal\");   // nothing mapped yet: lazy\nSystem.out.println(s.count());   // terminal operation triggers the pipeline\n// a stream is consumed once; a second terminal operation on s fails</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>try {\n    var v = String.class.getDeclaredField(\"value\");     // byte[]; Latin-1 when every char fits\n    var coder = String.class.getDeclaredField(\"coder\"); // LATIN1 or UTF16 flag\n    System.out.println(v.getType().getSimpleName() + \" + \" + coder.getType().getSimpleName());\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>class Scope { Builder done() { return new Builder(); } }   // next set of operations\nclass Builder { Scope name(String s) { return new Scope(); } }   // returns a scope, not this\nclass Scoped { static void run() { new Builder().name(\"x\").done(); } }</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>interface Named { String name(); } // contract many unrelated types can implement\nabstract class Base { protected int id; } // subclasses share state\nclass User extends Base implements Named { public String name() { return \"Ada\"; } }</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::advanced"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking"
+   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking",
+   "example": "<pre>// module-info.java (build config)\nmodule my.app {\n    requires java.sql;            // explicit dependency\n    exports com.example.api;      // strong encapsulation\n}\n// jlink --add-modules my.app --output image: smaller runtime image</pre>"
   }
  ]
 }

@@ -38,7 +38,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// java.lang.String is defined by the bootstrap loader, which appears as null\nClassLoader loader = String.class.getClassLoader();\nSystem.out.println(loader == null ? \"bootstrap\" : loader);</pre>"
   },
   {
    "type": "basic",
@@ -49,7 +50,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Linking a loaded class: verification, preparation, resolution\nString[] steps = {\"Verification\", \"preparation\", \"resolution\"};\nSystem.out.println(String.join(\", \", steps));</pre>"
   },
   {
    "type": "basic",
@@ -60,7 +62,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Verifier: valid opcodes, branches to instruction starts, correct signatures\nint x = 1;\nif (x &gt; 0) x++; // the branch target is an instruction boundary\nSystem.out.println(x);</pre>"
   },
   {
    "type": "basic",
@@ -71,7 +74,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Preparation creates static fields with default values before initializers run\nclass Ex {\n  static class T { static int i; static boolean b; static String s; }\n  static void m() { System.out.println(T.i + \", \" + T.b + \", \" + T.s); } // 0, false, null\n}</pre>"
   },
   {
    "type": "basic",
@@ -82,7 +86,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Ex {\n  static class Holder { static int n = 7; }\n  static void m() { System.out.println(Holder.n); } // symbolic ref resolved at first actual use, or never\n}</pre>"
   },
   {
    "type": "basic",
@@ -93,7 +98,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Ex {\n  static class Parent { static { System.out.println(\"parent\"); } }\n  static class Child extends Parent { static int a = 1; static { System.out.println(\"child\"); } }\n  static void m() { System.out.println(Child.a); } // superclasses first, then statics in source order\n}</pre>"
   },
   {
    "type": "basic",
@@ -104,7 +110,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Ex {\n  static class T { static int v; static void go() {} }\n  static void m() { T t = new T(); T.go(); T.v = 1; int read = T.v; } // each line triggers init\n}</pre>"
   },
   {
    "type": "basic",
@@ -115,7 +122,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Ex {\n  static class Const { static final int VALUE = 42; static { System.out.println(\"init\"); } }\n  static void m() { System.out.println(Const.VALUE); } // inlined constant: \"init\" never prints\n}</pre>"
   },
   {
    "type": "basic",
@@ -150,7 +158,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// A class can be unloaded once its defining class loader becomes unreachable\nClassLoader loader = new java.net.URLClassLoader(new java.net.URL[0], null);\nClass<?> c = String.class; // defined by the bootstrap loader, so never unloaded\nloader = null; // classes defined by `loader` can be unloaded after it is collected</pre>"
   },
   {
    "type": "basic",
@@ -197,7 +206,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>int sink = 0;\n// Warm-up: early iterations run interpreted or lightly optimised before the JIT compiles them\nfor (int i = 0; i &lt; 100_000; i++) sink += i;</pre>"
   },
   {
    "type": "basic",
@@ -208,7 +218,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// HotSpot C1 (client compiler): compiles quickly, with simple optimisations\nint sum = 0;\nfor (int i = 0; i &lt; 10_000; i++) sum += i; // C1 compiles this method quickly\nSystem.out.println(sum);</pre>"
   },
   {
    "type": "basic",
@@ -279,7 +290,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// AOT fixes the code at build time; it gives up JIT's dynamic optimisation\nint hot = 0;\nfor (int i = 0; i &lt; 1000; i++) hot += i; // JIT could re-optimise this hot loop while running\nSystem.out.println(hot);</pre>"
   },
   {
    "type": "basic",
@@ -290,7 +302,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// AOT closed-world analysis cannot see a class chosen dynamically by name\nString name = \"java.lang.String\";\ntry { System.out.println(Class.forName(name).getName()); } catch (Exception e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -301,7 +314,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// CRaC: checkpoint a warmed-up JVM and restore it in milliseconds (CRaC-enabled JDK)\njdk.crac.Core.checkpointRestore();</pre>"
   },
   {
    "type": "basic",
@@ -312,7 +326,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Match the workload: AOT for fast-start/short-lived/scale-to-zero, JIT for long-running throughput\nboolean scaleToZero = true;\nString choice = scaleToZero ? \"AOT (fast start)\" : \"JIT (long-running throughput)\";\nSystem.out.println(choice);</pre>"
   }
  ]
 }

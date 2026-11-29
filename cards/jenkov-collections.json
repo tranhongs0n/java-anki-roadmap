@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.Collection<String> root = new java.util.ArrayList<>();  // root of the collection hierarchy\njava.util.List<String> list = new java.util.ArrayList<>();\njava.util.Set<String> set = new java.util.HashSet<>();\njava.util.Queue<String> queue = new java.util.LinkedList<>();     // List, Set and Queue extend Collection\nSystem.out.println(list instanceof java.util.Collection && set instanceof java.util.Collection && queue instanceof java.util.Collection);</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::03 Set"
+   "merge_into": "00 Java Roadmap::04 Collections::03 Set",
+   "example": "<pre>java.util.NavigableSet&lt;Integer&gt; s = new java.util.TreeSet&lt;&gt;(java.util.List.of(1, 3, 5));\nSystem.out.println(s.floor(4) + \" \" + s.ceiling(4) + \" \" + s.higher(3) + \" \" + s.lower(3));   // 3 5 5 1\nSystem.out.println(s.headSet(3, true) + \" \" + s.tailSet(3, true));   // [1, 3] [3, 5]</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>java.util.NavigableMap&lt;Integer,String&gt; m = new java.util.TreeMap&lt;&gt;();\nm.put(1, \"a\"); m.put(3, \"c\"); m.put(5, \"e\");\nSystem.out.println(m.floorKey(4) + \" \" + m.ceilingKey(4));   // 3 5\njava.util.NavigableMap&lt;Integer,String&gt; view = m.subMap(1, true, 3, true);\nSystem.out.println(view.keySet());   // [1, 3]</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::05 Queue"
+   "merge_into": "00 Java Roadmap::04 Collections::05 Queue",
+   "example": "<pre>java.util.Deque&lt;Integer&gt; d = new java.util.ArrayDeque&lt;&gt;();\nd.addFirst(1); d.addLast(2);                   // add at both ends\nint a = d.removeFirst(), b = d.removeLast();   // remove at both ends: 1 and 2</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::05 Queue"
+   "merge_into": "00 Java Roadmap::04 Collections::05 Queue",
+   "example": "<pre>java.util.Stack&lt;Integer&gt; stack = new java.util.Stack&lt;&gt;();   // extends Vector: every method synchronized\nstack.push(1);\nSystem.out.println(stack.pop());   // 1\nSystem.out.println(stack.elementAt(0));   // index access breaks the stack abstraction</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>java.util.List&lt;String&gt; list = java.util.Arrays.asList(\"a\", \"b\");\njava.util.Iterator&lt;String&gt; it = list.iterator();   // Iterable produces an Iterator\nwhile (it.hasNext()) System.out.println(it.next());\nfor (String s : list) System.out.println(s);   // for-each works because List is Iterable</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List&lt;Integer&gt; xs = new java.util.ArrayList&lt;&gt;(java.util.List.of(3, 1, 2));\njava.util.Collections.sort(xs);                       // [1, 2, 3]\njava.util.Collections.reverse(xs);                    // [3, 2, 1]\njava.util.Collections.shuffle(xs);                    // random order\njava.util.List&lt;Integer&gt; fixed = java.util.Collections.unmodifiableList(xs);\nvar empty = java.util.Collections.emptyList(); var one = java.util.Collections.singletonList(1);</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List&lt;String&gt; list = new java.util.ArrayList&lt;&gt;(java.util.Arrays.asList(\"b\", \"A\", \"c\"));\njava.util.Comparator&lt;String&gt; cmp = String.CASE_INSENSITIVE_ORDER;\nlist.sort(cmp);   // custom order, in place\njava.util.Collections.sort(list, cmp.reversed());   // same idea via Collections\nSystem.out.println(list);</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>class Key {\n  final int id; Key(int id) { this.id = id; }\n  public boolean equals(Object o) { return o instanceof Key &amp;&amp; ((Key) o).id == id; }\n  public int hashCode() { return id; } // equal keys must have equal hash codes\n}\nclass Ex { static void m() { java.util.Map&lt;Key, String&gt; map = new java.util.HashMap&lt;&gt;(); map.put(new Key(1), \"v\"); System.out.println(map.get(new Key(1))); } }</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>java.util.Properties p = new java.util.Properties();\np.setProperty(\"user\", \"ada\");\ntry { p.store(new java.io.StringWriter(), null); } catch (java.io.IOException e) { /* .properties text */ }\ntry { p.load(new java.io.StringReader(\"user=grace\")); } catch (java.io.IOException e) { /* from file */ }\nSystem.out.println(p.getProperty(\"user\"));   // grace</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List<String> backing = new java.util.ArrayList<>();\nbacking.add(\"a\");\njava.util.List<String> view = java.util.Collections.unmodifiableList(backing);\ntry { view.add(\"b\"); } catch (UnsupportedOperationException e) { } // callers cannot modify through the view\nbacking.add(\"b\");   // the underlying list is still mutable</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>// Comparable is on the type; Comparator is supplied at the call site\n/*local*/ class P implements Comparable&lt;P&gt; { int n; public int compareTo(P o) { return Integer.compare(n, o.n); } }\njava.util.Comparator&lt;P&gt; rev = (a, b) -&gt; Integer.compare(b.n, a.n);   // separate object\njava.util.List&lt;P&gt; xs = new java.util.ArrayList&lt;&gt;(); xs.add(new P());\njava.util.Collections.sort(xs);   // natural order from Comparable\nxs.sort(rev);                     // comparator passed at the call site</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>// for-each works on an Iterable&lt;T&gt; that returns an Iterator&lt;T&gt;\nclass Pair implements Iterable&lt;String&gt; {\n  public java.util.Iterator&lt;String&gt; iterator() { return java.util.Arrays.asList(\"a\", \"b\").iterator(); }\n}\nclass Ex { static void m() { for (String s : new Pair()) System.out.println(s); } }</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>java.util.Map&lt;Class&lt;?&gt;, Object&gt; values = new java.util.HashMap&lt;&gt;();\nvalues.put(String.class, \"text\");\nObject v = values.get(String.class);   // the Class object is the key\nString s = String.class.cast(v);   // checked and cast using that runtime token\nSystem.out.println(s);</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>class Ex {\n  static double sum(java.util.List&lt;? extends Number&gt; xs) { return xs.stream().mapToDouble(Number::doubleValue).sum(); }\n  static void use() {\n    sum(java.util.List.of(1)); sum(java.util.List.of(1.5)); sum(java.util.List.&lt;Number&gt;of(1));\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List<String> list = new java.util.ArrayList<>();\nlist.add(\"first\"); list.add(\"second\");\nSystem.out.println(list.get(0));                                  // List promises order and index access\nSystem.out.println(((java.util.Collection<String>) list).size()); // Collection promises only iteration and size</pre>"
   }
  ]
 }

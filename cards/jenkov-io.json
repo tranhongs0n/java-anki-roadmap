@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try {\n  java.io.InputStream bytes = new java.io.ByteArrayInputStream(new byte[]{65});\n  java.io.Reader chars = new java.io.StringReader(\"A\");\n  System.out.println((char) bytes.read() + \" \" + (char) chars.read());   // bytes versus characters\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.OutputStream bytes = new java.io.ByteArrayOutputStream();\njava.io.Writer chars = new java.io.StringWriter();\ntry { bytes.write(65); chars.write(\"A\"); } catch (java.io.IOException e) { } // bytes vs characters</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.Reader r = new java.io.StringReader(\"a\\nb\");\njava.io.BufferedReader br = new java.io.BufferedReader(r);  // internal buffer: far fewer OS reads\ntry { System.out.println(br.readLine()); } catch (java.io.IOException e) { } // readLine() added on top</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.InputStream raw = new java.io.ByteArrayInputStream(new byte[]{1, 2, 3});\njava.io.BufferedInputStream binary = new java.io.BufferedInputStream(raw);  // buffered bytes\ntry { System.out.println(binary.read()); } catch (java.io.IOException e) { } // binary data, not BufferedReader's characters</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (java.io.FileInputStream in = new java.io.FileInputStream(\"data.bin\")) {\n    int b = in.read();   // one raw byte: 0 to 255, or -1 at EOF\n    System.out.println(b);\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (var r = new java.io.FileReader(\"data.txt\", java.nio.charset.StandardCharsets.UTF_8)) {\n    int ch = r.read();   // decoded character (or -1), not a raw byte\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.InputStream bytes = new java.io.ByteArrayInputStream(\"hi\".getBytes(java.nio.charset.StandardCharsets.UTF_8));\njava.io.Reader chars = new java.io.InputStreamReader(bytes, java.nio.charset.StandardCharsets.UTF_8);   // byte stream bridged with charset\ntry { System.out.println((char) chars.read()); } catch (java.io.IOException e) { }   // h</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (java.io.Writer w = new java.io.OutputStreamWriter(new java.io.FileOutputStream(\"out.txt\"), java.nio.charset.StandardCharsets.UTF_8)) {\n    w.write(\"héllo\");   // characters encoded to bytes on the way out\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (java.io.FileWriter fw = new java.io.FileWriter(\"out.txt\", true)) { fw.write(\"appended\"); }\ncatch (java.io.IOException e) { throw new RuntimeException(e); }\n// true = append instead of overwrite</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (java.io.RandomAccessFile f = new java.io.RandomAccessFile(\"data.bin\", \"rw\")) {\n    f.seek(4);   // stream classes cannot seek\n    f.writeInt(7);\n    f.seek(4);\n    System.out.println(f.readInt());   // 7 - read and write on one handle\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Ex {\n  static void w() throws Exception {\n    var out = new java.io.DataOutputStream(new java.io.ByteArrayOutputStream());\n    out.writeInt(42); out.writeDouble(3.5);  // portable primitive bytes\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>// ObjectOutputStream serializes a whole object graph to a byte stream\ntry (java.io.ObjectOutputStream out = new java.io.ObjectOutputStream(new java.io.ByteArrayOutputStream())) {\n  out.writeObject(java.util.List.of(\"a\", \"b\")); // the list plus its strings form the graph\n} catch (java.io.IOException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Pipe { static void run() throws Exception {\n    java.io.PipedInputStream in = new java.io.PipedInputStream();\n    java.io.PipedOutputStream out = new java.io.PipedOutputStream(in);   // same JVM\n    new Thread(() -> { try { out.write('A'); out.close(); } catch (java.io.IOException e) { } }).start();\n    System.out.println((char) in.read());   // A, read on another thread\n} }</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.InputStream a = new java.io.ByteArrayInputStream(new byte[]{1});\njava.io.InputStream b = new java.io.ByteArrayInputStream(new byte[]{2});\njava.io.SequenceInputStream both = new java.io.SequenceInputStream(a, b); // concatenated into one logical stream\ntry { System.out.println(both.read() + \",\" + both.read()); } catch (java.io.IOException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>byte[] data = \"ab\".getBytes(java.nio.charset.StandardCharsets.UTF_8);\ntry (java.io.PushbackInputStream in = new java.io.PushbackInputStream(new java.io.ByteArrayInputStream(data))) {\n    System.out.println((char) in.read());   // a\n    in.unread('b');   // put the byte back: look ahead, then re-read it\n    System.out.println((char) in.read());   // b again\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.ByteArrayOutputStream buf = new java.io.ByteArrayOutputStream();\nbuf.write(1); buf.write(2);          // building a byte buffer\nbyte[] bytes = buf.toByteArray();    // in memory, not a file or socket</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.StringWriter w = new java.io.StringWriter();\nw.write(\"hello\");\nString s = w.toString();   // \"hello\": characters collected into a String</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.PrintWriter w = new java.io.PrintWriter(new java.io.StringWriter());\nw.print(\"a\"); w.println(\"b\");       // text, then a line\nw.printf(\"%d apples%n\", 3);         // formatted output</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>// System.out is a PrintStream: byte-oriented, with print/println/printf\njava.io.PrintStream out = System.out;\nout.print(\"a\"); out.println(\"b\"); out.printf(\"%d%n\", 42);</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try {\n    int c = System.in.read();          // standard input\n    System.out.println(\"out \" + c);    // standard output\n    System.err.println(\"err\");         // standard error\n} catch (java.io.IOException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>// LineNumberReader counts lines and can set the current line number\ntry (java.io.LineNumberReader r = new java.io.LineNumberReader(new java.io.StringReader(\"a\\nb\\n\"))) {\n  r.readLine(); r.readLine(); int n = r.getLineNumber();\n  r.setLineNumber(10); System.out.println(n + \" -&gt; \" + r.getLineNumber());\n} catch (java.io.IOException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try {\n    var st = new java.io.StreamTokenizer(new java.io.StringReader(\"age=42\"));\n    int k;\n    while ((k = st.nextToken()) != st.TT_EOF)   // word, number or punctuation token\n        System.out.println(k == st.TT_WORD ? st.sval : String.valueOf((char) k));\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Upper extends java.io.FilterInputStream {\n    Upper(java.io.InputStream in) { super(in); }\n    @Override public int read() throws java.io.IOException { int c = super.read(); return c == -1 ? c : Character.toUpperCase(c); }\n}   // a filter stream wraps another stream</pre>"
   },
   {
    "type": "basic",
@@ -267,7 +290,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try {\n    var file = new java.io.FileInputStream(\"data.txt\");\n    var reader = new java.io.BufferedReader(new java.io.InputStreamReader(file, java.nio.charset.StandardCharsets.UTF_8));\n    reader.close();   // wrapper delegates close() to the stream it wraps\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -278,7 +302,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (java.io.InputStream in = new java.io.FileInputStream(\"data.txt\")) {\n    int b = in.read();   // closed here even if the body throws\n} catch (java.io.IOException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -289,7 +314,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.InputStream in = new java.io.ByteArrayInputStream(new byte[]{1, 2});\njava.io.OutputStream out = new java.io.ByteArrayOutputStream();\nnew Thread(() -> { try { in.read(); } catch (java.io.IOException e) { } }).start();   // reading\nnew Thread(() -> { try { out.write(1); } catch (java.io.IOException e) { } }).start(); // writing at the same time</pre>"
   },
   {
    "type": "basic",
@@ -300,7 +326,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try {\n    java.io.PipedInputStream in = new java.io.PipedInputStream();\n    java.io.PipedOutputStream out = new java.io.PipedOutputStream(in);  // both ends live in this JVM\n    out.write(42); System.out.println(in.read());\n} catch (java.io.IOException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -311,7 +338,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try (var w = new java.io.BufferedWriter(new java.io.FileWriter(\"out.txt\", java.nio.charset.StandardCharsets.UTF_8))) {\n    w.write(\"first\"); w.newLine();   // platform line separator\n    w.write(\"second\");\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -322,7 +350,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>try {\n    int b; var raw = new java.io.FileInputStream(\"data.txt\");\n    while ((b = raw.read()) != -1) { }                          // byte by byte: many system calls\n    var buf = new java.io.BufferedInputStream(new java.io.FileInputStream(\"data.txt\"));\n    while ((b = buf.read()) != -1) { }                          // buffered: far fewer calls\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -333,7 +362,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Point implements java.io.Serializable { int x; }   // marker interface, no methods\nclass Save { void save(java.io.OutputStream out) throws Exception {\n    new java.io.ObjectOutputStream(out).writeObject(new Point());\n} }</pre>"
   }
  ]
 }

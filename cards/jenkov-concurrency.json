@@ -14,7 +14,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>Runnable task = () -> System.out.println(\"task\");\njava.util.concurrent.ExecutorService ex = java.util.concurrent.Executors.newFixedThreadPool(2);\nex.execute(task); ex.execute(task);       // concurrency: many tasks at once\nSystem.out.println(Runtime.getRuntime().availableProcessors()); // parallelism: cores doing work at the same instant\nex.shutdown();</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>double serial = 0.1, cores = 4;\ndouble speedup = 1.0 / (serial + (1 - serial) / cores);   // Amdahl: at most 1/serial\nSystem.out.println(speedup);   // 3.08 here; at most 10 however many cores</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>// Race: two threads increment unshared-safely; interleaving decides the result\nint[] c = {0};\nRunnable inc = () -&gt; { for (int i = 0; i &lt; 1000; i++) c[0]++; };\nThread a = new Thread(inc), b = new Thread(inc);\ntry { a.start(); b.start(); a.join(); b.join(); } catch (InterruptedException e) { Thread.currentThread().interrupt(); }</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>int[] counter = {0};\nObject lock = new Object();\nsynchronized (lock) { counter[0]++; }   // only one thread at a time here\nnew Thread(() -> { synchronized (lock) { counter[0]++; } }).start();</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>// mutual exclusion + hold-and-wait + no preemption + circular wait\nObject a = new Object(), b = new Object();\nnew Thread(() -> { synchronized (a) { synchronized (b) { } } }).start();  // holds a, waits for b\nnew Thread(() -> { synchronized (b) { synchronized (a) { } } }).start();  // holds b, waits for a</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>// Lock ordering: take locks in the same order everywhere, so no cycle can form\njava.util.concurrent.locks.Lock first = new java.util.concurrent.locks.ReentrantLock();\njava.util.concurrent.locks.Lock second = new java.util.concurrent.locks.ReentrantLock();\nfirst.lock(); second.lock();\ntry { /* critical section */ } finally { second.unlock(); first.unlock(); }</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.locks.ReentrantLock lock = new java.util.concurrent.locks.ReentrantLock();\nnew Thread(() -> { while (true) { lock.lock(); lock.unlock(); } }).start();   // always wins the lock\nnew Thread(() -> { lock.lock(); System.out.println(\"starved\"); lock.unlock(); }).start();   // may never get it</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::04 Java Memory Model"
+   "merge_into": "00 Java Roadmap::06 Concurrency::04 Java Memory Model",
+   "example": "<pre>// adjacent fields can land on one cache line\n/*local*/ class Pair { volatile long a; volatile long b; }\nPair p = new Pair();\nnew Thread(() -> { for (int i = 0; i &lt; 1000; i++) p.a++; }).start();\nnew Thread(() -> { for (int i = 0; i &lt; 1000; i++) p.b++; }).start();   // line bounces between cores</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::04 Java Memory Model"
+   "merge_into": "00 Java Roadmap::06 Concurrency::04 Java Memory Model",
+   "example": "<pre>// volatile write happens-before the later volatile read\n/*local*/ class Shared { volatile boolean ready; int data; }\nShared s = new Shared();\nnew Thread(() -> { s.data = 42; s.ready = true; }).start();   // write before the volatile write\nnew Thread(() -> { if (s.ready) System.out.println(s.data); }).start();   // read sees 42, ordered</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::04 Java Memory Model"
+   "merge_into": "00 Java Roadmap::06 Concurrency::04 Java Memory Model",
+   "example": "<pre>final class Box { volatile int value; }   // JMM: a volatile write becomes visible to other threads\nBox box = new Box();\nnew Thread(() -> box.value = 1).start();   // write in one thread\nSystem.out.println(box.value);             // when is it visible here?</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::05 Volatile Keyword"
+   "merge_into": "00 Java Roadmap::06 Concurrency::05 Volatile Keyword",
+   "example": "<pre>class Ex {\n    private static volatile boolean running = true;\n    static void stop() { running = false; }   // write goes out to main memory\n    static void loop() { while (running) { } }   // reads see the write without a lock\n}</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>Object lock = new Object();\nsynchronized (lock) {\n    synchronized (lock) { System.out.println(\"same thread re-enters\"); }   // reentrancy\n}</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>// Slipped condition: check a flag, another thread changes it, then act on the stale check\nboolean[] flag = {false};\nif (!flag[0]) { Thread.yield(); /* another thread could flip flag here */ flag[0] = true; }\nSystem.out.println(flag[0]);</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>// T1 holds a and waits on b; T2 holds b and waits on a\nObject a = new Object(), b = new Object();\nnew Thread(() -> { synchronized (a) { synchronized (b) { try { b.wait(); } catch (InterruptedException e) { } } } }).start();\nnew Thread(() -> { synchronized (b) { synchronized (a) { try { a.wait(); } catch (InterruptedException e) { } } } }).start();</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>ThreadLocal&lt;Integer&gt; perThread = ThreadLocal.withInitial(() -> 0);\nperThread.set(7);\nSystem.out.println(perThread.get());   // 7 for this thread, independent of others</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.ExecutorService pool = java.util.concurrent.Executors.newFixedThreadPool(2);\npool.execute(() -> System.out.println(java.lang.Thread.currentThread().getName())); // a reused worker thread\npool.execute(() -> System.out.println(java.lang.Thread.currentThread().getName())); // no new thread per task\npool.shutdown();</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>final Object lock = new Object();\nfor (int i = 0; i < 3; i++) new Thread(() -> { synchronized (lock) { } }).start();  // 3 threads compete for one lock</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.BlockingQueue&lt;Integer&gt; q = new java.util.concurrent.LinkedBlockingQueue&lt;&gt;();\nnew Thread(() -> { try { q.put(1); } catch (InterruptedException e) { } }).start();              // producer puts\nnew Thread(() -> { try { System.out.println(q.take()); } catch (InterruptedException e) { } }).start();  // consumer takes</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.ArrayBlockingQueue&lt;Integer&gt; a = new java.util.concurrent.ArrayBlockingQueue&lt;&gt;(10);  // fixed capacity\njava.util.concurrent.LinkedBlockingQueue&lt;Integer&gt; b = new java.util.concurrent.LinkedBlockingQueue&lt;&gt;();   // unbounded by default\njava.util.concurrent.LinkedBlockingQueue&lt;Integer&gt; c = new java.util.concurrent.LinkedBlockingQueue&lt;&gt;(10); // optional capacity</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.SynchronousQueue&lt;Integer&gt; q = new java.util.concurrent.SynchronousQueue&lt;&gt;();\nnew Thread(() -> { try { q.put(1); } catch (InterruptedException e) { } }).start();   // put waits for take\ntry { System.out.println(q.take()); } catch (InterruptedException e) { }   // 1</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>// Semaphore: a counter limiting how many threads hold a permit at once\njava.util.concurrent.Semaphore s = new java.util.concurrent.Semaphore(2);\nif (s.tryAcquire()) { try { System.out.println(s.availablePermits()); } finally { s.release(); } }</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.CountDownLatch latch = new java.util.concurrent.CountDownLatch(2);\nnew Thread(() -> { latch.countDown(); latch.countDown(); }).start(); // two events\ntry { latch.await(); } catch (InterruptedException e) { }            // returns once the count reaches zero\nSystem.out.println(\"both events done\");</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>try {\n    java.util.concurrent.CyclicBarrier b = new java.util.concurrent.CyclicBarrier(3);\n    b.await(); b.await();   // each round: all 3 arrive, then continue together\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -267,7 +290,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.Exchanger&lt;String&gt; x = new java.util.concurrent.Exchanger&lt;&gt;();\nnew Thread(() -> { try { System.out.println(\"got \" + x.exchange(\"A\")); } catch (InterruptedException e) { } }).start();\ntry { System.out.println(\"got \" + x.exchange(\"B\")); } catch (InterruptedException e) { }   // two threads meet and swap objects</pre>"
   },
   {
    "type": "basic",
@@ -278,7 +302,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.atomic.AtomicInteger n = new java.util.concurrent.atomic.AtomicInteger(0);\nSystem.out.println(n.incrementAndGet());    // 1: lock-free read-modify-write\nSystem.out.println(n.compareAndSet(1, 5));  // true: another lock-free operation</pre>"
   },
   {
    "type": "basic",
@@ -289,7 +314,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.atomic.AtomicInteger n = new java.util.concurrent.atomic.AtomicInteger(1);\nboolean ok = n.compareAndSet(1, 2);   // set to 2 if still 1\nSystem.out.println(ok + \" \" + n.get());   // true 2\nboolean no = n.compareAndSet(1, 3);\nSystem.out.println(no + \" \" + n.get());   // false 2</pre>"
   },
   {
    "type": "basic",
@@ -300,7 +326,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>try {\n    java.util.concurrent.Callable&lt;Integer&gt; c = () -&gt; 42;     // returns a value\n    java.lang.Runnable r = () -&gt; System.out.println(\"run\");  // no result\n    int n = c.call();                                         // may throw checked Exception\n    r.run();                                                  // returns nothing\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -311,7 +338,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.ExecutorService pool = java.util.concurrent.Executors.newSingleThreadExecutor();\njava.util.concurrent.Future&lt;Integer&gt; f = pool.submit(() -> 42);\ntry { System.out.println(f.get()); }   // blocks until the result is ready\ncatch (Exception e) { e.printStackTrace(); }\npool.shutdown();</pre>"
   },
   {
    "type": "basic",
@@ -322,7 +350,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.ForkJoinPool pool = new java.util.concurrent.ForkJoinPool();\nlong total = pool.submit(() -> java.util.stream.LongStream.range(0, 1000).parallel().sum()).join();\nSystem.out.println(total);   // subtasks split apart and are stolen by idle workers</pre>"
   },
   {
    "type": "basic",
@@ -333,7 +362,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.locks.ReadWriteLock rw = new java.util.concurrent.locks.ReentrantReadWriteLock();\nrw.readLock().lock(); rw.readLock().lock();   // multiple readers at once\nrw.readLock().unlock(); rw.readLock().unlock();\nrw.writeLock().lock();   // writer alone: no readers\nrw.writeLock().unlock();</pre>"
   },
   {
    "type": "basic",
@@ -344,7 +374,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::03 Virtual Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::03 Virtual Threads",
+   "example": "<pre>Thread v = Thread.ofVirtual().start(() -> System.out.println(\"cheap blocking\"));\ntry { v.join(); } catch (InterruptedException e) { }\nThread c = Thread.ofPlatform().start(() -> { long x = 0; for (int i = 0; i &lt; 1000; i++) x += i; });   // CPU-bound: no benefit\ntry { c.join(); } catch (InterruptedException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -355,7 +386,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.ScheduledExecutorService ex = java.util.concurrent.Executors.newScheduledThreadPool(1);\nex.scheduleAtFixedRate(() -> System.out.println(\"tick\"), 0, 1, java.util.concurrent.TimeUnit.SECONDS); // period from start of each run\nex.shutdown();</pre>"
   },
   {
    "type": "basic",
@@ -366,7 +398,8 @@
    "tags": [
     "type::concurrency"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.ConcurrentMap&lt;String,Integer&gt; m = new java.util.concurrent.ConcurrentHashMap&lt;&gt;();\nm.putIfAbsent(\"a\", 1);                  // atomic\nm.computeIfAbsent(\"b\", k -&gt; 2);        // atomic\nm.replace(\"a\", 1, 3);                   // atomic\nm.merge(\"b\", 4, Integer::sum);          // atomic</pre>"
   }
  ]
 }

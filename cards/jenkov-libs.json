@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>java.time.LocalDate date = java.time.LocalDate.of(2026, 1, 1);         // date only\njava.time.LocalTime time = java.time.LocalTime.of(12, 30);             // time only\njava.time.LocalDateTime both = java.time.LocalDateTime.of(date, time); // both; no zone or offset</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>java.time.LocalDateTime local = java.time.LocalDateTime.of(2026, 3, 8, 2, 30);  // ambiguous in some zones\njava.time.ZonedDateTime ny = local.atZone(java.time.ZoneId.of(\"America/New_York\"));\njava.time.ZonedDateTime utc = ny.withZoneSameInstant(java.time.ZoneOffset.UTC); // same moment, another zone</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>java.time.Duration d = java.time.Duration.ofHours(3);   // time-based: PT3H\njava.time.Period p = java.time.Period.ofMonths(1);      // date-based: P1M\nSystem.out.println(d + \" / \" + p);</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>java.time.format.DateTimeFormatter fmt = java.time.format.DateTimeFormatter.ISO_LOCAL_DATE;\njava.text.SimpleDateFormat old = new java.text.SimpleDateFormat(\"yyyy-MM-dd\");\nSystem.out.println(fmt.format(java.time.LocalDate.of(2020, 1, 2)));   // immutable, thread-safe\nSystem.out.println(old.format(new java.util.Date()));   // mutable, not thread-safe</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>long before = System.currentTimeMillis();\nlong after = System.currentTimeMillis();\nlong elapsed = after - before;   // wall clock: a clock adjustment can make this negative\nlong t1 = System.nanoTime(), t2 = System.nanoTime();\nSystem.out.println(t2 - t1);     // monotonic clock for elapsed time</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>java.util.Date d = new java.util.Date();\njava.util.Calendar cal = java.util.Calendar.getInstance();\njava.sql.Date sqlDate = java.sql.Date.valueOf(\"2020-01-01\");\njava.sql.Timestamp ts = java.sql.Timestamp.valueOf(\"2020-01-01 00:00:00\");\nSystem.out.println(d + \" \" + cal.getTime() + \" \" + sqlDate + \" \" + ts);</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>try (var server = new java.net.ServerSocket(0)) {                         // waits for connections\n    try (var client = new java.net.Socket(\"localhost\", server.getLocalPort())) {  // client end\n        java.net.Socket accepted = server.accept();  // ServerSocket accepts it\n        accepted.close();\n    }\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>try (var s = new java.net.DatagramSocket(9999)) {   // UDP: no delivery or ordering guarantee\n    s.send(new java.net.DatagramPacket(new byte[]{1}, 1, java.net.InetAddress.getLoopbackAddress(), 9999));\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>try {\n    java.net.InetAddress a = java.net.InetAddress.getByName(\"localhost\");\n    System.out.println(a.getHostName() + \" / \" + a.getHostAddress());  // resolved name + numeric IP\n} catch (java.net.UnknownHostException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>java.net.http.HttpClient client = java.net.http.HttpClient.newHttpClient();   // Java 11+\njava.net.http.HttpRequest req = java.net.http.HttpRequest.newBuilder(java.net.URI.create(\"https://example.com\")).build();\nSystem.out.println(req.uri());   // HttpClient replaces HttpURLConnection</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>// MessageDigest: a one-way cryptographic digest of bytes, e.g. SHA-256\ntry {\n  java.security.MessageDigest md = java.security.MessageDigest.getInstance(\"SHA-256\");\n  System.out.println(java.util.Arrays.toString(md.digest(\"hello\".getBytes())));\n} catch (java.security.NoSuchAlgorithmException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>try {\n  javax.crypto.spec.SecretKeySpec key = new javax.crypto.spec.SecretKeySpec(new byte[16], \"AES\");\n  javax.crypto.Cipher c = javax.crypto.Cipher.getInstance(\"AES/GCM/NoPadding\");\n  c.init(javax.crypto.Cipher.ENCRYPT_MODE, key);   // one named transformation for encrypt/decrypt\n} catch (java.security.GeneralSecurityException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>try {\n  javax.crypto.KeyGenerator sym = javax.crypto.KeyGenerator.getInstance(\"AES\");   // symmetric key\n  java.security.KeyPairGenerator asym = java.security.KeyPairGenerator.getInstance(\"RSA\");   // key pair\n  System.out.println(sym.generateKey().getAlgorithm() + \" \" + asym.generateKeyPair().getPublic().getAlgorithm());\n} catch (java.security.GeneralSecurityException e) { e.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>class Signer { void run() throws Exception {\n  java.security.KeyPair kp = java.security.KeyPairGenerator.getInstance(\"RSA\").generateKeyPair();\n  java.security.Signature s = java.security.Signature.getInstance(\"SHA256withRSA\");\n  s.initSign(kp.getPrivate()); s.update(\"msg\".getBytes()); byte[] sig = s.sign();\n  s.initVerify(kp.getPublic()); s.update(\"msg\".getBytes()); System.out.println(s.verify(sig));\n} }</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>try {\n    var mac = javax.crypto.Mac.getInstance(\"HmacSHA256\");   // keyed hash\n    mac.init(new javax.crypto.spec.SecretKeySpec(new byte[]{1, 2, 3}, \"HmacSHA256\"));  // key\n    byte[] tag = mac.doFinal(\"message\".getBytes(java.nio.charset.StandardCharsets.UTF_8));\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>try {\n    char[] pw = \"changeit\".toCharArray();\n    var ks = java.security.KeyStore.getInstance(\"PKCS12\");\n    try (var in = new java.io.FileInputStream(\"store.p12\")) { ks.load(in, pw); }  // file made by keytool\n    var entry = (java.security.KeyStore.PrivateKeyEntry) ks.getEntry(\"mykey\", new java.security.KeyStore.PasswordProtection(pw));  // key + cert\n} catch (Exception ex) { }</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>Class&lt;?&gt; c = String.class;\nSystem.out.println(c.getName());   // java.lang.String\nSystem.out.println(c.getMethods().length);   // methods\nSystem.out.println(c.getDeclaredConstructors().length);   // constructors\n// fields and annotations are on the same runtime object</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>// getMethods(): public incl. inherited; getDeclaredMethods(): declared here, any visibility\njava.lang.reflect.Method[] all = String.class.getMethods();\njava.lang.reflect.Method[] own = String.class.getDeclaredMethods();\nSystem.out.println(all.length + \" / \" + own.length);</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>// reflection bypass of private\n/*local*/ class Secret { private int n = 42; }\ntry { java.lang.reflect.Field f = Secret.class.getDeclaredField(\"n\");\n      f.setAccessible(true);   // may be blocked by a module or manager\n      System.out.println(f.getInt(new Secret())); } catch (Exception e) { }   // 42</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>try {\n    Class&lt;?&gt; clazz = String.class;\n    String s = (String) clazz.getDeclaredConstructor(byte[].class).newInstance((Object) new byte[]{65});\n    System.out.println(s);   // A\n} catch (Exception e) { }</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>java.lang.reflect.InvocationHandler h = (proxy, method, args) -> { System.out.println(method.getName()); return null; };\nObject p = java.lang.reflect.Proxy.newProxyInstance(Runnable.class.getClassLoader(), new Class&lt;?&gt;[]{Runnable.class}, h);\n((Runnable) p).run();   // the generated class routes every call to the handler</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>class Ex {\n  static class Box&lt;T&gt; { }\n  static class StringBox extends Box&lt;String&gt; { java.util.List&lt;Integer&gt; f; }\n  java.lang.reflect.Type sig = StringBox.class.getGenericSuperclass();  // signature retains Box&lt;String&gt;\n}</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>class Demo { static class Init { static { System.out.println(\"init\"); } }\n  static void run() throws Exception {\n    Class&lt;?&gt; c = Class.forName(\"Demo$Init\");   // load by name at runtime, initialises by default\n    Class&lt;?&gt; g = new Init().getClass();        // getClass() needs an existing object\n    System.out.println(c == g);\n} }</pre>"
   },
   {
    "type": "basic",
@@ -267,7 +290,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization",
+   "example": "<pre>java.util.Locale us = java.util.Locale.US;  // language + region: en + US\nSystem.out.println(java.text.NumberFormat.getInstance(us).format(1234.5)); // formatting (and parsing)\njava.text.Collator.getInstance(us).compare(\"a\", \"b\");                      // collation</pre>"
   },
   {
    "type": "basic",
@@ -278,7 +302,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization",
+   "example": "<pre>java.util.ResourceBundle bundle = java.util.ResourceBundle.getBundle(\"Messages\", java.util.Locale.FRENCH);\nString hello = bundle.getString(\"hello\");   // resolves Messages_fr.properties by name and locale\nSystem.out.println(hello);</pre>"
   },
   {
    "type": "basic",
@@ -289,7 +314,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization",
+   "example": "<pre>String a = \"ä\", b = \"z\";\nSystem.out.println(a.compareTo(b));   // UTF-16 code units, not alphabetical order here\njava.text.Collator c = java.text.Collator.getInstance(java.util.Locale.GERMANY);\nSystem.out.println(c.compare(a, b));   // locale-aware ordering instead</pre>"
   },
   {
    "type": "basic",
@@ -300,7 +326,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization",
+   "example": "<pre>java.text.NumberFormat money = java.text.NumberFormat.getCurrencyInstance(java.util.Locale.FRANCE);\nString text = money.format(1234.5);   // locale grouping, decimal separator and currency symbol\nSystem.out.println(text);</pre>"
   },
   {
    "type": "basic",
@@ -311,7 +338,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations",
+   "example": "<pre>try {\n  java.util.zip.ZipInputStream in = new java.util.zip.ZipInputStream(new java.io.FileInputStream(\"a.zip\"));\n  java.util.zip.ZipEntry e = in.getNextEntry();   // sequential stream\n  java.util.zip.ZipFile zf = new java.util.zip.ZipFile(\"a.zip\");\n  System.out.println(zf.entries());   // random access archive, entries listed\n} catch (java.io.IOException ex) { ex.printStackTrace(); }</pre>"
   },
   {
    "type": "basic",
@@ -322,7 +350,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations",
+   "example": "<pre>try (java.util.zip.ZipOutputStream z = new java.util.zip.ZipOutputStream(new java.io.ByteArrayOutputStream())) {\n    z.putNextEntry(new java.util.zip.ZipEntry(\"a.txt\"));  // first entry\n    z.write(new byte[]{65}); z.closeEntry();              // write bytes, close the entry\n    z.putNextEntry(new java.util.zip.ZipEntry(\"b.txt\")); z.closeEntry(); // repeat\n} catch (java.io.IOException e) { }</pre>"
   },
   {
    "type": "basic",
@@ -333,7 +362,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations",
+   "example": "<pre>try {\n    var bytes = \"hello\".getBytes(java.nio.charset.StandardCharsets.UTF_8);\n    try (var gz = new java.util.zip.GZIPOutputStream(new java.io.ByteArrayOutputStream())) { gz.write(bytes); }  // one stream\n    try (var zip = new java.util.zip.ZipOutputStream(new java.io.ByteArrayOutputStream())) { zip.putNextEntry(new java.util.zip.ZipEntry(\"a.txt\")); zip.write(bytes); zip.closeEntry(); }  // named entries\n} catch (Exception e) { }</pre>"
   }
  ]
 }

@@ -27,7 +27,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int a1 = 1;             // a digit may follow the first character\nString c\\u00e9 = \"x\";   // so may another Java letter\nint _x2 = 3;            // underscore and digits are allowed\nSystem.out.println(a1 + c\\u00e9 + _x2);</pre>"
   },
   {
    "type": "basic",
@@ -93,7 +94,8 @@
    "tags": [
     "type::gotcha"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int \\u0041 = 1;          // U+0041 written as an escape: the identifier A\nint \\u0391 = 2;          // Greek Alpha looks the same but is U+0391: a different code point\nSystem.out.println(A + \" vs \" + \\u0391);  // 1 vs 2: two distinct identifiers</pre>"
   },
   {
    "type": "basic",
@@ -126,7 +128,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int \\u4e2d\\u6587 = 1;   // 中文: Chinese letters are Java letters\nint \\u03b1\\u03b2 = 2;   // αβ: Greek letters\nint \\u041f\\u0440\\u0438\\u0432\\u0435\\u0442 = 3; // Привет: Cyrillic letters\nSystem.out.println(\\u4e2d\\u6587 + \\u03b1\\u03b2 + \\u041f\\u0440\\u0438\\u0432\\u0435\\u0442); // all compile as identifiers</pre>"
   }
  ]
 }

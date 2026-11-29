@@ -14,7 +14,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>Stage stage = new Stage();                              // window\nScene scene = new Scene(new VBox(new Button(\"OK\")));    // root of the node graph\nstage.setScene(scene);\nstage.show();</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>javafx.scene.Node label = new javafx.scene.control.Label(\"hi\");    // every scene-graph component is a Node\njavafx.scene.Node rect = new javafx.scene.shape.Rectangle(10, 10);  // shapes too\njavafx.scene.Group root = new javafx.scene.Group(label, rect);     // the scene graph holds Nodes</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// imports: javafx.stage.Stage, javafx.scene.Scene, javafx.scene.layout.StackPane, javafx.scene.control.Label\nStage window = new Stage();   // a window in the application\nwindow.setTitle(\"Demo\");\nwindow.setScene(new Scene(new StackPane(new Label(\"Hello\")), 300, 200));\nwindow.show();</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>Region pane = new HBox(new Button(\"A\"), new Button(\"B\"));   // Region is the base class\npane.getChildren().add(new Button(\"C\"));   // panes arrange their children\npane.setStyle(\"-fx-background-color: lightgray;\");   // styleable region\nSystem.out.println(pane.getChildren().size());   // 3</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>HBox row = new HBox(new Button(\"A\"), new Button(\"B\"));   // children laid out horizontally\nVBox col = new VBox(new Button(\"A\"), new Button(\"B\"));   // children laid out vertically\nSystem.out.println(row.getOrientation() + \" \" + col.getOrientation());   // HORIZONTAL VERTICAL</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// imports: javafx.scene.layout.FlowPane, javafx.scene.control.Button\nFlowPane flow = new FlowPane();   // children in a row\nflow.getChildren().addAll(new Button(\"A\"), new Button(\"B\"), new Button(\"C\"));\nflow.setPrefWrapLength(120);   // wraps to the next line when space runs out</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// imports: javafx.scene.layout.FlowPane-like layout, javafx.scene.control.Button\nGridPane grid = new GridPane();\ngrid.add(new Button(\"A\"), 0, 0);   // column 0, row 0\ngrid.add(new Label(\"B\"), 1, 0, 2, 1);   // spans 2 columns in that row</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>javafx.scene.layout.TilePane pane = new javafx.scene.layout.TilePane();\npane.getChildren().addAll(new javafx.scene.control.Button(\"A\"), new javafx.scene.control.Button(\"B\"), new javafx.scene.control.Button(\"C\"));\npane.setPrefColumns(2);   // grid of equally sized tiles</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>Group g = new Group(new Button(\"A\"), new Button(\"B\"));   // no layout; sized to children\nPane p = new Pane(new Button(\"A\"), new Button(\"B\"));   // resizable Region\np.setPrefSize(200, 100); p.setStyle(\"-fx-background-color: gray;\");   // styleable\nSystem.out.println(g.getChildren().size() + \" \" + p.getChildren().size());   // 2 2</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>Canvas canvas = new Canvas(200, 100);\nGraphicsContext gc = canvas.getGraphicsContext2D();   // immediate-mode drawing\nImage image = new Image(\"file:pic.png\");\ngc.strokeLine(0, 0, 200, 100);   // path\ngc.fillText(\"hi\", 10, 20); gc.drawImage(image, 0, 0);   // text, image, pixel-level control</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>Button b = new Button(\"OK\");\nScene scene = new Scene(new VBox(b));\nb.setId(\"save\"); b.getStyleClass().add(\"primary\");   // id and style class selectors\nb.setStyle(\"-fx-font-size: 14px;\");   // CSS\nscene.getStylesheets().add(\"app.css\");   // Button, #save, .primary</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// JavaFX Property: an observable value you can listen to and bind\njavafx.beans.property.SimpleStringProperty name = new javafx.beans.property.SimpleStringProperty(\"a\");\njavafx.beans.property.StringProperty copy = new javafx.beans.property.SimpleStringProperty();\ncopy.bind(name);\nname.addListener((obs, oldValue, newValue) -&gt; System.out.println(newValue));\nname.set(\"b\");</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>Button b = new Button(\"start\");\nPlatform.runLater(() -> b.setText(\"done\"));   // JavaFX Application Thread only\n// new Thread(() -> b.setText(\"done\")).start();   // off-thread scene graph edit: illegal</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// JavaFX background work: Task on an ExecutorService; UI updates in handlers\njavafx.scene.control.Label label = new javafx.scene.control.Label();\njavafx.concurrent.Task&lt;Integer&gt; task = new javafx.concurrent.Task&lt;&gt;() {\n  protected Integer call() { return 42; } };\ntask.setOnSucceeded(e -&gt; label.setText(String.valueOf(task.getValue())));\njava.util.concurrent.Executors.newSingleThreadExecutor().execute(task);</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>var a = new javafx.scene.control.CheckBox(\"A\");\nvar b = new javafx.scene.control.CheckBox(\"B\");           // checkboxes toggle independently\nvar group = new javafx.scene.control.ToggleGroup();\nvar r1 = new javafx.scene.control.RadioButton(\"X\"); r1.setToggleGroup(group);\nvar r2 = new javafx.scene.control.RadioButton(\"Y\"); r2.setToggleGroup(group);  // one selected</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>ChoiceBox<String> fixed = new ChoiceBox<>(FXCollections.observableArrayList(\"a\", \"b\")); // simple fixed list\nComboBox<String> editable = new ComboBox<>();\neditable.setEditable(true);   // ComboBox is editable and richer\neditable.getItems().addAll(\"a\", \"b\", \"c\");</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// imports: javafx.scene.control.TableView, TableColumn; javafx.collections.FXCollections\nTableView&lt;Person&gt; table = new TableView&lt;&gt;();\nTableColumn&lt;Person, String&gt; nameCol = new TableColumn&lt;&gt;(\"Name\");\nnameCol.setCellValueFactory(cell -> cell.getValue().nameProperty());   // reads a property off the row object\ntable.getColumns().add(nameCol);\ntable.setItems(FXCollections.observableArrayList(new Person(\"Ada\")));</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>javafx.scene.shape.Rectangle r = new javafx.scene.shape.Rectangle(10, 10);\nr.setTranslateX(20);              // translate applied on top of layout\nr.setRotate(45);                  // rotate likewise\nr.setScaleX(2); r.setShearX(0.5); // scale and shear likewise</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>javafx.scene.shape.Rectangle r = new javafx.scene.shape.Rectangle(80, 40);\nr.setEffect(new javafx.scene.effect.DropShadow());   // drop shadow\nr.setEffect(new javafx.scene.effect.GaussianBlur()); // blur\nr.setEffect(new javafx.scene.effect.Glow());         // glow\nr.setEffect(new javafx.scene.effect.Reflection());   // reflection</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// imports: javafx.animation.FadeTransition, Timeline, KeyFrame; javafx.scene.shape.Rectangle\nRectangle box = new Rectangle(20, 20, Color.RED);\nFadeTransition fade = new FadeTransition(java.time.Duration.seconds(1), box);\nfade.setFromValue(1); fade.setToValue(0); fade.play();   // a transition\nTimeline tl = new Timeline(new KeyFrame(Duration.seconds(1), e -> box.setTranslateX(50)));\ntl.play();   // a timeline with keyframes</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// WebView embeds a web engine: render HTML and run JavaScript (needs JavaFX)\njavafx.scene.web.WebView view = new javafx.scene.web.WebView();\njavafx.scene.web.WebEngine engine = view.getEngine();\nengine.loadContent(\"&lt;h1&gt;Hello&lt;/h1&gt;\");\nengine.executeScript(\"document.title\");</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>// JavaFX modal dialogs for picking a file or a directory\njavafx.stage.FileChooser fc = new javafx.stage.FileChooser();\njavafx.stage.DirectoryChooser dc = new javafx.stage.DirectoryChooser();\njavafx.stage.Stage stage = new javafx.stage.Stage();\njava.io.File file = fc.showOpenDialog(stage);\njava.io.File dir = dc.showDialog(stage);</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::javafx"
    ],
-   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core"
+   "merge_into": "00 Java Roadmap::14 JavaFX::01 JavaFX Core",
+   "example": "<pre>javafx.scene.media.Media m = new javafx.scene.media.Media(\"https://example.com/a.mp4\");\njavafx.scene.media.MediaPlayer player = new javafx.scene.media.MediaPlayer(m);\njavafx.scene.media.MediaView view = new javafx.scene.media.MediaView(player); // plays and shows audio/video</pre>"
   }
  ]
 }

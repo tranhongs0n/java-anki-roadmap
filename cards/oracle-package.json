@@ -58,7 +58,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>java.lang.Package p = Object.class.getPackage();\nSystem.out.println(p.isCompatibleWith(\"1.8\")); // true: this package's spec version is >= the desired one</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +70,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>java.lang.Package p = Object.class.getPackage();\nString impl = p.getImplementationVersion(); // no specified syntax: no ordering\nSystem.out.println(impl.equals(\"21.0.1\"));  // equality is the only meaningful comparison</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +93,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::02 Annotations"
+   "merge_into": "00 Java Roadmap::03 Language Features::02 Annotations",
+   "example": "<pre>// file: package-info.java\n@Deprecated\npackage demo;   // annotates the whole package\n// java.lang.Package implements AnnotatedElement: Demo.class.getPackage().getAnnotation(Deprecated.class) reads it at runtime</pre>"
   }
  ]
 }
