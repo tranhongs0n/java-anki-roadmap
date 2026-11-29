@@ -823,7 +823,7 @@
      "tags": [
       "type::rule"
      ],
-     "example": "<pre>var count = 0;                // local: fine\n// class C { var field = 1; } // error: var is not allowed for fields</pre>"
+     "example": "<pre>class C {\n    // var field = 1;             // error: 'var' is not allowed here\n    // void m(var x) { }          // error: 'var' is not allowed here\n    // C(var x) { }               // error: 'var' is not allowed here\n    void m() { var local = 1; }   // local in a method: fine\n    C() { var inCtor = 2; }       // local in a constructor: fine\n}</pre>"
     },
     {
      "type": "basic",
