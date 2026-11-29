@@ -1,0 +1,54 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::03 Data Types",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::data-types"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "Is <code>int flags = 0b0000_1010</code> an example of bit masking?",
+   "back": "No - it is a binary literal for the value 10",
+   "extra": "The 0b prefix only chooses how the number is written; this literal means 8 + 2. Masking starts when a separate mask is combined with &, | or ^ to select certain bits of a value.",
+   "source": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-3.html#jls-3.10.1",
+   "tags": [
+    "type::gotcha"
+   ],
+   "example": "<pre>int a = 10;\nint b = 0x0A;\nint c = 0b0000_1010;   // all three are the value 10</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What is a bit mask?",
+   "back": "A value whose 1s mark the bit positions you want to affect",
+   "extra": "With &, | or ^, the 1 bits select positions while the 0 bits leave everything else alone. The mask is a tool applied to a value, not the data being stored.",
+   "source": "https://baeldung.com/java-bitmasking",
+   "tags": [
+    "type::definition"
+   ],
+   "example": "<pre>int flags = 0b0000_1010;\nint mask = 0b0000_0010;   // open only bit 1\nboolean hasBit1 = (flags & mask) != 0;   // true</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What values should four independent flags use so each occupies one bit?",
+   "back": "Powers of two - bit k is <code>1 << k</code>",
+   "extra": "READ=1, WRITE=2, DELETE=4 and ADMIN=8 have no overlapping bits, so every combination has a distinct value. Combining permissions is then a bitwise OR.",
+   "source": "https://baeldung.com/java-integer-specify-single-multiple-bits",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>final int READ = 1, WRITE = 2, DELETE = 4, ADMIN = 8;\nint perms = READ | WRITE | ADMIN;   // 0b1011</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "In bit masking, what is the difference between the stored value and the mask?",
+   "back": "The value holds the on/off states; the mask selects which bits to read or change",
+   "extra": "For instance, 0b0000_1010 says which permissions are enabled, while 0b0000_0010 picks only bit 1 for an operation. Using the state as the mask would touch unrelated bits.",
+   "source": "https://baeldung.com/java-bitmasking",
+   "tags": [
+    "type::definition"
+   ],
+   "example": "<pre>int value = 0b0000_1010;   // state: bits 1 and 3 on\nint mask  = 0b0000_0010;   // tool: select bit 1\nint picked = value & mask; // 0b0010</pre>"
+  }
+ ]
+}
