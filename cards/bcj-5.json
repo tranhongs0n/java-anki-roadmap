@@ -14,7 +14,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>try {\n    java.lang.reflect.Method m = String.class.getMethod(\"valueOf\", int.class);\n    Object v = m.invoke(null, 42); // null instance argument for a static method\n} catch (ReflectiveOperationException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>java -cp \"lib/*:build/classes\" com.example.App    # Unix separator ':'\njava -cp \"lib\\*;build\\classes\" com.example.App    # Windows separator ';' </pre>"
   },
   {
    "type": "basic",
@@ -48,7 +50,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>javac --release 8 A.java    # compiles against the Java 8 API AND emits Java 8 bytecode\njavac -source 8 -target 8 A.java  # bytecode version only; API may be newer</pre>"
   },
   {
    "type": "basic",
@@ -59,7 +62,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>javac -source 8 -target 8 App.java   # links against current JDK class library\njavac --release 8 App.java           # links against Java 8 API signatures</pre>"
   },
   {
    "type": "basic",
@@ -70,7 +74,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::02 Annotations"
+   "merge_into": "00 Java Roadmap::03 Language Features::02 Annotations",
+   "example": "<pre>class Ex {\n  @java.lang.annotation.Retention(java.lang.annotation.RetentionPolicy.CLASS) @interface Hidden {}\n  @Hidden int f;\n  static void m() throws Exception { System.out.println(Ex.class.getDeclaredField(\"f\").getAnnotations().length); } // 0\n}</pre>"
   },
   {
    "type": "basic",
@@ -81,7 +86,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>// package-info.java (a file, not a method body):\n/** Package-level Javadoc lives here. */\npackage com.example.demo;</pre>"
   },
   {
    "type": "basic",
@@ -92,7 +98,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::04 Static Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::04 Static Keyword",
+   "example": "<pre>class Util { static int twice(int n) { return n + n; } }\nclass Singleton { static final Singleton ONLY = new Singleton(); private Singleton() {} }\nclass Demo { int x = Util.twice(3); Singleton s = Singleton.ONLY; }</pre>"
   },
   {
    "type": "basic",
@@ -103,7 +110,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::17 Serialization"
+   "merge_into": "00 Java Roadmap::17 Serialization",
+   "example": "<pre>class Gadget implements java.io.Serializable {\n  private void readObject(java.io.ObjectInputStream in) throws java.io.IOException { System.out.println(\"code runs in readObject\"); }\n}\n// a crafted byte stream triggers this class's readObject during deserialization</pre>"
   },
   {
    "type": "basic",
@@ -114,7 +122,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::04 Static Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::04 Static Keyword",
+   "example": "<pre>class Consts { static final int N = 3; static final String S = \"hi\"; } // constant expressions\nclass Ex { static void m() { System.out.println(Consts.N + Consts.S); } } // inlined into the caller</pre>"
   },
   {
    "type": "basic",
@@ -125,7 +134,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>class Secret { private String hint() { return \"hi\"; } }\nclass Ex { public static void main(String[] a) throws Exception {\n  var m = Secret.class.getDeclaredMethod(\"hint\");\n  m.setAccessible(true);\n  System.out.println(m.invoke(new Secret())); } }</pre>"
   },
   {
    "type": "basic",
@@ -136,7 +146,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>class Holder { private int n = 7; }\nclass Ex { static void m() throws Exception {\n  Holder h = new Holder(); java.lang.reflect.Field f = Holder.class.getDeclaredField(\"n\");\n  f.setAccessible(true); f.setInt(h, 9); // access check bypassed; value still belongs to h\n} }</pre>"
   },
   {
    "type": "basic",
@@ -147,7 +158,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>interface Marker { }\nenum Color implements Marker { RED, GREEN }\nclass Demo { Color c = Color.RED; } // cannot extend a class: already extends java.lang.Enum</pre>"
   },
   {
    "type": "basic",
@@ -158,7 +170,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>char c = '\\u2160'; // ROMAN NUMERAL ONE, category Nl (letter number)\nboolean a = Character.isLetter(c); // false\nboolean b = Character.isAlphabetic(c); // true: letter numbers and other alphabetic marks count</pre>"
   },
   {
    "type": "basic",
@@ -181,7 +194,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>Runtime.getRuntime().addShutdownHook(new Thread(() -&gt; System.out.println(\"hook runs\")));\ntry { System.exit(0); } finally { System.out.println(\"finally skipped\"); } // exit ends the JVM first</pre>"
   },
   {
    "type": "basic",
@@ -192,7 +206,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>System.gc(); // a suggestion the JVM may ignore\nString flag = \"-XX:+DisableExplicitGC\"; // makes explicit GC a no-op</pre>"
   },
   {
    "type": "basic",
@@ -203,7 +218,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>int i = 5, a = i++, b = ++i;\nSystem.out.println(a + \" \" + b + \" \" + i);</pre>"
   },
   {
    "type": "basic",
@@ -214,7 +230,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>java.util.function.BiFunction&lt;Integer, Integer, Integer&gt; sum = (a, b) -&gt; a + b;\nint r = sum.apply(2, 3);</pre>"
   },
   {
    "type": "basic",
@@ -225,7 +242,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>java.util.function.Predicate&lt;String&gt; p = s -&gt; s.isEmpty();\njava.util.function.Predicate&lt;String&gt; q = java.util.function.Predicate.not(p); // Java 11+\njava.util.function.Predicate&lt;String&gt; r = p.negate();\nSystem.out.println(q.test(\"\") + \" \" + r.test(\"x\"));</pre>"
   },
   {
    "type": "basic",
@@ -236,7 +254,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>java.util.function.Predicate&lt;String&gt; p1 = s -&gt; s.isEmpty(), p2 = s -&gt; s.length() &gt; 3;\nboolean a = p1.or(p2).test(\"hello\"), b = p1.and(p2).test(\"\"), c = p1.negate().test(\"x\");</pre>"
   },
   {
    "type": "basic",
@@ -247,7 +266,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>java.util.function.Function&lt;Integer, java.util.function.Function&lt;Integer, Integer&gt;&gt; add = a -&gt; b -&gt; a + b;\nint sum = add.apply(2).apply(3);</pre>"
   },
   {
    "type": "basic",
@@ -258,7 +278,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>// MethodHandle: typed, direct reference the JIT can inline; reflection uses getMethod/invoke.\njava.lang.invoke.MethodType mt = java.lang.invoke.MethodType.methodType(int.class, String.class);\ntry {\n  java.lang.invoke.MethodHandle mh = java.lang.invoke.MethodHandles.lookup().findVirtual(String.class, \"length\", mt);\n  int len = (int) mh.invokeExact(\"abc\"); System.out.println(len);\n} catch (Throwable t) { throw new RuntimeException(t); }</pre>"
   },
   {
    "type": "basic",
@@ -269,7 +290,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class C { int f; static int s; }\nclass Ex { static void m() throws Exception { // typed handles with defined memory semantics\n  java.lang.invoke.VarHandle vf = java.lang.invoke.MethodHandles.lookup().findVarHandle(C.class, \"f\", int.class);\n  java.lang.invoke.VarHandle va = java.lang.invoke.VarHandle.arrayElementHandle(int[].class);\n  java.lang.invoke.VarHandle vs = java.lang.invoke.MethodHandles.lookup().findStaticVarHandle(C.class, \"s\", int.class);\n} }</pre>"
   },
   {
    "type": "basic",
@@ -280,7 +302,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection"
+   "merge_into": "00 Java Roadmap::02 Object Model::22 Reflection",
+   "example": "<pre>java.lang.reflect.InvocationHandler h = (proxy, method, args) -&gt; {\n    System.out.println(\"call: \" + method.getName()); return null; };\nObject p = java.lang.reflect.Proxy.newProxyInstance(Runnable.class.getClassLoader(),\n    new Class&lt;?&gt;[] { Runnable.class }, h); // generated class implements Runnable\n((Runnable) p).run(); // routed to the InvocationHandler</pre>"
   },
   {
    "type": "basic",
@@ -291,7 +314,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Bad { static { if (System.nanoTime() &gt; 0) throw new RuntimeException(\"init failed\"); } }\nclass Ex { static void m() {\n  try { Class.forName(\"no.Such\"); } catch (ClassNotFoundException e) { System.out.println(\"explicit load\"); }\n  try { new Bad(); } catch (ExceptionInInitializerError e) { System.out.println(\"first use\"); }\n  try { new Bad(); } catch (NoClassDefFoundError e) { System.out.println(\"later use\"); } } }</pre>"
   },
   {
    "type": "basic",
@@ -302,7 +326,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>java.time.DayOfWeek[] a = java.time.DayOfWeek.values();\njava.time.DayOfWeek[] b = java.time.DayOfWeek.values();\nSystem.out.println(a != b); // values() returns a fresh copy on every call</pre>"
   },
   {
    "type": "basic",
@@ -313,7 +338,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>java.util.List&lt;String&gt; strings = new java.util.ArrayList&lt;&gt;();\njava.util.List&lt;Integer&gt; ints = new java.util.ArrayList&lt;&gt;();\nboolean sameClass = strings.getClass() == ints.getClass();</pre>"
   },
   {
    "type": "basic",
@@ -324,7 +350,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>class TypeToken&lt;T&gt; { }\nclass Demo { java.lang.reflect.Type type = new TypeToken&lt;java.util.List&lt;String&gt;&gt;() { }.getClass().getGenericSuperclass(); }</pre>"
   },
   {
    "type": "basic",
@@ -335,7 +362,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>class Box&lt;E&gt; { E item; &lt;T&gt; Box(T value) { System.out.println(value); } }\nclass Demo { Box&lt;String&gt; b = new Box&lt;String&gt;(42); } // constructor T is independent of E</pre>"
   },
   {
    "type": "basic",
@@ -346,7 +374,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods"
+   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods",
+   "example": "<pre>int r1x = 0, r1y = 0, r1w = 10, r1h = 10;\nint r2x = 5, r2y = 5, r2w = 10, r2h = 10;\nboolean overlap = r1x < r2x + r2w && r2x < r1x + r1w\n  && r1y < r2y + r2h && r2y < r1y + r1h; // both axes\nSystem.out.println(overlap); // true</pre>"
   },
   {
    "type": "basic",
@@ -357,7 +386,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods"
+   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods",
+   "example": "<pre>double deg = 90;\ndouble rad = Math.toRadians(deg); // pi/2\ndouble s = Math.sin(rad); // 1.0 - sin takes radians, not degrees</pre>"
   },
   {
    "type": "basic",
@@ -368,7 +398,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>final class Box { @Deprecated protected void finalize() throws Throwable { super.finalize(); } } // GC hook, deprecated\nclass Ex { static void m() {\n  final int N = 1; // final member/method/class: no reassign/override/extend\n  try { System.out.println(N); } finally { System.out.println(\"always runs\"); }\n} }</pre>"
   },
   {
    "type": "basic",
@@ -379,7 +410,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>Thread.setDefaultUncaughtExceptionHandler((t, e) -&gt; System.out.println(t.getName() + \": \" + e));\nThread t = new Thread(() -&gt; { throw new RuntimeException(\"boom\"); }); // no per-thread handler\nt.start();</pre>"
   },
   {
    "type": "basic",
@@ -390,7 +422,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>java.util.List&lt;Object&gt; cache = new java.util.ArrayList&lt;&gt;();\ncache.add(new Object()); // static collections and caches without eviction retain values\njava.lang.ThreadLocal&lt;Object&gt; slot = new java.lang.ThreadLocal&lt;&gt;();\nslot.set(new Object()); // unremoved listeners and pooled-thread ThreadLocals also retain</pre>"
   },
   {
    "type": "basic",
@@ -401,7 +434,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Sizes { // Java has no sizeof operator\n  static java.lang.instrument.Instrumentation inst; // supplied by a javaagent\n  long bytes(Object o) { return inst.getObjectSize(o); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -412,7 +446,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>class Ex { static void m() throws java.awt.AWTException {\n  java.awt.Rectangle rect = new java.awt.Rectangle(0, 0, 100, 100);\n  java.awt.image.BufferedImage img = new java.awt.Robot().createScreenCapture(rect); // BufferedImage\n} }</pre>"
   },
   {
    "type": "basic",
@@ -423,7 +458,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.File in = new java.io.File(\"in.png\"), out = new java.io.File(\"out.png\");\ntry {\n  java.awt.image.BufferedImage img = javax.imageio.ImageIO.read(in);\n  javax.imageio.ImageIO.write(img, \"png\", out);\n} catch (java.io.IOException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -434,7 +470,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>Manifest-Version: 1.0\nMain-Class: com.example.App\nClass-Path: lib/dep.jar</pre>"
   },
   {
    "type": "basic",
@@ -445,7 +482,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.Timer t = new java.util.Timer();\nt.schedule(new java.util.TimerTask() { public void run() { throw new RuntimeException(); } }, 0); // its single thread dies\njava.util.concurrent.ScheduledExecutorService es = java.util.concurrent.Executors.newScheduledThreadPool(2);\nes.schedule(() -> { throw new RuntimeException(); }, 0, java.util.concurrent.TimeUnit.MILLISECONDS); // pool survives</pre>"
   },
   {
    "type": "basic",
@@ -456,7 +494,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>interface Ping extends java.rmi.Remote { String ping() throws java.rmi.RemoteException; }\nclass PingImpl extends java.rmi.server.UnicastRemoteObject implements Ping {\n  public PingImpl() throws java.rmi.RemoteException {} public String ping() { return \"pong\"; }\n}\n// the client calls a stub implementing Ping; the stub forwards the call to the server's skeleton</pre>"
   },
   {
    "type": "basic",
@@ -467,7 +506,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>java.util.function.Function&lt;String, Integer&gt; ref = String::length;\njava.util.function.Function&lt;String, Integer&gt; lambda = s -&gt; s.length();\nboolean same = ref.apply(\"abc\").equals(lambda.apply(\"abc\"));</pre>"
   },
   {
    "type": "basic",
@@ -478,7 +518,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre># assertions are off by default:\njava -ea App   # enable assertions in application classes\njava -esa App  # also enable them in system classes</pre>"
   },
   {
    "type": "basic",
@@ -489,7 +530,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking"
+   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking",
+   "example": "<pre>// Before 9: javax.xml.bind.JAXBContext shipped with the JDK\n// After 9: add a dependency (e.g. jakarta.xml.bind-api) explicitly\nObject ctx = jakarta.xml.bind.JAXBContext.newInstance(String.class);</pre>"
   },
   {
    "type": "basic",
@@ -500,7 +542,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>class Ex { strictfp double area(double r) {\n  return java.lang.Math.PI * r * r; // strict since Java 17 even without the modifier\n} }</pre>"
   }
  ]
 }

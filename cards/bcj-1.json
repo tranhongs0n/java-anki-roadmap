@@ -14,7 +14,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>long pid = ProcessHandle.current().pid(); // ProcessHandle arrived in Java 9\nSystem.out.println(pid);</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>String s = java.util.Objects.requireNonNull(null, \"name\"); // NPE(\"name\") immediately\nString t = java.util.Objects.requireNonNull(\"x\"); // returns \"x\" for chaining\nSystem.out.println(t.length());</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>String name = null;\nString n = java.util.Objects.requireNonNull(name, \"name must not be null\");\nString m = java.util.Objects.requireNonNull(name, () -&gt; \"built \" + System.nanoTime());</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>class Child implements Cloneable { protected Child clone() throws CloneNotSupportedException { return (Child) super.clone(); } @Deprecated void hook() { finalize(); } }\nclass Ex { static void m() throws Exception {\n  Child o = new Child(); Object p = new Object();\n  o.equals(p); o.hashCode(); o.toString(); o.getClass(); o.clone(); o.hook(); // inherited from Object\n  synchronized (p) { p.wait(1); p.notify(); p.notifyAll(); }\n} }</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.nio.ByteBuffer buf = java.nio.ByteBuffer.wrap(new byte[] {1, 2, 3});\nbyte[] a = new byte[buf.remaining()]; buf.get(a); // read remaining bytes\nbyte[] b = buf.hasArray() ? buf.array() : a; // array() only when hasArray()</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>byte[] bytes = {1, 2, 3};\njava.nio.ByteBuffer buf = java.nio.ByteBuffer.wrap(bytes); // zero-copy\nbytes[0] = 9;\nSystem.out.println(buf.get(0)); // 9: the buffer shares the array</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>interface Service { void run(); }\nabstract class Base { }\nclass Impl extends Base implements Service { public void run() { } Service s = new Impl(); } // new Service()/new Base() fails</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>final boolean DEBUG = false;\nif (DEBUG) System.out.println(\"debug\"); // still compiled: Java has no preprocessor branch removal</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>// javac: package com.example.missing does not exist\n// fix the import or put the dependency on the classpath / module path\nString cp = System.getProperty(\"java.class.path\");</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::17 Serialization"
+   "merge_into": "00 Java Roadmap::17 Serialization",
+   "example": "<pre>class NotSer { }\nclass Data implements java.io.Serializable { NotSer field = new NotSer(); } // non-transient, not Serializable\nclass Ex { static void m() throws Exception {\n  java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();\n  new java.io.ObjectOutputStream(out).writeObject(new Data()); // NotSerializableException\n} }</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::17 Serialization"
+   "merge_into": "00 Java Roadmap::17 Serialization",
+   "example": "<pre>class Data implements java.io.Serializable {\n  transient String cache = \"temp\"; // skipped by default serialization\n  private void writeObject(java.io.ObjectOutputStream o) throws java.io.IOException { o.defaultWriteObject(); o.writeObject(cache); }\n  private void readObject(java.io.ObjectInputStream i) throws java.io.IOException, ClassNotFoundException { i.defaultReadObject(); cache = (String) i.readObject(); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>String[] strings = {\"a\", \"b\"};\nObject[] objects = strings; // arrays are covariant\nobjects[0] = 42; // compiles, throws ArrayStoreException at runtime</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>java.util.List&lt;?&gt; xs = java.util.List.of(\"a\"); // element type is capture#1 of ?\nObject first = xs.get(0); // capture widens to Object\n// xs.add(\"b\"); // error: incompatible types: String cannot be converted to capture#1 of ?</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>java -Djava.net.preferIPv4Stack=true MyApp\n# JVM prefers IPv4 sockets over IPv6 where possible</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::16 Swing GUI"
+   "merge_into": "00 Java Roadmap::16 Swing GUI",
+   "example": "<pre>String text = \"copy me\";\njava.awt.Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new java.awt.datatransfer.StringSelection(text), null);</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>java.util.function.Function&lt;String, Integer&gt; f = String::length;\nint n = f.apply(\"abcd\"); // method reference supplies the callable</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>String a = null;\nString b = java.util.Objects.requireNonNullElse(a, \"default\"); // \"default\"\nString c = java.util.Objects.requireNonNullElse(\"x\", \"default\"); // \"x\"\nSystem.out.println(b + \" \" + c);</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::12 Documentation::02 Javadoc"
+   "merge_into": "00 Java Roadmap::12 Documentation::02 Javadoc",
+   "example": "<pre>/** Returns w * h. &lt;p&gt; The first sentence is the summary.\n * &lt;p&gt; Each new paragraph starts with &lt;p&gt;. */\nclass Shape { double area(double w, double h) { return w * h; } }</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>// java.lang.classfile exists from JDK 24 (JEP 484), not on this JDK\nbyte[] bytes = new byte[0];\njava.lang.classfile.ClassFile.of().parse(bytes);</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>record Point(double x, double y) { }\nclass Ex { static void m() {\n  Point p = new Point(1.0, 2.0);\n  System.out.println(p.x() + \",\" + p.y()); } }</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Base { Base(int n) { } }\nclass Child extends Base {\n  Child(int n) { int doubled = n * 2; super(doubled); }  // Java 25: statement before super(...)\n}\n// JDK 25 (LTS, Sep 2025): flexible constructor bodies</pre>"
   }
  ]
 }

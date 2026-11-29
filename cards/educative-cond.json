@@ -14,7 +14,8 @@
    "tags": [
     "type::conditional"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>int n = 5;\nif (n &gt; 10) { System.out.println(\"big\"); }\nelse if (n &gt; 3) { System.out.println(\"medium\"); }   // first true branch wins\nelse { System.out.println(\"small\"); }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::conditional"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>int score = 40;\nString grade;\nif (score &gt;= 60) grade = \"pass\"; else grade = \"fail\";\nSystem.out.println(grade);   // fail: else is the default branch</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::conditional"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>String day = \"Tue\";\nswitch (day) {\n    case \"Mon\": System.out.println(\"Monday\"); break;\n    case \"Tue\": System.out.println(\"Tuesday\"); break;\n    default: System.out.println(\"other\");\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::conditional"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>int n = 9;\nswitch (n) { case 1: System.out.println(\"one\"); break; case 2: System.out.println(\"two\"); }\nSystem.out.println(\"after switch\");   // no case matched, no default ran</pre>"
   }
  ]
 }

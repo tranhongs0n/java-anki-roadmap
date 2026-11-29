@@ -14,7 +14,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Engine { }\nclass Car { Engine engine; }      // aggregation: whole-part, HAS-A\nclass Driver { Car car; }         // association: any relationship\nclass Ex { static void m() { Engine e = new Engine(); Car c = new Car(); c.engine = e; } }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Course { }\nclass Student { Course course; }   // Student knows Course\nclass Ex { static void m() { Student s = new Student(); s.course = new Course(); } }\n// Course has no field referring back to Student</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::16 Swing GUI"
+   "merge_into": "00 Java Roadmap::16 Swing GUI",
+   "example": "<pre>java.awt.Frame awt = new java.awt.Frame();           // native peer, platform-dependent\njavax.swing.JFrame swing = new javax.swing.JFrame();  // lightweight, drawn by Java, portable</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>StringBuffer a = new StringBuffer();\na.append(\"x\");                     // synchronized methods\nStringBuilder b = new StringBuilder();\nb.append(\"y\");                     // not synchronized, faster</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String s = \"\";\nfor (int i = 0; i &lt; 3; i++) s += i;   // each += makes a new String\nStringBuilder b = new StringBuilder();\nfor (int i = 0; i &lt; 3; i++) b.append(i); // appends in place</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods"
+   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods",
+   "example": "<pre>class Sum { static int of(int... xs) { int t = 0; for (int x : xs) t += x; return t; } }\nclass Ex { static void m() {\n  System.out.println(Sum.of() + \" \" + Sum.of(1, 2, 3)); } }</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>System.out.println(Math.addExact(Integer.MAX_VALUE, 1));       // ArithmeticException\nSystem.out.println(Math.subtractExact(Integer.MIN_VALUE, 1));  // ArithmeticException\nSystem.out.println(Math.multiplyExact(Integer.MAX_VALUE, 2));  // ArithmeticException</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>class Ex {\n  static void deep() { throw new IllegalStateException(\"boom\"); }\n  static void middle() { deep(); }   // uncaught: propagates up\n  static void top() { try { middle(); } catch (IllegalStateException e) { } }\n}</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>interface I { default int d() { return 1; } static int s() { return 2; } }\nclass Ex { static void m() {\n  Runnable r = () -&gt; { };\n  long n = java.util.stream.Stream.of(1, 2).count();\n  java.util.Optional&lt;Integer&gt; o = java.util.Optional.of(1); java.time.LocalDate d = java.time.LocalDate.of(2024, 1, 1);\n} }</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>// module-info.java: module demo { }\ninterface I { private int twice(int n) { return n * 2; } default int f() { return twice(2); } }\nvar xs = java.util.List.of(1, 2);      // immutable collection factory\n// jshell&gt; 1 + 1                        // REPL</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>// needs javax.servlet-api (or jakarta.servlet-api) on the build path\nclass HelloServlet extends javax.servlet.http.HttpServlet {\n  protected void doGet(javax.servlet.http.HttpServletRequest req,\n                       javax.servlet.http.HttpServletResponse resp) { }\n}   // runs inside a servlet container on the server</pre>"
   }
  ]
 }

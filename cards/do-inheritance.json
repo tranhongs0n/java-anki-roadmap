@@ -14,7 +14,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Transitive {\n    static class Vehicle { }\n    static class Car extends Vehicle { }\n    static class Sedan extends Car { }\n    void run() { Vehicle v = new Sedan(); System.out.println(v instanceof Vehicle); }   // true\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>Object o = \"text\";\nSystem.out.println(o instanceof Object);   // true: String extends Object\nSystem.out.println(new int[0] instanceof Object);   // arrays are Objects too</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Parent { private int n = 7; int read() { return n; } }\nclass Child extends Parent {\n    int viaMethod() { return read(); }   // n is not accessible here\n    // int direct() { return n; }   // would not compile\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>// Same package: package-private ping() is inherited; another package would not see it.\nclass Parent { void ping() { System.out.println(\"ping\"); } }\nclass Child extends Parent { void go() { ping(); } }</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class OneSuper {\n    // \"extends A, B\" does not compile in Java\n    interface Flyer { } interface Swimmer { }\n    static class Duck implements Flyer, Swimmer { }\n    void run() { Object o = new Duck(); System.out.println(o != null); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Casting {\n    static class Vehicle { }\n    static class Sedan extends Vehicle { }\n    void run() { Vehicle v = new Sedan(); System.out.println(v != null); }   // implicit upcast\n}</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>Object o = \"text\";\nString s = (String) o;   // compiles and succeeds: o really is a String\ntry { Integer n = (Integer) o; } catch (ClassCastException e) { System.out.println(\"failed\"); }</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Base { void run() { } }\nclass Sub extends Base {\n    @Override void run() { }   // compiler confirms the override\n    // @Override void ruun() { }   // error: overrides nothing\n}</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::inheritance"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::11 Abstraction"
+   "merge_into": "00 Java Roadmap::02 Object Model::11 Abstraction",
+   "example": "<pre>abstract class Shape {\n    void describe() { System.out.println(\"shape\"); }   // reusable code\n    abstract double area();   // new Shape() is illegal\n}\nclass Circle extends Shape { double area() { return 1.0; } }</pre>"
   }
  ]
 }

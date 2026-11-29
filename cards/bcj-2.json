@@ -14,7 +14,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::06 Loops"
+   "merge_into": "00 Java Roadmap::01 Foundations::06 Loops",
+   "example": "<pre>outer:\nfor (int i = 0; i &lt; 3; i++) {\n  for (int j = 0; j &lt; 3; j++) { if (i == 1) break outer; }\n}\nSystem.out.println(\"done\");</pre>"
   },
   {
    "type": "basic",
@@ -97,7 +98,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>boolean a = true, b = false;\nSystem.out.println(a == b);                       // primitive ==\nBoolean x = Boolean.TRUE, y = Boolean.TRUE;\nSystem.out.println(x != null &amp;&amp; x.equals(y));  // boxed: null check first</pre>"
   },
   {
    "type": "basic",
@@ -228,7 +230,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>int n = 2;\nint value = switch (n) { case 1 -> 10; default -> { yield 20; } }; // yield returns from the block\nSystem.out.println(value);</pre>"
   },
   {
    "type": "basic",
@@ -251,7 +254,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>java.util.function.Consumer&lt;Integer&gt; ignore = _ -&gt; { };  // Java 21 preview: _ is unnamed\n// javac --enable-preview --source 21 Ex.java</pre>"
   },
   {
    "type": "basic",
@@ -274,7 +278,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Old {\n  @Deprecated(since = \"18\", forRemoval = true)\n  protected void finalize() { super.finalize(); }\n  public static void main(String[] a) { }\n}\n// java --finalization=disabled Old   // finalization disabled (JEP 421)</pre>"
   },
   {
    "type": "basic",
@@ -333,7 +338,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Ex { static void go(int n) { go(n + 1); }\n  public static void main(String[] a) { go(0); } }\n// java -Xss256k Ex   // smaller thread stack: StackOverflowError sooner</pre>"
   },
   {
    "type": "basic",
@@ -356,7 +362,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>String user = System.getProperty(\"user.name\");\nSystem.out.println(user);</pre>"
   },
   {
    "type": "basic",
@@ -427,7 +434,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>enum Color { RED, BLUE }\nclass Ex { static void m() {\n  Object o = Color.RED;\n  System.out.println(o.getClass().isEnum() + \" \" + (o instanceof Enum)); } }</pre>"
   },
   {
    "type": "basic",

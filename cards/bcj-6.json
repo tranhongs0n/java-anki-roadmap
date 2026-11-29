@@ -14,7 +14,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>sealed interface Shape permits Circle { }\nrecord Circle(double r) implements Shape { }\nclass Demo { Object o = new Circle(1.0); } // pattern switch was preview in 17</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>Object v = \"abcdef\";\nString label = switch (v) {\n    case String s when s.length() &gt; 5 -&gt; \"long: \" + s;\n    default -&gt; \"other\";\n};</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::18 Record"
+   "merge_into": "00 Java Roadmap::02 Object Model::18 Record",
+   "example": "<pre>// Java 16 finalised: records, instanceof patterns; sealed was 2nd preview; Stream.toList\nint dummy = 0; record Point(int x, int y) {} // local record\nObject o = \"s\";\nif (o instanceof String s) System.out.println(s.length());\njava.util.List<Integer> xs = java.util.stream.Stream.of(1, 2).toList();\n// sealed interface Shape permits Circle {}  (second preview in 16)</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>sealed interface Shape permits Circle { } // sealed classes: preview in Java 15\nfinal class Circle implements Shape { } class Ex { static void m() throws Exception {\n  String html = \"\"\"\n    &lt;p&gt;hi&lt;/p&gt;\n    \"\"\"; // text blocks: final in Java 15\n  byte[] b = new byte[0]; java.lang.invoke.MethodHandles.lookup().defineHiddenClass(b, true); // hidden classes: Java 15 } }</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Java 14: helpful NPEs, final switch expressions, preview records, jpackage\nint n = 2;\nString s = switch (n) { case 1 -> \"one\"; default -> \"other\"; };\nint dummy = 0; record Point(int x) {} // preview in 14</pre>"
   },
   {
    "type": "basic",
@@ -81,7 +86,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>int day = 1; int n = switch (day) { case 1 -&gt; 10; default -&gt; 0; }; // switch expression (preview in 12)\nString both = java.util.stream.Stream.of(1, 2, 3).collect(java.util.stream.Collectors.teeing(java.util.stream.Collectors.counting(), java.util.stream.Collectors.summingInt(Integer::intValue), (c, s) -&gt; c + \":\" + s)); // teeing\nString compact = java.text.CompactNumberFormat.getCompactNumberInstance(java.util.Locale.US, java.text.NumberFormat.Style.SHORT).format(1200); // \"1.2K\"\nlong diff = java.nio.file.Files.mismatch(java.nio.file.Path.of(\"a\"), java.nio.file.Path.of(\"b\")); // Files.mismatch</pre>"
   },
   {
    "type": "basic",
@@ -92,7 +98,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>var n = 10;\n// n = \"ten\";  // error: var keeps the inferred int type\nSystem.out.println(n + 1);</pre>"
   },
   {
    "type": "basic",
@@ -103,7 +110,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::04 Static Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::04 Static Keyword",
+   "example": "<pre>class Utils {\n  private Utils() { }                       // no accidental new Utils()\n  static int twice(int n) { return n * 2; }\n}\n// class Sub extends Utils { }              // error: Utils() has private access</pre>"
   },
   {
    "type": "basic",
@@ -114,7 +122,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>class Base { }\ninterface WithName { default String name() { return \"default\"; } }\nclass Impl extends Base implements WithName { } // still gets name() while extending Base</pre>"
   },
   {
    "type": "basic",
@@ -125,7 +134,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>interface Base { static void helper() { } }\nclass Impl implements Base { } class Ex { static void m() {\n  Base.helper(); // OK: called through the interface\n  // Impl.helper(); // error: not inherited by the implementing class\n} }</pre>"
   },
   {
    "type": "basic",
@@ -136,7 +146,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>class Outer {\n  interface Nested { void run(); } // implicitly public static\n  static class Impl implements Nested { public void run() { } }\n}</pre>"
   },
   {
    "type": "basic",
@@ -147,7 +158,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::09 Generics"
+   "merge_into": "00 Java Roadmap::04 Collections::09 Generics",
+   "example": "<pre>java.util.List&lt;String&gt; names = new java.util.ArrayList&lt;&gt;();\nnames.add(\"Ada\");\njava.util.Map&lt;String, Integer&gt; ages = new java.util.HashMap&lt;&gt;();\nages.put(\"Ada\", 36);</pre>"
   },
   {
    "type": "basic",
@@ -158,7 +170,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>class Person { private String name; public String getName() { return name; } public void setName(String n) { name = n; } }\nclass Ex { static void m() { Person p = new Person(); p.setName(\"Ada\"); } } // no framework interface, no required superclass</pre>"
   },
   {
    "type": "basic",
@@ -169,7 +182,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>final class Point {\n  private final java.util.Date d;\n  Point(java.util.Date d) { this.d = new java.util.Date(d.getTime()); } // defensive copy in\n  java.util.Date date() { return new java.util.Date(d.getTime()); } // and out\n}</pre>"
   },
   {
    "type": "basic",
@@ -180,7 +194,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods"
+   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods",
+   "example": "<pre>class Ex { static void greet(String s, int times) { for (int i = 0; i &lt; times; i++) System.out.println(s); }\n  static void greet(String s) { greet(s, 1); } // overload supplies the missing argument\n  static void m() { greet(\"hi\"); greet(\"hi\", 2); } }</pre>"
   },
   {
    "type": "basic",
@@ -191,7 +206,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals"
+   "merge_into": "00 Java Roadmap::01 Foundations::04 Conditionals",
+   "example": "<pre>boolean a = false;\nboolean x = !a;\nboolean y = (a != true);\nboolean same = x == y; // both invert; !a is idiomatic</pre>"
   },
   {
    "type": "basic",
@@ -202,7 +218,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>class RegexDemo {\n  static final java.util.regex.Pattern DIGITS = java.util.regex.Pattern.compile(\"\\\\d+\");\n  boolean matches(String s) { return DIGITS.matcher(s).matches(); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -213,7 +230,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String s = \"a1 b2 c3\";\njava.util.regex.Matcher m = java.util.regex.Pattern.compile(\"\\\\d\").matcher(s);\nint n = 0; while (m.find()) n++; // loop on find()\nlong count = java.util.regex.Pattern.compile(\"\\\\d\").matcher(s).results().count(); // Java 9+\nSystem.out.println(n + \" \" + count);</pre>"
   },
   {
    "type": "basic",
@@ -224,7 +242,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>byte[] data = \"hi\".getBytes(java.nio.charset.StandardCharsets.UTF_8);\njava.util.zip.CRC32 crc = new java.util.zip.CRC32(); crc.update(data); System.out.println(crc.getValue()); // fast checksum\ntry { System.out.println(java.util.Arrays.toString(java.security.MessageDigest.getInstance(\"SHA-256\").digest(data))); }\ncatch (java.security.NoSuchAlgorithmException e) { throw new RuntimeException(e); } // cryptographic integrity</pre>"
   },
   {
    "type": "basic",
@@ -235,7 +254,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::04 Cryptography",
+   "example": "<pre>java.security.KeyPairGenerator gen = null;\ntry { gen = java.security.KeyPairGenerator.getInstance(\"RSA\"); } catch (java.security.NoSuchAlgorithmException e) { throw new RuntimeException(e); }\ngen.initialize(2048);\njava.security.KeyPair pair = gen.generateKeyPair();</pre>"
   },
   {
    "type": "basic",
@@ -246,7 +266,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>String name = \"Ada\"; int count = 3; double rate = 1.5;\nSystem.out.printf(\"%s has %d items at %.2f%%%n\", name, count, rate);</pre>"
   },
   {
    "type": "basic",
@@ -257,7 +278,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>java Hello.java   # Java 11+: launcher compiles the source in memory and runs it\n# no separate javac invocation</pre>"
   },
   {
    "type": "basic",
@@ -268,7 +290,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking"
+   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking",
+   "example": "<pre>Module m = String.class.getModule();\nSystem.out.println(m.getName() + \" \" + m.isExported(\"java.lang\") + \" \" + m.canRead(Object.class.getModule()));</pre>"
   },
   {
    "type": "basic",
@@ -279,7 +302,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>ClassLoader app = ClassLoader.getSystemClassLoader();\nClassLoader platform = app.getParent();\nSystem.out.println(app.getName() + \" \" + platform.getName() + \" \" + platform.getParent());</pre>"
   },
   {
    "type": "basic",
@@ -290,7 +314,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre># Java 10 performance work (JVM-level, not Java source):\n# - parallel full GC for G1\n# - application class-data sharing (AppCDS)\n# - thread-local handshakes</pre>"
   },
   {
    "type": "basic",
@@ -301,7 +326,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::13 Internationalization",
+   "example": "<pre>java.util.Locale loc = java.util.Locale.CANADA_FRENCH;\njava.util.ResourceBundle rb = java.util.ResourceBundle.getBundle(\"Messages\", loc);\n// resolution walks Messages_fr_CA -> Messages_fr -> Messages\nSystem.out.println(rb.getLocale());</pre>"
   }
  ]
 }

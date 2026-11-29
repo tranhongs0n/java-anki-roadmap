@@ -14,7 +14,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>String[] args = {};   // as if java Main with no arguments\nSystem.out.println(args == null);   // false\nSystem.out.println(args.length == 0);   // true</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// java Main report.txt\nString[] args = {\"report.txt\"};\nSystem.out.println(args[0]);   // first real argument, not a program name\nSystem.out.println(args.length);   // 1</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>String[] args = {\"42\", \"7\"};\nint n = Integer.parseInt(args[0]);   // conversion is explicit\nSystem.out.println(n + 1);   // 43</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// java -Dmode=fast Main a b\nString[] args = {\"a\", \"b\"};\nSystem.out.println(java.util.Arrays.toString(args));   // [a, b]\nSystem.out.println(System.getProperty(\"mode\"));   // fast: a JVM property</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// shell: java Main \"Ada Lovelace\" - quotes group the words\nString[] args = {\"Ada Lovelace\"};\nSystem.out.println(args.length);   // 1, not 2\nSystem.out.println(args[0]);   // Ada Lovelace</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>class VarargsMain {\n    public static void main(String... args) { System.out.println(args.length); }\n    // String... is String[] after erasure - both are the same method\n}</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String none = null;\nString empty = \"\";\nSystem.out.println(none == null);      // no object\nSystem.out.println(empty.length() == 0); // real String, length 0</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String s = null;\n// s.isEmpty();  // NullPointerException\nSystem.out.println(\"\".equals(s));                  // safe\nSystem.out.println(java.util.Objects.isNull(s));   // true</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String s1 = \"\";\nString s2 = \"   \\t\";\nSystem.out.println(s1.isEmpty() + \" \" + s1.isBlank());   // true true\nSystem.out.println(s2.isEmpty() + \" \" + s2.isBlank());   // false true</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::00 Overview"
+   "merge_into": "00 Java Roadmap::04 Collections::00 Overview",
+   "example": "<pre>java.util.List&lt;String&gt; empty = java.util.List.of();\nfor (String s : empty) { System.out.println(s); }   // safe: no elements\nSystem.out.println(empty.size() + \" \" + empty.stream().count());   // 0 0\njava.util.List&lt;String&gt; nil = null;\n// nil.size() would throw NullPointerException</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays"
+   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays",
+   "example": "<pre>int[] empty = new int[0];\nfor (int x : empty) { System.out.println(x); }   // no iterations, safe\nint[] nil = null;\nSystem.out.println(empty.length);   // 0\n// System.out.println(nil.length);   // NullPointerException</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::semantics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::10 Optionals"
+   "merge_into": "00 Java Roadmap::04 Collections::10 Optionals",
+   "example": "<pre>java.util.Optional&lt;String&gt; o = java.util.Optional.empty();\n// there is no value to dereference; callers must handle it\nSystem.out.println(o.isPresent() + \" \" + o.orElse(\"fallback\"));</pre>"
   }
  ]
 }

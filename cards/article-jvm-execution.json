@@ -14,7 +14,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// javac Demo.java -&gt; Demo.class -&gt; the JVM executes the bytecode.\nclass Demo {\n    public static void main(String[] args) { System.out.println(\"bytecode runs\"); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>try {\n    Class&lt;?&gt; c = Class.forName(\"java.lang.String\");   // finds binary form, builds Class\n    System.out.println(c.getName());\n} catch (ClassNotFoundException e) { throw new RuntimeException(e); }</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +126,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Box {\n    Box() { System.out.println(\"constructor runs\"); }\n    static Box create() { Box b = new Box(); return b; }   // heap, constructor, reference\n}</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +138,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Old {\n    @Override protected void finalize() throws Throwable { System.out.println(\"maybe never\"); }\n    public static void main(String[] args) { new Old(); }   // finalization is not guaranteed\n}</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +161,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>Thread daemon = new Thread(() -&gt; System.out.println(\"work\"));\ndaemon.setDaemon(true); daemon.start();\nSystem.out.println(\"non-daemon threads finishing ends the JVM\");\n// System.exit(0) also terminates the program</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +173,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class JustInTime {\n    static int add(int a, int b) { return a + b; }   // bytecode first, native code at run time\n    public static void main(String[] args) { for (int i = 0; i &lt; 10_000; i++) add(i, i); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +185,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Hot {\n    static int twice(int n) { return n * 2; }   // called repeatedly: a hotspot\n    public static void main(String[] args) { for (int i = 0; i &lt; 10_000; i++) twice(i); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +219,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Server {\n    static int scale(int n) { return n * 3; }   // C2 profiles, then optimises aggressively\n    public static void main(String[] args) { for (int i = 0; i &lt; 10_000; i++) scale(i); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +231,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// The JIT recompiles hot code while the program runs, using profile data.\nint sum = 0;\nfor (int i = 0; i &lt; 1_000_000; i++) sum += i;\nSystem.out.println(sum);</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +243,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Build time: native-image Demo compiles before the program ever runs.\nclass Demo {\n    public static void main(String[] args) { System.out.println(\"native binary\"); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +255,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// AOT assumes everything reachable at run time is known at build time.\nclass Closed {\n    static void use(Object o) { System.out.println(o); }\n    public static void main(String[] args) { use(\"known at build time\"); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +267,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>// Native images start almost instantly, with no warm-up; smaller image and attack surface.\nclass Startup {\n    public static void main(String[] args) { System.out.println(\"ready immediately\"); }\n}</pre>"
   },
   {
    "type": "basic",

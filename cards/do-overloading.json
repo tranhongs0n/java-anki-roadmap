@@ -14,7 +14,8 @@
    "tags": [
     "type::overloading"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding"
+   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding",
+   "example": "<pre>class Pick {\n    static void show(Object o) { System.out.println(\"Object\"); }\n    static void show(String s) { System.out.println(\"String\"); }\n    void run() { Object x = \"hi\"; show(x); show((String) x); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::overloading"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::14 Polymorphism"
+   "merge_into": "00 Java Roadmap::02 Object Model::14 Polymorphism",
+   "example": "<pre>class Dispatch {\n    static class A { String who() { return \"A\"; } }\n    static class B extends A { @Override String who() { return \"B\"; } }\n    void run() { A declared = new B(); System.out.println(declared.who()); }   // B\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::overloading"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding"
+   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding",
+   "example": "<pre>class Surfaces {\n    static void pick(int n) { }   // pick(\"x\") would fail at compile time\n    static class A { String call() { return \"A\"; } }\n    static class B extends A { String calll() { return \"B\"; } }   // typo silently fails to override\n    void run() { A a = new B(); System.out.println(a.call()); }   // A at run time\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::overloading"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding"
+   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding",
+   "example": "<pre>class Hierarchy {\n    static class Parent { void show(int n) { System.out.println(\"int\"); } }\n    static class Child extends Parent { void show(String s) { System.out.println(\"String\"); } }\n    void run() { new Child().show(1); new Child().show(\"x\"); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::overloading"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding"
+   "merge_into": "00 Java Roadmap::02 Object Model::13 Method Overloading and Overriding",
+   "example": "<pre>class Match {\n    static class Base { Number value(int n) { return n; } }\n    static class Sub extends Base { @Override Integer value(int n) { return n + 1; } }\n    void run() { Base b = new Sub(); System.out.println(b.value(1)); }   // 2\n}</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::overloading"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::14 Polymorphism"
+   "merge_into": "00 Java Roadmap::02 Object Model::14 Polymorphism",
+   "example": "<pre>class Poly {\n    static class A { String m() { return \"A\"; } }\n    static class B extends A { String m() { return \"B\"; } }\n    String f(A a) { return \"A overload\"; } String f(B b) { return \"B overload\"; }\n    void run() { B b = new B(); System.out.println(f(b)); } void overridden() { A a = new B(); System.out.println(a.m()); }   // B at run time\n}</pre>"
   }
  ]
 }

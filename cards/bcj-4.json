@@ -86,7 +86,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { public static int version = 1; }\nclass Ex { static void m() {\n  System.out.println(Api.version);  // compiled against this field\n} }\n// after Api.version is renamed: NoSuchFieldError at run time</pre>"
   },
   {
    "type": "basic",
@@ -121,7 +122,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Broken { static { if (System.nanoTime() &gt; 0) throw new IllegalStateException(\"init\"); } }\nclass Ex { static void m() {\n  try { new Broken(); } catch (ExceptionInInitializerError e) {\n    System.out.println(e.getCause()); } } }  // java.lang.IllegalStateException: init</pre>"
   },
   {
    "type": "basic",
@@ -156,7 +158,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Outer {\n  private int n = 7;\n  class Inner { int read() { return n; } }\n}\n// javap -p Outer$Inner: synthetic this$0; older javac also emits access$000 for private access</pre>"
   },
   {
    "type": "basic",
@@ -227,7 +230,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types"
+   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
+   "example": "<pre>var name = \"Ada\";\nvar count = 10;\n// count = \"ten\";  // error: incompatible types\nSystem.out.println(name + count);</pre>"
   },
   {
    "type": "basic",
@@ -250,7 +254,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>javac --enable-preview --source 21 Ex.java   # compile with preview features\njava --enable-preview Ex                     # run with the matching JDK\n// next release: preview status expires; recompile with the new JDK's flag</pre>"
   },
   {
    "type": "basic",
@@ -441,7 +446,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::17 Serialization"
+   "merge_into": "00 Java Roadmap::17 Serialization",
+   "example": "<pre>class Data implements java.io.Serializable { int kept = 1; transient int dropped = 2; }\nclass Ex { static void m() throws Exception {\n  java.io.ObjectOutputStream out = new java.io.ObjectOutputStream(new java.io.ByteArrayOutputStream());\n  out.writeObject(new Data());   // 'dropped' is not serialized\n} }</pre>"
   },
   {
    "type": "basic",
@@ -476,7 +482,8 @@
    "tags": [
     "type::catalogue"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>class Leaky implements AutoCloseable { public void close() { throw new IllegalStateException(\"close\"); } }\nclass Ex { static void m() {\n  try (Leaky x = new Leaky()) { throw new IllegalArgumentException(\"body\"); }\n  catch (Exception e) { System.out.println(e.getSuppressed()[0].getMessage()); } } }</pre>"
   },
   {
    "type": "basic",
