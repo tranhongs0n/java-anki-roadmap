@@ -1,0 +1,9 @@
+{
+  "name": "Hermes Review Buttons (Kioku)",
+  "package": "hermes_review_buttons",
+  "version": 1,
+  "ankiweb_id": 0,
+  "author": "local",
+  "description": "Explain / Audit buttons in the reviewer, backed by Hermes on the desktop.",
+  "conflicts": []
+}

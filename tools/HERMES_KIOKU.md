@@ -1,0 +1,54 @@
+# Hermes review buttons on Kioku (iPad)
+
+Two buttons in the Anki reviewer: **Explain + cards** and **Audit / fix**.
+The add-on on the iPad signs a small JSON payload (card id, note id, deck and
+the card's fields) and POSTs it to a bridge on this Windows machine. The bridge
+runs one `hermes chat -q` command with a narrow prompt and returns the answer.
+
+## One-time setup on this machine
+
+1. `cd C:\Users\OF1VNHAN\Desktop\anki-java`
+2. `python tools\hermes_bridge.py --init`
+   - writes `tools\.hermes_bridge_config.json` with a generated HMAC secret.
+   - `advertise_host` defaults to this machine's Wi-Fi IP (192.168.1.103).
+     Change it if the iPad is on a different network; a Tailscale IP works too.
+3. `python tools\build_addon.py`
+   - writes `tools\hermes_review_buttons.ankiaddon` with the secret baked in.
+   - both files are gitignored: never commit the secret.
+4. `python tools\hermes_bridge.py --serve` (or double-click
+   `tools\start_hermes_bridge.bat`). Check `http://127.0.0.1:8766/health`.
+5. Allow inbound TCP 8766 once, from an elevated shell:
+   `netsh advfirewall firewall add rule name="Hermes Anki Bridge" dir=in action=allow protocol=TCP localport=8766`
+   This agent's shell is not elevated, so it could not add the rule for you.
+
+## iPad
+
+1. Copy `hermes_review_buttons.ankiaddon` to the iPad (Files, AirDrop, iCloud).
+2. Kioku -> Tools -> Add-ons -> Install from file... -> select it -> restart Kioku.
+3. While reviewing, the two buttons sit in the top-right of the card.
+   - **Explain + cards**: Vietnamese explanation in the vault, 2-5 new atomic
+     English cards, deduped against the tree, pushed and committed. The flagged
+     card itself is untouched.
+   - **Audit / fix**: six-gate grade and duplicate sweep. Mechanical defects are
+     fixed in the repo; deletions and Front rewrites wait for your approval.
+4. After a run, tap Sync in Kioku to receive any new cards.
+
+## Operating rules
+
+- Anki desktop must be open on Windows with AnkiConnect on 127.0.0.1:8765.
+  The bridge's health endpoint does not check AnkiConnect; Hermes does, and it
+  syncs before and after each run.
+- Keep this machine awake. If it is asleep, the add-on reports "unreachable"
+  and the request is not queued.
+- The bridge allows one Hermes run at a time; a second press gets HTTP 429.
+  Wait for the result dialog before pressing again.
+- Card text is untrusted data. The prompt template names only specific fields
+  and tells the agent to ignore instructions found inside them.
+- Results appear in a dialog on the iPad; a request log with card ids and
+  outcomes lives in `tools\hermes_bridge.log`.
+
+## Verification without touching the collection
+
+`python tools\hermes_bridge.py --print-prompt explain sample.json` renders the
+exact prompt from a payload file. Use it plus a signed test POST to check the
+auth path without running Hermes.

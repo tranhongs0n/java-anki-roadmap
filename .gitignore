@@ -11,3 +11,9 @@ books/**/existing_fronts.json
 out/flags.json
 out/examples/
 out/examples-backlog.json
+
+# Hermes <-> Kioku bridge: generated secrets and bundles must never be committed
+tools/.hermes_bridge_config.json
+tools/hermes_bridge.log
+tools/hermes_review_buttons/config.json
+tools/hermes_review_buttons.ankiaddon
