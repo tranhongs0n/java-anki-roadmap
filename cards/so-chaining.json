@@ -14,7 +14,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>class Ex {\n  static class Chain { Chain first() { return this; } Chain second() { return this; } }\n  public static void main(String[] a) { Chain c = new Chain().first().second(); System.out.println(c != null); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>class Ex {\n  static class Builder { Builder name(String n) { return this; } Ex build() { return new Ex(); } }\n  static Builder builder() { return new Builder(); }\n  public static void main(String[] a) { Ex e = builder().name(\"x\").build(); System.out.println(e); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>class Ex {\n  static class Thing { final String name; Thing(String n) { name = n; } }\n  static class Builder { private String name; Builder name(String n) { name = n; return this; }\n    Thing build() { if (name == null) throw new IllegalArgumentException(); return new Thing(name); } }\n  public static void main(String[] a) { System.out.println(new Builder().name(\"ok\").build().name); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>class Bean {\n  private int x;\n  public Bean setX(int x) { this.x = x; return this; }\n  public static void main(String[] a) throws Exception { System.out.println(Bean.class.getMethod(\"setX\", int.class).getReturnType()); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>class Ex {\n  static class Base { Base self() { return this; } }\n  static class Sub extends Base { Sub only() { return this; } }\n  public static void main(String[] a) { // new Sub().self().only(); // self() returns Base, so only() is not callable\n    new Sub().only().self(); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>import lombok.experimental.Accessors;\n@Accessors(chain = true)\nclass Bean { private String name; public Bean setName(String name) { this.name = name; return this; } }\n// lombok.accessors.chain = true in lombok.config enables it project-wide</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining"
+   "merge_into": "00 Java Roadmap::02 Object Model::08 Method Chaining",
+   "example": "<pre>class Ex {\n  static int count(String s) { return s.length(); }\n  public static void main(String[] a) { StringBuilder b = new StringBuilder().append(\"x\").append(\"y\");\n    System.out.println(count(b.toString())); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::chaining"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects"
+   "merge_into": "00 Java Roadmap::02 Object Model::01 Classes and Objects",
+   "example": "<pre>class Ex {\n  static class Dialog { Dialog title(String s) { return this; } Dialog message(String s) { return this; } void show() {} }\n  public static void main(String[] a) { new Dialog().title(\"x\").message(\"y\").show(); }\n}</pre>"
   }
  ]
 }

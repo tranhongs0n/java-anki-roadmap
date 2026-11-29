@@ -47,7 +47,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int a = 0, b = 1;\nfor (int i = 0; i < 10; i++) { int next = a + b; a = b; b = next; }\nSystem.out.println(a);</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +81,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods"
+   "merge_into": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+   "example": "<pre>String str = \"hello world\";\nchar[] chars = str.toCharArray();\nString[] words = str.split(\" \");\nSystem.out.println(chars[0] + \" \" + words[1]);</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +115,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>String text = \"banana\";\njava.util.Map<Character, Integer> freq = new java.util.HashMap<>();\nfor (char ch : text.toCharArray()) freq.merge(ch, 1, Integer::sum);\nSystem.out.println(freq);</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +193,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays"
+   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays",
+   "example": "<pre>int[] src1 = {1, 2}, src2 = {3, 4};\nint[] dest = new int[src1.length + src2.length];\nSystem.arraycopy(src1, 0, dest, 0, src1.length);\nSystem.arraycopy(src2, 0, dest, src1.length, src2.length);\nSystem.out.println(java.util.Arrays.toString(dest));</pre>"
   },
   {
    "type": "basic",

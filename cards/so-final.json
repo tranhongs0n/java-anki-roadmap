@@ -14,7 +14,8 @@
    "tags": [
     "type::final"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>class Ex {\n  final int n;\n  Ex(int n) { this.n = n; }\n  public static void main(String[] a) { System.out.println(new Ex(1).n + \" \" + new Ex(2).n); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::final"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>class Ex {\n  static final int ID = 1; // assigned once per class\n  Ex() { // ID = 2; // compile error: a second object would assign it again\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::final"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>class Ex {\n  private final int id;\n  Ex(int id) { this.id = id; }\n  int id() { return id; }\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::final"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>import java.util.ArrayList; import java.util.List;\nclass Ex {\n  public static void main(String[] a) {\n    final List<String> xs = new ArrayList<>(); xs.add(\"still allowed\");\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::final"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>class Ex {\n  final int x;\n  Ex() { x = 1; } // compiler enforces definite single assignment\n  // Ex() {} // would not compile: x might not have been initialized\n}</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::final"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>class Ex {\n  final String id;\n  Ex(String id) { this.id = id; }\n  public static void main(String[] a) { Ex first = new Ex(\"a\"), second = new Ex(\"b\");\n    System.out.println(first.id + second.id); }\n}</pre>"
   }
  ]
 }

@@ -14,7 +14,8 @@
    "tags": [
     "type::basics"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>enum Size {\n  SMALL(\"S\"), LARGE(\"L\");\n  private final String code;\n  Size(String code) { this.code = code; }\n  String code() { return code; }\n}</pre>"
   },
   {
    "type": "basic",

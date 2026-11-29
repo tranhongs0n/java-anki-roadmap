@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>Package p = String.class.getPackage();\nString spec = p.getSpecificationVersion();\nString impl = p.getImplementationVersion();\nSystem.out.println(spec + \" / \" + impl);   // metadata, not the package's classes</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>Package a = String.class.getPackage();\nPackage b = Package.getPackage(\"java.lang\");   // by fully qualified name\nSystem.out.println(a + \" \" + b);</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>class L extends ClassLoader { Package define(String n) { return definePackage(n, null, null, null, null, null, null, null); } }\nclass Ex { static void m() {\n    Package p1 = new L().define(\"demo\");\n    Package p2 = new L().define(\"demo\");   // same name, another loader\n    System.out.println(p1 == p2);          // false: one Package per loader\n} }</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>String spec = \"1.2.3.4\";   // non-negative decimal integers separated by dots\nPackage p = String.class.getPackage();\nSystem.out.println(spec + \" / \" + p.getSpecificationVersion());</pre>"
   },
   {
    "type": "basic",
@@ -82,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages"
+   "merge_into": "00 Java Roadmap::02 Object Model::19 Packages",
+   "example": "<pre>Package p = String.class.getPackage();\nboolean sealed = p.isSealed();   // all classes from the same code source\nSystem.out.println(sealed);</pre>"
   },
   {
    "type": "basic",

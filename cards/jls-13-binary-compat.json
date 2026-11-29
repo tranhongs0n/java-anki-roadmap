@@ -15,7 +15,8 @@
    "tags": [
     "type::concept"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>String s = \"42\";\nint n = Integer.parseInt(s);   // call site names java/lang/Integer.parseInt:(String)int\nSystem.out.println(n);         // .class holds the reference, never the source</pre>"
   },
   {
    "type": "basic",
@@ -26,7 +27,8 @@
    "tags": [
     "type::concept"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api {\n    int f(String s) { return s.length(); }   // descriptor: (String)int\n    void g() {}                              // descriptor: ()void\n}\nclass Ex { static void m() { new Api().f(\"x\"); } }</pre>"
   },
   {
    "type": "basic",
@@ -37,7 +39,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { int twice(int x) { return x + x; } }   // body may change\n// name, parameters and return type are frozen: twice:(I)I\nclass Ex { static void m() { System.out.println(new Api().twice(3)); } }</pre>"
   },
   {
    "type": "basic",
@@ -48,7 +51,8 @@
    "tags": [
     "type::failure"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { void bar() {} }   // foo() was renamed to bar()\nclass Ex { static void m() {\n    new Api().bar();   // recompiled source works\n    // the old Api.foo:()V reference fails at link time: NoSuchMethodError\n} }</pre>"
   },
   {
    "type": "basic",
@@ -59,7 +63,8 @@
    "tags": [
     "type::failure"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { long size() { return 1L; } }   // was int size()\nclass Ex { static void m() {\n    // old call site Api.size:()I no longer matches ()J\n    System.out.println(new Api().size());   // new source compiles\n} }</pre>"
   },
   {
    "type": "basic",
@@ -70,7 +75,8 @@
    "tags": [
     "type::failure"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { long size = 1L; }   // was int size\nclass Ex { static void m() {\n    // old field ref Api.size:I no longer resolves, as if removed\n    System.out.println(new Api().size);   // new source compiles\n} }</pre>"
   },
   {
    "type": "basic",
@@ -81,7 +87,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { /* private void secret() {} was deleted */ }\nclass Ex { static void m() {\n    // new Api().secret();   // private: no other class could hold a reference\n    Object o = new Api();    // old binaries keep linking\n} }</pre>"
   },
   {
    "type": "basic",
@@ -92,7 +99,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Parent { int size() { return 1; } }   // method moved up from Child\nclass Child extends Parent {}\nclass Ex { static void m() {\n    System.out.println(new Child().size());   // resolved along the superclass chain\n} }</pre>"
   },
   {
    "type": "basic",
@@ -103,7 +111,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { int b = 2; int a = 1; }   // order changed from a, b\nclass Ex { static void m() {\n    Api api = new Api();\n    System.out.println(api.a + api.b);   // name + descriptor, never position\n} }</pre>"
   },
   {
    "type": "basic",
@@ -114,7 +123,8 @@
    "tags": [
     "type::design"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { static void foo(int x) {} static void foo(String s) {} }\nclass Ex { static void m() {\n    Api.foo(1);      // old binary still resolves foo:(I)V\n    Api.foo(\"1\");    // new code binds to the added foo:(String)V\n} }</pre>"
   },
   {
    "type": "basic",
@@ -125,7 +135,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { int foo(int x) { return x; } }   // was static foo in v1\nclass Ex { static void m() {\n    System.out.println(new Api().foo(1));   // new source compiles\n    // old invokestatic Api.foo:(I)I may fail with a linkage error\n} }</pre>"
   },
   {
    "type": "basic",
@@ -136,7 +147,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { protected void foo() {} }   // narrowed from public\nclass Ex { static void m() {\n    new Api().foo();   // same package: new source still compiles\n    // an old binary outside the package gets IllegalAccessError\n} }</pre>"
   },
   {
    "type": "basic",
@@ -147,7 +159,8 @@
    "tags": [
     "type::concept"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::01 JVM Internals",
+   "example": "<pre>class Api { void foo() {} }   // published API: callers are binaries\nclass Ex { static void m() {\n    // keep foo:()V stable for them, not merely recompile this source\n    new Api().foo();\n} }</pre>"
   }
  ]
 }

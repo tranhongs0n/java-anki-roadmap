@@ -16,7 +16,8 @@
    "tags": [
     "type::syntax"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>String aVeryLongIdentifierNameThatJustKeepsGoingAndGoingAndGoing = \"ok\";\nSystem.out.println(aVeryLongIdentifierNameThatJustKeepsGoingAndGoingAndGoing);</pre>"
   },
   {
    "type": "basic",
@@ -39,7 +40,8 @@
    "tags": [
     "type::definition"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>boolean dollar = Character.isJavaIdentifierStart('$');\nboolean underscore = Character.isJavaIdentifierPart('_');\nSystem.out.println(dollar + \" \" + underscore);   // both are Java letters</pre>"
   },
   {
    "type": "basic",
@@ -50,7 +52,8 @@
    "tags": [
     "type::convention"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int $generated = 1;   // mechanical generation or a legacy name\nSystem.out.println($generated);\n// handwritten code normally avoids $</pre>"
   },
   {
    "type": "basic",
@@ -61,7 +64,8 @@
    "tags": [
     "type::gotcha"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>// int _ = 1;   // error since Java 9: _ is a keyword\nint underscore = 1;\nSystem.out.println(underscore);</pre>"
   },
   {
    "type": "basic",
@@ -72,7 +76,8 @@
    "tags": [
     "type::rule"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int value = 1;\n// int class = 1;          // keyword\n// boolean true = value;   // boolean literal\n// Object null = value;    // null literal</pre>"
   },
   {
    "type": "basic",
@@ -83,7 +88,8 @@
    "tags": [
     "type::gotcha"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int var = 7;                  // ordinary position: var is an identifier\nString label = \"var\";\nSystem.out.println(var + label);</pre>"
   },
   {
    "type": "basic",
@@ -106,7 +112,8 @@
    "tags": [
     "type::gotcha"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>int \\u00C1 = 1;      // composed U+00C1, one character\nint A\\u0301 = 2;     // A + combining U+0301, two characters\nSystem.out.println(\\u00C1 + A\\u0301);   // different identifiers</pre>"
   },
   {
    "type": "basic",
@@ -117,7 +124,8 @@
    "tags": [
     "type::definition"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>char c = 'A';\nboolean start = Character.isJavaIdentifierStart(c);\nboolean part = Character.isJavaIdentifierPart(c);\nSystem.out.println(start + \" \" + part);</pre>"
   },
   {
    "type": "basic",

@@ -14,7 +14,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// 1. edit: write Ex.java\n// 2. compile: javac Ex.java -> Ex.class\n// 3. execute: java Ex -> the JVM runs the bytecode\nclass Ex { public static void main(String[] a) { System.out.println(\"done\"); } }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// javac reads Ex.java and writes Ex.class.\nclass Ex {\n  public static void main(String[] a) { System.out.println(Ex.class.getSimpleName() + \".class\"); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// java Ex: the JVM reads Ex.class bytecode and emits machine code for this CPU.\nclass Ex {\n  public static void main(String[] a) { System.out.println(System.getProperty(\"os.arch\")); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::jvm"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>class Ex {\n  public static void main(String[] a) {\n    System.out.println(System.getProperty(\"java.vm.name\") + \" reads Ex.class bytecode\");\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::syntax"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>// Save as Ex.java: a public class must match the file name.\npublic class Ex {\n  public static void main(String[] a) { System.out.println(\"Ex.java\"); }\n}</pre>"
   }
  ]
 }

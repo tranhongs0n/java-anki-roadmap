@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>class ShapeDemo {\n  sealed interface Shape permits Circle, Square {}\n  static final class Circle implements Shape {}\n  static final class Square implements Shape {}\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::18 Record"
+   "merge_into": "00 Java Roadmap::02 Object Model::18 Record",
+   "example": "<pre>// Java 16+: private final fields, canonical constructor, accessors x() and y().\nrecord Point(int x, int y) {}\nclass Ex {\n  public static void main(String[] a) { System.out.println(new Point(1, 2).x()); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>Object o = \"hello\";\nif (o instanceof String s) {\n    System.out.println(s.toUpperCase());\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>String sql = \"\"\"\n    SELECT id, name\n    FROM users\n    WHERE active = true\n    \"\"\";\nSystem.out.println(sql);</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview"
+   "merge_into": "00 Java Roadmap::03 Language Features::00 Overview",
+   "example": "<pre>int n = 3;\nString label = switch (n) {\n    case 1, 2 -> \"low\";\n    default -> { yield \"other\"; }\n};\nSystem.out.println(label);</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::05 Other JVM Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::05 Other JVM Tools",
+   "example": "<pre>java.lang.invoke.MethodHandles.Lookup lookup = java.lang.invoke.MethodHandles.lookup();\n// defineHiddenClass(bytes, true) makes a class no other class's bytecode can name.\nSystem.out.println(lookup.lookupClass());</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::05 Other JVM Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::05 Other JVM Tools",
+   "example": "<pre>// Multi-release JAR (Java 9+): the JVM picks the highest matching version.\n// META-INF/MANIFEST.MF: Multi-Release: true\n// META-INF/versions/17/pkg/Impl.class\n// pkg/Impl.class\nSystem.out.println(Runtime.version().feature());</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::05 Other JVM Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::05 Other JVM Tools",
+   "example": "<pre>// Nashorn: deprecated in Java 11, removed in Java 15.\njavax.script.ScriptEngineManager manager = new javax.script.ScriptEngineManager();\nSystem.out.println(manager.getEngineByName(\"nashorn\"));</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>String name = null;\nSystem.out.println(name.length());</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::03 Core JDK Tools",
+   "example": "<pre>class Ex {\n  public static void main(String[] a) {\n    ProcessHandle h = ProcessHandle.current();\n    System.out.println(h.pid() + \" \" + h.parent() + \" \" + h.children().count() + \" \" + h.info().commandLine() + \" \" + h.info().startInstant());\n    h.onExit().thenRun(() -> System.out.println(\"exited\")); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>interface Api {\n  default String greet(String n) { return tag(\"Hi\", n); }\n  default String bye(String n) { return tag(\"Bye\", n); }\n  private String tag(String a, String b) { return a + \" \" + b; }\n}</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>import java.io.Serializable;\nclass Ex implements Serializable, Cloneable {\n  public static void main(String[] a) { System.out.println(new Ex() instanceof Serializable); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword"
+   "merge_into": "00 Java Roadmap::02 Object Model::10 Final Keyword",
+   "example": "<pre>final int[] a = {1, 2};\na[0] = 9;\nSystem.out.println(a[0]);</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::20 Initializer Block"
+   "merge_into": "00 Java Roadmap::02 Object Model::20 Initializer Block",
+   "example": "<pre>class Ex {\n  Ex() { System.out.println(\"constructor body\"); }\n  { System.out.println(\"first\"); } { System.out.println(\"second\"); }\n  public static void main(String[] a) { new Ex(); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>class MainThread {\n  public static void main(String[] args) {\n    Thread t = Thread.currentThread();\n    System.out.println(t.getName() + \" daemon=\" + t.isDaemon());\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>class Ex {\n  public static void main(String[] a) throws InterruptedException {\n    Thread t = new Thread(() -> System.out.println(\"work\")); t.start(); t.join();\n    System.out.println(\"target terminated\");\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>Thread worker = new Thread(() -> System.out.println(\"worker\"));\nworker.interrupt();\ntry { Thread.sleep(1); } catch (InterruptedException e) { System.out.println(\"interrupted\"); }\ntry { worker.stop(); } catch (UnsupportedOperationException e) { System.out.println(\"stop throws\"); }</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>ThreadGroup parent = new ThreadGroup(\"parent\");\nThreadGroup child = new ThreadGroup(parent, \"child\");\nchild.setMaxPriority(Thread.NORM_PRIORITY);\nSystem.out.println(parent.getName() + \" -> \" + child.getParent().getName());</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::10 Optionals"
+   "merge_into": "00 Java Roadmap::04 Collections::10 Optionals",
+   "example": "<pre>java.util.Optional<String> maybe = java.util.Optional.ofNullable(null);\nmaybe.ifPresentOrElse(v -> System.out.println(v), () -> System.out.println(\"absent\"));\nSystem.out.println(maybe.orElse(\"fallback\"));</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces"
+   "merge_into": "00 Java Roadmap::05 Functional Programming::01 Functional Interfaces",
+   "example": "<pre>class Ex {\n  public static void main(String[] a) {\n    java.util.List.of(1, 2).forEach(x -> System.out.println(x));\n    java.util.List.of(1, 2).forEach(System.out::println);\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::03 Networking in Java",
+   "example": "<pre>try {\n    java.net.HttpURLConnection c = (java.net.HttpURLConnection) new java.net.URL(\"https://example.com\").openConnection();\n    c.setRequestMethod(\"GET\"); c.setRequestProperty(\"Accept\", \"text/plain\");\n    System.out.println(c.getResponseCode() + \" \" + c.getHeaderField(\"Content-Type\") + \" \" + c.getInputStream());\n} catch (java.io.IOException e) { System.out.println(e); }</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting"
+   "merge_into": "00 Java Roadmap::13 JVM and Tooling::04 Monitoring and Troubleshooting",
+   "example": "<pre>import org.openjdk.jmh.annotations.*;\n@Warmup(iterations = 3)\n@Fork(1)\npublic class Bench {\n  @Benchmark public int sum() { return 1 + 1; }\n}</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking"
+   "merge_into": "00 Java Roadmap::03 Language Features::04 Modules and Linking",
+   "example": "<pre>// module-info.java - Java 9 module system\nmodule demo {\n    requires java.sql;\n    exports com.example.api;\n}</pre>"
   }
  ]
 }

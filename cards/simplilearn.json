@@ -14,7 +14,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>import javax.servlet.http.HttpServlet;\nimport javax.servlet.http.HttpServletRequest;\nimport javax.servlet.http.HttpServletResponse;\nclass RequestServlet extends HttpServlet {\n  protected void doGet(HttpServletRequest req, HttpServletResponse res) {}\n}</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>import javax.servlet.http.HttpServlet;\nclass LifeServlet extends HttpServlet {\n  public void init() {}\n  public void service(javax.servlet.ServletRequest q, javax.servlet.ServletResponse r) {}\n  public void destroy() {}\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>import javax.servlet.http.HttpServlet;\nclass InitServlet extends HttpServlet {\n  public void init() { // first request, or at startup when load-on-startup is configured\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>import javax.servlet.http.HttpServlet; import javax.servlet.http.HttpServletRequest; import javax.servlet.http.HttpServletResponse;\nclass DispatchServlet extends HttpServlet {\n  protected void service(HttpServletRequest req, HttpServletResponse res) throws java.io.IOException {\n    if (\"GET\".equals(req.getMethod())) doGet(req, res);\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>import javax.servlet.http.HttpServlet;\nclass OutOfServiceServlet extends HttpServlet {\n  public void destroy() { // context shutdown or reload: before removal from service\n  }\n}</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>import javax.servlet.annotation.WebServlet;\n@WebServlet(\"/SServlet\")\npublic class SServlet extends javax.servlet.http.HttpServlet { // implements Servlet\n  protected void doGet(javax.servlet.http.HttpServletRequest req,\n                       javax.servlet.http.HttpServletResponse res) { }\n}</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::06 Web Frameworks",
+   "example": "<pre>// Java EE: Java Enterprise Edition, enterprise specs built on Java SE\nimport javax.servlet.http.HttpServlet; // the Java Servlet specification\nclass ExampleServlet extends HttpServlet { }</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::10 Testing::02 JUnit"
+   "merge_into": "00 Java Roadmap::10 Testing::02 JUnit",
+   "example": "<pre>import org.junit.jupiter.api.Test;\nimport static org.junit.jupiter.api.Assertions.assertEquals;\nclass JUnitTest {\n  @Test void adds() { assertEquals(2, 1 + 1); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::10 Testing::02 JUnit"
+   "merge_into": "00 Java Roadmap::10 Testing::02 JUnit",
+   "example": "<pre>class Ex {\n  static int twice(int n) { return n * 2; } // one method tested in isolation\n  static void m() { System.out.println(twice(3)); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::10 Testing::02 JUnit"
+   "merge_into": "00 Java Roadmap::10 Testing::02 JUnit",
+   "example": "<pre>import static org.junit.Assert.assertEquals;\n@org.junit.Test public void testPrintMessage() {\n  String message = \"Simplilearn\";\n  assertEquals(message, \"Simplilearn\"); // fails when expected and actual differ\n}</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started"
+   "merge_into": "00 Java Roadmap::01 Foundations::01 Getting Started",
+   "example": "<pre>java.util.List&lt;String&gt; xs = new java.util.ArrayList&lt;&gt;(); // prewritten JDK classes\nxs.add(\"a\");\njava.util.Collections.reverse(xs); // prewritten static method\nSystem.out.println(java.lang.String.join(\"\", xs)); // java.lang, java.util packages</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int n = 153, digits = String.valueOf(n).length(), sum = 0;\nfor (int t = n; t &gt; 0; t /= 10) sum += Math.pow(t % 10, digits);\nSystem.out.println(n + \" armstrong? \" + (sum == n)); // true</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>int n = 7;\nboolean prime = n &gt; 1;\nfor (int d = 2; d * d &lt;= n; d++) if (n % d == 0) prime = false;\nSystem.out.println(n + \" prime? \" + prime); // true</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::09 Build and Frameworks::07 Spring Boot"
+   "merge_into": "00 Java Roadmap::09 Build and Frameworks::07 Spring Boot",
+   "example": "<pre>import org.springframework.stereotype.Component;\n@Component\nclass SpringApp {\n  public static void main(String[] a) { System.out.println(\"Spring: lightweight design, development, deployment\"); }\n}</pre>"
   }
  ]
 }

@@ -14,7 +14,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>enum Color { RED, GREEN, BLUE }   // fixed constants\nclass Ex { static void m() {\n    Color c = Color.RED;\n    System.out.println(c);   // RED\n} }</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>class Ex {\n  enum Size { SMALL, MEDIUM }\n  java.lang.Enum&lt;Size&gt; e = Size.SMALL;\n  void m() { System.out.println(e.getDeclaringClass()); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums"
+   "merge_into": "00 Java Roadmap::02 Object Model::09 Enums",
+   "example": "<pre>class Ex {\n  enum Size { SMALL, MEDIUM, LARGE }\n  java.util.EnumSet&lt;Size&gt; sizes = java.util.EnumSet.of(Size.SMALL, Size.LARGE);\n  void m() { System.out.println(sizes); } // one enum type\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>try {\n  int n = Integer.parseInt(\"oops\"); // unexpected event at run time\n  System.out.println(n);            // never reached\n} catch (NumberFormatException e) {\n  System.out.println(\"handled: \" + e.getMessage());\n}</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>java.io.File dir = new java.io.File(\"tmp\");\nboolean existed = dir.exists();\nboolean made = dir.mkdir();\nString[] names = dir.list();\nboolean deleted = dir.delete();\nSystem.out.println(\"\" + existed + made + java.util.Arrays.toString(names) + deleted);</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Ex { static void m() throws java.io.IOException {\n  new java.io.FileInputStream(\"in.bin\").close();  // bytes\n  new java.io.FileOutputStream(\"out.bin\").close();\n  new java.io.FileReader(\"in.txt\").close();       // characters\n  new java.io.FileWriter(\"out.txt\").close();\n} }</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Parent { final void fixed() {} }\nfinal class Child extends Parent { }\nclass Demo { void use() { final int limit = 3; } }</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Animal { protected String name = \"a\"; void speak() {} }\nclass Dog extends Animal { void bark() {} }\nclass Demo { static void run() { Dog d = new Dog(); d.speak(); d.bark(); } }</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Ex { static void run() throws Exception {\n    java.io.InputStream in = new java.io.ByteArrayInputStream(new byte[] {1, 2, 3});\n    int first = in.read();\n    System.out.println(first);\n} }</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::14 Polymorphism"
+   "merge_into": "00 Java Roadmap::02 Object Model::14 Polymorphism",
+   "example": "<pre>Object o = \"text\";\nboolean yes = o instanceof String;              // true\nboolean no = o instanceof java.util.List; // false\nSystem.out.println(yes + \" \" + no);</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces"
+   "merge_into": "00 Java Roadmap::02 Object Model::16 Interfaces",
+   "example": "<pre>interface Language {\n  void getType();          // abstract, no body\n  void getVersion();\n}\nclass Ex implements Language { public void getType() { } public void getVersion() { } }</pre>"
   },
   {
    "type": "basic",
@@ -135,7 +146,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>class Ex { static void run() throws Exception {\n    java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream();\n    out.write(new byte[] {1, 2});\n    java.io.ByteArrayInputStream in = new java.io.ByteArrayInputStream(out.toByteArray());\n    System.out.println(in.read());\n} }</pre>"
   },
   {
    "type": "basic",
@@ -146,7 +158,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::08 Iterator"
+   "merge_into": "00 Java Roadmap::04 Collections::08 Iterator",
+   "example": "<pre>java.util.Iterator&lt;Integer&gt; it = new java.util.ArrayList&lt;&gt;(java.util.List.of(1, 2)).iterator();\nwhile (it.hasNext()) { if (it.next() == 1) it.remove(); }\nSystem.out.println(it.hasNext());</pre>"
   },
   {
    "type": "basic",
@@ -157,7 +170,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax"
+   "merge_into": "00 Java Roadmap::01 Foundations::02 Basic Syntax",
+   "example": "<pre>boolean reserved = javax.lang.model.SourceVersion.isKeyword(\"class\");\nSystem.out.println(reserved);</pre>"
   },
   {
    "type": "basic",
@@ -168,7 +182,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::03 Lambda Expressions"
+   "merge_into": "00 Java Roadmap::03 Language Features::03 Lambda Expressions",
+   "example": "<pre>java.util.function.IntUnaryOperator f = (x) -&gt; x + 1;   // (parameters) -&gt; body\nSystem.out.println(f.applyAsInt(2));   // 3</pre>"
   },
   {
    "type": "basic",
@@ -179,7 +194,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>java.util.concurrent.LinkedBlockingQueue&lt;Integer&gt; linked = new java.util.concurrent.LinkedBlockingQueue&lt;&gt;();\njava.util.concurrent.LinkedBlockingQueue&lt;Integer&gt; bounded = new java.util.concurrent.LinkedBlockingQueue&lt;&gt;(10);\njava.util.concurrent.ArrayBlockingQueue&lt;Integer&gt; array = new java.util.concurrent.ArrayBlockingQueue&lt;&gt;(10);\nlinked.add(1); bounded.add(2); array.add(3);\nSystem.out.println(linked.size() + \" \" + bounded.size() + \" \" + array.size());</pre>"
   },
   {
    "type": "basic",
@@ -190,7 +206,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::03 Set"
+   "merge_into": "00 Java Roadmap::04 Collections::03 Set",
+   "example": "<pre>java.util.LinkedHashSet&lt;String&gt; set = new java.util.LinkedHashSet&lt;&gt;();\nset.add(\"b\"); set.add(\"a\"); set.add(\"c\");\nSystem.out.println(set);</pre>"
   },
   {
    "type": "basic",
@@ -201,7 +218,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.LinkedList&lt;Integer&gt; list = new java.util.LinkedList&lt;&gt;();\njava.util.List&lt;Integer&gt; asList = list;\njava.util.Deque&lt;Integer&gt; asDeque = list;\nasDeque.addFirst(1); asList.add(2);\nSystem.out.println(list);</pre>"
   },
   {
    "type": "basic",
@@ -212,7 +230,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List&lt;String&gt; xs = new java.util.ArrayList&lt;&gt;();\nxs.add(\"a\"); xs.add(\"a\"); // duplicates allowed\nSystem.out.println(xs.get(0) + \" \" + xs); // ordered, index access</pre>"
   },
   {
    "type": "basic",
@@ -223,7 +242,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::04 Map"
+   "merge_into": "00 Java Roadmap::04 Collections::04 Map",
+   "example": "<pre>java.util.Map&lt;String, Integer&gt; m = new java.util.HashMap&lt;&gt;();\nm.put(\"a\", 1); m.put(\"a\", 2); // unique keys: replaces the old value\nSystem.out.println(m); // {a=2}</pre>"
   },
   {
    "type": "basic",
@@ -234,7 +254,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods"
+   "merge_into": "00 Java Roadmap::02 Object Model::02 Attributes and Methods",
+   "example": "<pre>class Ex {\n  static int twice(int n) { return n * 2; } // named block of code\n  static void m() { System.out.println(twice(4)); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -245,7 +266,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays"
+   "merge_into": "00 Java Roadmap::01 Foundations::05 Arrays",
+   "example": "<pre>int[][] rows = {{1, 2}, {3, 4}};\nint[] firstRow = rows[0];\nSystem.out.println(firstRow[1]);</pre>"
   },
   {
    "type": "basic",
@@ -256,7 +278,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>class Ex { static void work() throws java.io.IOException, java.sql.SQLException {} static void m() {\n    try { work(); }\n    catch (java.io.IOException | java.sql.SQLException e) {   // Java 7 multi-catch\n        System.out.println(e.getMessage());\n    }\n} }</pre>"
   },
   {
    "type": "basic",
@@ -267,7 +290,8 @@
    "tags": [
     "type::course"
    ],
-   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks"
+   "merge_into": "00 Java Roadmap::11 Logging::01 Logging Frameworks",
+   "example": "<pre>java.util.logging.Logger logger = java.util.logging.Logger.getLogger(\"Ex\");\nlogger.info(\"built-in JUL log record\");</pre>"
   }
  ]
 }

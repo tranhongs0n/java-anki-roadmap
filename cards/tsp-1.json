@@ -14,7 +14,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::01 I-O Operations",
+   "example": "<pre>String s = java.util.Base64.getEncoder().encodeToString(\"hi\".getBytes(java.nio.charset.StandardCharsets.UTF_8));\nSystem.out.println(java.util.Base64.getDecoder().decode(s).length);\nSystem.out.println(java.util.Base64.getUrlEncoder().encodeToString(new byte[]{1, 2}) + \" \" + java.util.Base64.getMimeEncoder().encodeToString(new byte[]{3}));</pre>"
   },
   {
    "type": "basic",
@@ -25,7 +26,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations"
+   "merge_into": "00 Java Roadmap::01 Foundations::10 Math Operations",
+   "example": "<pre>java.text.NumberFormat f = java.text.NumberFormat.getCompactNumberInstance(java.util.Locale.US, java.text.NumberFormat.Style.SHORT);\nSystem.out.println(f.format(1000) + \" \" + f.format(1000000));</pre>"
   },
   {
    "type": "basic",
@@ -36,7 +38,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::02 File Operations",
+   "example": "<pre>import java.nio.file.*;\nclass Ex {\n  public static void main(String[] a) throws Exception {\n    Path p = Files.createTempFile(\"a\", \".txt\"), q = Files.createTempFile(\"b\", \".txt\");\n    Files.writeString(p, \"abc\"); Files.writeString(q, \"axc\"); System.out.println(Files.mismatch(p, q) + \" \" + Files.mismatch(p, p)); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -47,7 +50,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::01 Collections"
+   "merge_into": "00 Java Roadmap::04 Collections::01 Collections",
+   "example": "<pre>java.util.List<Integer> list = java.util.List.of(1, 2);\njava.util.Set<String> set = java.util.Set.of(\"a\", \"b\");\njava.util.Map<String, Integer> map = java.util.Map.of(\"a\", 1);\ntry { list.add(3); } catch (UnsupportedOperationException e) { System.out.println(\"immutable\"); }</pre>"
   },
   {
    "type": "basic",
@@ -58,7 +62,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency"
+   "merge_into": "00 Java Roadmap::06 Concurrency::01 Concurrency",
+   "example": "<pre>import java.util.concurrent.*;\nclass Ex {\n  public static void main(String[] a) throws Exception {\n    CompletableFuture<String> f = new CompletableFuture<String>().completeOnTimeout(\"late\", 1, TimeUnit.SECONDS);\n    f.orTimeout(1, TimeUnit.SECONDS); System.out.println(CompletableFuture.failedFuture(new RuntimeException()).isCompletedExceptionally() + \" \" + CompletableFuture.delayedExecutor(1, TimeUnit.SECONDS)); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -69,7 +74,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling"
+   "merge_into": "00 Java Roadmap::03 Language Features::01 Exception Handling",
+   "example": "<pre>final class HighLevelException extends Exception { HighLevelException(String m, Throwable c) { super(m, c); } }\nException low = new IllegalArgumentException(\"bad value\");\nException high = new HighLevelException(\"wrap\", low);\nException viaInit = new IllegalStateException(\"wrap\"); viaInit.initCause(low);\nSystem.out.println(high.getCause() + \" / \" + viaInit.getCause());</pre>"
   },
   {
    "type": "basic",
@@ -80,7 +86,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>Thread daemon = new Thread(() -> System.out.println(\"background\"));\ndaemon.setDaemon(true);\nSystem.out.println(daemon.isDaemon() + \" \" + Thread.currentThread().isDaemon());</pre>"
   },
   {
    "type": "basic",
@@ -91,7 +98,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads"
+   "merge_into": "00 Java Roadmap::06 Concurrency::02 Threads",
+   "example": "<pre>Thread byExtending = new Thread() { @Override public void run() { System.out.println(\"extended\"); } };\nThread byRunnable = new Thread(new Runnable() { @Override public void run() { System.out.println(\"runnable\"); } });\nbyExtending.start();\nbyRunnable.start();</pre>"
   },
   {
    "type": "basic",
@@ -102,7 +110,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::04 Collections::08 Iterator"
+   "merge_into": "00 Java Roadmap::04 Collections::08 Iterator",
+   "example": "<pre>import java.util.Enumeration; import java.util.Collections; import java.util.Arrays;\nclass Ex {\n  public static void main(String[] a) {\n    Enumeration<String> e = Collections.enumeration(Arrays.asList(\"a\", \"b\"));\n    while (e.hasMoreElements()) System.out.println(e.nextElement()); }\n}</pre>"
   },
   {
    "type": "basic",
@@ -113,7 +122,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance"
+   "merge_into": "00 Java Roadmap::02 Object Model::12 Inheritance",
+   "example": "<pre>class Engine {}\nclass Car { private final Engine hasA = new Engine(); }\nclass SportsCar extends Car {}</pre>"
   },
   {
    "type": "basic",
@@ -124,7 +134,8 @@
    "tags": [
     "type::api"
    ],
-   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time"
+   "merge_into": "00 Java Roadmap::07 IO, Network, Data Formats::05 Date and Time",
+   "example": "<pre>java.time.LocalDate date = java.time.LocalDate.of(2024, 1, 1);\njava.time.LocalTime time = java.time.LocalTime.of(10, 30);\njava.time.ZonedDateTime zoned = java.time.ZonedDateTime.of(date, time, java.time.ZoneId.of(\"Asia/Bangkok\"));\nSystem.out.println(date.plusDays(1) + \" \" + time + \" \" + zoned.getZone());</pre>"
   }
  ]
 }
