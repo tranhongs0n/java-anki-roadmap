@@ -166,3 +166,8 @@ Cloze này đã sinh sẵn 2 card (c1 arithmetic, c2 logical), nhưng cả hai f
 
 Thẻ gộp 3 escape (
 , 	, \), 2 escape nháy và một fact Unicode riêng. Ba escape đầu đã có `jv-0001-09518fd246`/`jv-0001-9aa9fa1c33`; escape nháy có `jv-0001-8637bfb4f8`. Chỉ quy tắc "Unicode escape được xử lý trước khi tách token" chưa có — đã tách thành `jv-0001-7467372d7f` (JLS 3.3, kiểm chứng bằng javac với public viết bằng p...) rồi xóa thẻ gộp.
+
+
+### 2026-11-29 — thẻ 1795746762348 (jv-4009-f551ab2569)
+
+Front có prefix "Effective Java Item 68" — số item của sách không phải là kiến thức cần nhớ, và Source field đã có citation. Back lại là danh sách 3 ví dụ (getX/isX/MAX_SIZE) đã có thẻ riêng (`jv-0001-2ada645111`, `jv-0001-348f599258`, `jv-0001-6d66616b8d`). Đã thay bằng `jv-0001-35a4934ccc`: "Why follow Java naming conventions?" với Back là một câu lý do, nguồn Oracle Code Conventions §9. Thẻ cũ có 2 reviews; thẻ mới bắt đầu từ 0.

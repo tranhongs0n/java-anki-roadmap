@@ -151,19 +151,6 @@
   },
   {
    "type": "basic",
-   "front": "Effective Java Item 68 — why follow naming conventions?",
-   "back": "They encode meaning: <code>getX</code> is a getter, <code>isX</code> returns boolean, <code>MAX_SIZE</code> is a constant",
-   "extra": "Consistency lets readers infer behaviour from the name. Violating it is a permanent tax on everyone who reads the code.",
-   "source": "Effective Java 3e — Item 68, p. 310",
-   "tags": [
-    "type::rule",
-    "item::68"
-   ],
-   "merge_into": "00 Java Roadmap::01 Foundations::03 Data Types",
-   "example": "<pre>final class Names {\n  static final int MAX_SIZE = 10;\n  private int size;\n  int getSize() { return size; }\n  boolean isEmpty() { return size == 0; }\n}</pre>"
-  },
-  {
-   "type": "basic",
    "front": "Effective Java Item 69 — why should exceptions not drive normal control flow?",
    "back": "They are slow, obscure the happy path, and can leave state half-updated",
    "extra": "Use them for genuinely exceptional conditions. A loop that ends by throwing is a loop with the wrong exit condition.",

@@ -1,0 +1,21 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::03 Data Types",
+ "source": "https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::data-types"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "Why follow Java naming conventions?",
+   "back": "Names tell the reader an identifier's role before its body is read",
+   "extra": "A reader can tell from the name alone whether an identifier is a constant, a package or a class, without opening its definition. Inconsistent names remove that shortcut and make code harder to read.",
+   "tags": [
+    "type::rule"
+   ],
+   "example": "<pre>final class Names {\n    static final int MAX_SIZE = 10;   // constant\n    private int size;\n    int getSize() { return size; }     // getter\n    boolean isEmpty() { return size == 0; }\n}</pre>"
+  }
+ ]
+}
