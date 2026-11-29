@@ -75,17 +75,6 @@
   },
   {
    "type": "basic",
-   "front": "Which Java escape sequences are used for newline, tab and a literal backslash?",
-   "back": "<code>\\n</code>, <code>\\t</code>, <code>\\\\</code>",
-   "extra": "Also <code>\\\"</code> for a quote inside a string and <code>\\'</code> inside a char literal. A Unicode escape such as <code>\\u0041</code> is different: it is translated before parsing and means <code>A</code>.",
-   "source": "https://dev.java/learn/language-basics/primitive-types/",
-   "tags": [
-    "type::syntax"
-   ],
-   "example": "<pre>System.out.println(\"a\\tb\\n\");   // tab between, newline at the end</pre>"
-  },
-  {
-   "type": "basic",
    "front": "Why does <code>\"abc\".toUpperCase()</code> not change the original string?",
    "back": "<code>String</code> is <b>immutable</b> — every \"modifying\" method returns a new object",
    "extra": "The reference still points at the old content. That is why loops that concatenate build many intermediate strings, and why <code>StringBuilder</code> exists.",

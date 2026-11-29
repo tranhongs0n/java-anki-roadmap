@@ -160,3 +160,9 @@ Danh sách 5 công dụng của dấu hai chấm: ternary (`jv-0001-925944fa9f`)
 ### 2026-11-29 — thẻ 1795740938961/2 (jv-0001-c17dfee507)
 
 Cloze này đã sinh sẵn 2 card (c1 arithmetic, c2 logical), nhưng cả hai fact và ví dụ -8 >> 1 = -4, -8 >>> 1 = 2147483644 đều có ở `jv-0001-91e1a191ec` (3 reviews, source dev.java). `jv-3003-6450a4b8f0` cũng so sánh trực tiếp. Đã xóa note trùng (ord0 có 2 reviews, ord1 có 0) thay vì tách tiếp.
+
+
+### 2026-11-29 — thẻ 1795741012606 (jv-0001-c55170c8f1)
+
+Thẻ gộp 3 escape (
+, 	, \), 2 escape nháy và một fact Unicode riêng. Ba escape đầu đã có `jv-0001-09518fd246`/`jv-0001-9aa9fa1c33`; escape nháy có `jv-0001-8637bfb4f8`. Chỉ quy tắc "Unicode escape được xử lý trước khi tách token" chưa có — đã tách thành `jv-0001-7467372d7f` (JLS 3.3, kiểm chứng bằng javac với public viết bằng p...) rồi xóa thẻ gộp.

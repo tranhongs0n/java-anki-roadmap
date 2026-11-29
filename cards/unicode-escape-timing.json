@@ -1,0 +1,21 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::03 Data Types",
+ "source": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-3.html#jls-3.3",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::data-types"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "When does javac process a Unicode escape such as <code>\\u0041</code>?",
+   "back": "Before tokenizing - directly on the raw source characters",
+   "extra": "JLS 3.3 says the compiler first translates \\u plus four hex digits into a UTF-16 code unit. The characters can therefore form part of an identifier or even a keyword: \\u0070\\u0075\\u0062\\u006C\\u0069\\u0063 class X {} declares a public class.",
+   "tags": [
+    "type::gotcha"
+   ],
+   "example": "<pre>// javac translates these six escapes into \"public\" before lexing:\n\\u0070\\u0075\\u0062\\u006C\\u0069\\u0063 class UniKeyword {}</pre>"
+  }
+ ]
+}
