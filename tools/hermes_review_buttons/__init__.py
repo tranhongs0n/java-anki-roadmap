@@ -34,6 +34,8 @@ def config() -> dict:
     cfg.setdefault("timeout_seconds", 900)
     cfg.setdefault("explain_label", "Explain + cards")
     cfg.setdefault("audit_label", "Audit / fix")
+    cfg.setdefault("flag_explain", 1)
+    cfg.setdefault("flag_audit", 2)
     return cfg
 
 
@@ -141,11 +143,37 @@ def status(text: str) -> None:
         QTimer.singleShot(0, show)
 
 
+def queue_flag(action: str, card) -> None:
+    """No route to the desktop: leave the Anki flag for the desktop pass."""
+    cfg = config()
+    flag = int(cfg.get("flag_explain" if action == "explain" else "flag_audit")
+               or (1 if action == "explain" else 2))
+    try:
+        try:
+            mw.col.set_user_flag_for_cards(flag, cids=[card.id])
+        except TypeError:
+            mw.col.set_user_flag_for_cards(flag, [card.id])
+    except Exception as exc:
+        report("Hermes unreachable and could not flag the card: %s" % exc)
+        return
+
+    def refresh():
+        try:
+            mw.reset()
+        except Exception:
+            pass
+        status("Hermes: offline - flag %d queued for desktop sync" % flag)
+    try:
+        mw.taskman.run_on_main(refresh)
+    except Exception:
+        QTimer.singleShot(0, refresh)
+
+
 def send(action: str, card) -> None:
     cfg = config()
     secret = cfg.get("secret", "")
     if not secret:
-        report("Hermes add-on has no bridge secret. Reinstall the .ankiaddon.")
+        queue_flag(action, card)
         return
     payload = build_payload(action, card)
     body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
@@ -164,11 +192,14 @@ def send(action: str, card) -> None:
         with urllib.request.urlopen(req, timeout=int(cfg["timeout_seconds"])) as resp:
             result = json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", "replace")[:300]
-        report("Hermes bridge HTTP %s: %s" % (exc.code, detail))
+        if exc.code == 429:
+            detail = exc.read().decode("utf-8", "replace")[:200]
+            report("Hermes is busy on another card: %s" % detail)
+        else:
+            queue_flag(action, card)
         return
-    except Exception as exc:
-        report("Hermes bridge unreachable: %s" % exc)
+    except Exception:
+        queue_flag(action, card)
         return
     answer = result.get("answer") or result.get("error") or "(no answer)"
     if not result.get("ok", False):

@@ -21,6 +21,27 @@ runs one `hermes chat -q` command with a narrow prompt and returns the answer.
    `netsh advfirewall firewall add rule name="Hermes Anki Bridge" dir=in action=allow protocol=TCP localport=8766`
    This agent's shell is not elevated, so it could not add the rule for you.
 
+## Different Wi-Fi networks (laptop and iPad)
+
+The bridge listens on all interfaces, but a LAN address only works on the
+same Wi-Fi. Use Tailscale so both devices share a private network wherever
+they are:
+
+1. Windows: Tailscale is installed. Run `"C:\Program Files\Tailscale\tailscale.exe" up`
+   in a terminal and open the auth URL it prints; sign in.
+2. iPad: install Tailscale from the App Store and sign in to the same account.
+3. Windows: `python tools\use_tailscale.py`. It reads the machine's Tailscale
+   IP, rewrites `advertise_host`, and rebuilds the .ankiaddon.
+4. Copy the rebuilt .ankiaddon to the iPad and reinstall it in Kioku.
+5. No firewall rule or port forward is needed for the Tailscale interface.
+
+If neither device can reach the bridge, the buttons still work as an offline
+queue: each press sets Anki flag 1 (Explain) or flag 2 (Audit) on the current
+card. After the iPad syncs, process them on the desktop with
+`python flags.py list` / `python flags.py show <cardId>` and the usual workflow.
+The flag is the reliable fallback because it travels through AnkiWeb, not the
+local network.
+
 ## iPad
 
 1. Copy `hermes_review_buttons.ankiaddon` to the iPad (Files, AirDrop, iCloud).
