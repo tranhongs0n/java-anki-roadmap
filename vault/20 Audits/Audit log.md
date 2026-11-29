@@ -132,3 +132,11 @@ Hành động: xoá note khỏi Anki, xoá entry khỏi `cards/devjava-CHUNK-0.j
 - `jv-70-bd03775622` (nested monitor lockout) — Back nói "no circular dependency to break by ordering" nhưng ví dụ subagent lại là circular wait (T1 giữ a chờ b, T2 giữ b chờ a). Chờ review kỹ trước khi sửa.
 - `jv-70-1a51194cab` đã sửa; `jv-70-0c0135e242` đã sửa.
 - Các snippet JavaFX/Jackson/Gson/module-info dùng skip_javac vì thiếu jar/module — đúng ngoại lệ.
+
+### Final wave (2026-11-29) — backlog complete
+
+Đã sửa 2 Back: `Thread.stop()` vẫn tồn tại trên JDK 21 (deprecated for removal, ném UnsupportedOperationException), và `Dictionary` là abstract base không synchronized — chỉ `Hashtable`/`Vector` là synchronized.
+
+34 thẻ cuối (W3Schools + static) tự viết và push qua javac gate: backlog 0, 3.640 ví dụ trong cây, audit 0 defect, 0 render failure. Commit 7295893.
+
+Chờ quyết định riêng (không chặn việc example): `jv-70-9ab149d23e` (Front hỏi sự khác biệt exception/error nhưng Back chỉ định nghĩa exception), `jv-70-fadc6acbc7` ("fully abstract class" là wording cũ trước Java 8), `jv-70-bd03775622` (nested monitor lockout vs circular wait), `jv-70-7778ca8d88` (three pattern-matching constructs), `jv-70-a6ffcbe4b4` (Period.P10D), `jv-0013-2b4b90209a` (kinit -password), và vài thẻ Extra dính từ thẻ khác.
