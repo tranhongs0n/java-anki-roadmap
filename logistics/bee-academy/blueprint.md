@@ -22,9 +22,9 @@ Source: 14 PDFs in `C:/Users/OF1VNHAN/Downloads/OneDrive_2026-11-30/Bee Academy`
 - Push via AnkiConnect with live-collection dedupe; all decks share config 1795083138535 (9999 new/day).
 
 ## Coverage
-92 cards from 11 of the 14 PDFs. Per file: P01 17, P02 cost 9, P02 Incoterms/docs 11,
+137 cards from 11 of the 14 PDFs. Per file: P01 62, P02 cost 9, P02 Incoterms/docs 11,
 P03 org 9, P03 ops 6, QT FCL 10, QT LCL 10, QT Air 10, QT road 10.
-Total tree: 1,479 notes. Volume follows distinct facts, not a quota.
+Total tree: 1,524 notes. Volume follows distinct facts, not a quota.
 
 ## Regenerate
     python <pip-python> extract.py "<folder>" "<workdir>"

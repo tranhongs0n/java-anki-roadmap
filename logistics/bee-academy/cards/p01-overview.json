@@ -160,6 +160,412 @@
    "tokens": [
     "số seal là sai chứng từ"
    ]
+  },
+  {
+   "front": "Ai là bên thực hiện thông quan nhập trong hành trình door-to-door?",
+   "back": "Đại lý nước ngoài",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [
+    "Thông quan nhập Đại lý nước ngoài"
+   ]
+  },
+  {
+   "front": "Chặng quốc tế của hành trình door-to-door do ai đảm nhận?",
+   "back": "Hãng tàu hoặc hãng bay",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [
+    "Quốc tế Hãng tàu, hãng bay"
+   ]
+  },
+  {
+   "front": "Điểm cuối của hành trình door-to-door là đâu?",
+   "back": "Kho người mua",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [
+    "Giao kho Kho người mua"
+   ]
+  },
+  {
+   "front": "Sản phẩm chính của P01 là gì?",
+   "back": "Phiếu nhận diện phương án vận tải",
+   "source": "Bee Academy P01 — slide 3 (PDF tr.3)",
+   "section": "P01",
+   "tokens": [
+    "Phiếu nhận diện phương án vận tải, sản phẩm chính"
+   ]
+  },
+  {
+   "front": "Khi nhận lô hàng, câu hỏi nào buộc phải xác định người xác minh?",
+   "back": "Còn thiếu gì, hỏi ai?",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [
+    "Còn thiếu gì, hỏi ai?"
+   ]
+  },
+  {
+   "front": "Bốn dòng chảy nào phải khớp nhau trong một lô hàng XNK?",
+   "back": "Hàng hóa, tiền, chứng từ và thông tin",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [
+    "Một lô hàng là bốn dòng chảy phải khớp nhau"
+   ]
+  },
+  {
+   "front": "Phương thức nào nối cảng với kho hoặc nhà máy ven sông bằng sà lan?",
+   "back": "Thủy nội địa",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [
+    "Sà lan nối cảng với kho, nhà máy ven sông"
+   ]
+  },
+  {
+   "front": "Đường biển có ưu điểm gì về chi phí theo bảng so sánh P01?",
+   "back": "Thường thấp trên mỗi tấn",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [
+    "Thường thấp trên mỗi tấn"
+   ]
+  },
+  {
+   "front": "Đường sắt phù hợp cho tuyến nào theo P01?",
+   "back": "Tuyến dài trên đất liền, Bắc – Nam, Trung Quốc",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [
+    "Tuyến dài trên đất liền, Bắc – Nam, Trung Quốc"
+   ]
+  },
+  {
+   "front": "Hàng không phù hợp với nhóm hàng nào theo P01?",
+   "back": "Hàng gấp, giá trị cao, hàng mẫu",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [
+    "Hàng gấp, giá trị cao, hàng mẫu"
+   ]
+  },
+  {
+   "front": "Container 40'DC dùng cho hàng gì?",
+   "back": "Hàng tổng hợp",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Hàng tổng hợp"
+   ]
+  },
+  {
+   "front": "Container RF khác container thường thế nào?",
+   "back": "Nhỏ hơn, có máy lạnh; dùng cho hàng cần nhiệt độ",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Cont lạnh: nhỏ hơn cont thường, có máy lạnh"
+   ]
+  },
+  {
+   "front": "OT và FR khác nhau thế nào?",
+   "back": "Open top không nóc; flat rack không vách",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Open top không nóc; flat rack không vách"
+   ]
+  },
+  {
+   "front": "ISO tank dùng cho loại hàng nào?",
+   "back": "Chất lỏng",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "ISO tank: bồn trong khung container"
+   ]
+  },
+  {
+   "front": "Tải trọng tối đa của container được xác định bởi gì?",
+   "back": "Theo từng vỏ và từng hãng tàu",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Tải trọng tối đa theo từng vỏ, từng hãng tàu"
+   ]
+  },
+  {
+   "front": "Khi tư vấn hàng lạnh cần hỏi thêm thông tin gì?",
+   "back": "Nhiệt độ, rồi chuyển chuyên gia",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [
+    "Cont lạnh: hỏi nhiệt độ, chuyển chuyên gia"
+   ]
+  },
+  {
+   "front": "Với hàng OT hoặc FR cần hỏi thêm những gì?",
+   "back": "Kích thước và trọng lượng, rồi chuyển chuyên gia",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [
+    "OT/FR: hỏi kích thước, trọng lượng, chuyển chuyên gia"
+   ]
+  },
+  {
+   "front": "Với hóa chất, pin hoặc chất lỏng cần hỏi tài liệu nào?",
+   "back": "MSDS, rồi chuyển chuyên gia",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [
+    "Hỏi MSDS, chuyển chuyên gia"
+   ]
+  },
+  {
+   "front": "Trong số container ABCU 123456 0, ba chữ ABC là gì?",
+   "back": "Mã chủ sở hữu, do hãng tàu hoặc công ty cho thuê đăng ký",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [
+    "3 chữ: mã chủ sở hữu"
+   ]
+  },
+  {
+   "front": "Trong số container ABCU 123456 0, chữ số cuối 0 là gì?",
+   "back": "Số kiểm tra theo ISO 6346",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [
+    "6 số sê-ri + 1 số kiểm tra",
+    "Số kiểm tra tính theo ISO 6346"
+   ]
+  },
+  {
+   "front": "Đầu kéo + sơ-mi rơ-moóc chở loại hàng gì?",
+   "back": "Container 20 hoặc 40 feet, moóc theo loại cont",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "Đầu kéo + sơ-mi rơ-moóc Container 20, 40 feet"
+   ]
+  },
+  {
+   "front": "Xe tải thùng kín phù hợp cho hàng gì?",
+   "back": "Hàng lẻ, kiện, pallet; giao nội thành",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "Xe tải thùng kín Hàng lẻ, kiện, pallet; giao nội thành"
+   ]
+  },
+  {
+   "front": "Cần hỏi gì trước khi điều xe tải thùng kín giao nội thành?",
+   "back": "Trọng lượng, số pallet và giờ cấm tải",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "Trọng lượng, số pallet, giờ cấm tải"
+   ]
+  },
+  {
+   "front": "Xe tải mui bạt khác xe thùng kín ở chỗ nào?",
+   "back": "Chở hàng cồng kềnh, bốc dỡ bên hông",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "Xe tải mui bạt Hàng cồng kềnh, bốc dỡ bên hông"
+   ]
+  },
+  {
+   "front": "Xe lạnh cần hỏi thêm gì trước khi điều xe?",
+   "back": "Nhiệt độ và thời gian giữ lạnh",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "Xe lạnh Hàng cần nhiệt độ Nhiệt độ, thời gian giữ lạnh"
+   ]
+  },
+  {
+   "front": "Hàng quá khổ hoặc quá tải đường bộ cần gì trước khi chở?",
+   "back": "Giấy phép lưu hành và khảo sát tuyến; người mới chuyển chuyên gia",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "có thể cần giấy phép lưu hành và khảo sát tuyến"
+   ]
+  },
+  {
+   "front": "Cụm cảng biển phía Bắc được P01 nêu tên là gì?",
+   "back": "Hải Phòng, trong đó có Lạch Huyện",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "Bắc: cụm Hải Phòng (Lạch Huyện)"
+   ]
+  },
+  {
+   "front": "Hai cụm cảng phía Nam được P01 nêu tên là gì?",
+   "back": "Cát Lái và Cái Mép – Thị Vải",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "Nam: Cát Lái, Cái Mép – Thị Vải"
+   ]
+  },
+  {
+   "front": "Sân bay hàng hóa phía Nam được P01 nêu tên là gì?",
+   "back": "Tân Sơn Nhất",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "Nội Bài, Tân Sơn Nhất, Đà Nẵng"
+   ]
+  },
+  {
+   "front": "ICD là gì?",
+   "back": "Cảng cạn trong đất liền",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "ICD, DEPOT Cảng cạn trong đất liền"
+   ]
+  },
+  {
+   "front": "Depot dùng để làm gì?",
+   "back": "Bãi chứa container rỗng",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "bãi chứa container rỗng"
+   ]
+  },
+  {
+   "front": "Kho CFS làm gì?",
+   "back": "Gom, tách hàng lẻ",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "KHO CFS, KHO NGOẠI QUAN Gom, tách hàng lẻ"
+   ]
+  },
+  {
+   "front": "Kho ngoại quan giữ hàng gì?",
+   "back": "Hàng chưa làm thủ tục nhập",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "giữ hàng chưa làm thủ tục nhập"
+   ]
+  },
+  {
+   "front": "Vì sao phải kiểm tra lại tình trạng khai thác của cảng hoặc sân bay?",
+   "back": "Vì thay đổi theo thời gian, ví dụ Long Thành",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [
+    "thay đổi theo thời gian: kiểm tra lại trước khi tư vấn khách"
+   ]
+  },
+  {
+   "front": "Lô A trong case P01 (áo 65 m³, 9 tấn đi Rotterdam trong 6 tuần) dùng container nào?",
+   "back": "1 × 40'HC",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [
+    "1 × 40'HC; đầu kéo + moóc 40"
+   ]
+  },
+  {
+   "front": "Lô B trong case P01 (20 kg vải mẫu đi Paris trong 3 ngày) chọn phương thức nào?",
+   "back": "Hàng không hoặc chuyển phát",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [
+    "B Hàng không / chuyển phát"
+   ]
+  },
+  {
+   "front": "Lô C trong case P01 (máy dệt cao 3,2 m, 18 tấn) cần hỏi thêm gì?",
+   "back": "Kích thước đủ, trọng tâm và giấy phép",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [
+    "Kích thước đủ, trọng tâm, giấy phép"
+   ]
+  },
+  {
+   "front": "Lô D trong case P01 (2 cont cá −18°C đi Tokyo) cần hỏi thêm gì?",
+   "back": "Nhiệt độ và chứng từ kiểm dịch",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [
+    "Nhiệt độ, chứng từ kiểm dịch"
+   ]
+  },
+  {
+   "front": "Sales dùng P01 để làm gì trước khi xin giá?",
+   "back": "Hỏi đủ 5 câu nhận diện lô hàng",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [
+    "Sales: hỏi đủ 5 câu trước khi xin giá"
+   ]
+  },
+  {
+   "front": "Docs dùng P01 để đối chiếu gì?",
+   "back": "Đúng số container và số seal",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [
+    "Docs: đối chiếu đúng số cont, seal"
+   ]
+  },
+  {
+   "front": "Trucking dùng P01 để kiểm tra gì?",
+   "back": "Chọn đúng xe và kiểm giờ cấm tải",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [
+    "Trucking: chọn đúng xe, kiểm giờ cấm"
+   ]
+  },
+  {
+   "front": "Lỗi trọng yếu CE1 của P01 là gì?",
+   "back": "Tự chốt container hoặc xe cho hàng lạnh, quá khổ, nguy hiểm thay vì chuyển cấp",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [
+    "CE1 Không chuyển cấp"
+   ]
+  },
+  {
+   "front": "Lỗi trọng yếu CE2 của P01 là gì?",
+   "back": "Hứa giá hoặc thời gian theo xu hướng thay vì báo giá thực",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [
+    "CE2 Khẳng định quá mức"
+   ]
+  },
+  {
+   "front": "Điều kiện để đạt bài kiểm tra P01 là gì?",
+   "back": "≥ 80/100 và không mắc lỗi CE nào",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [
+    "≥ 80/100 và không mắc CE nào mới đạt"
+   ]
+  },
+  {
+   "front": "Lỗi trọng yếu CE3 của P01 là gì?",
+   "back": "Không ghi thông tin còn thiếu và người xác minh mà vẫn chốt phương án",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [
+    "CE3 Bỏ trống thông tin thiếu"
+   ]
   }
  ]
 }
