@@ -56,8 +56,8 @@
   },
   {
    "front": "Đây là xe gì?",
-   "back": "Xe chuyên dụng (moóc sàn thấp, xe bồn…)",
-   "extra": "Chở hàng quá khổ, quá tải, hàng lỏng; hỏi kích thước, trọng lượng và giấy phép lưu hành.",
+   "back": "Moóc sàn thấp",
+   "extra": "Dùng cho hàng quá khổ hoặc quá tải; hỏi kích thước, trọng lượng và giấy phép lưu hành. Người mới chuyển chuyên gia.",
    "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
    "section": "P01",
    "tokens": [
@@ -65,6 +65,18 @@
    ],
    "front_image": "",
    "hash": "72bb431d31552c3ce89588357954b798"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Xe bồn",
+   "extra": "Dùng cho hàng lỏng; hỏi thêm thông tin rồi chuyển chuyên gia.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [
+    "Xe chuyên dụng (moóc sàn thấp, xe bồn…)"
+   ],
+   "front_image": "",
+   "hash": "bda58de5bd63e720da7c9eac34ef7470"
   }
  ]
 }
