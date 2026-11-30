@@ -425,7 +425,6 @@
    "front": "Sân bay hàng hóa phía Nam được P01 nêu tên là gì?",
    "back": "Tân Sơn Nhất",
    "extra": "P01 lists three cargo airports: Nội Bài (north), Tân Sơn Nhất (south), Đà Nẵng (central). For a shipment originating in the south, Tân Sơn Nhất is the named airport — choosing Nội Bài or Đà Nẵng would send the truck to the wrong city.",
-   "example": "<b>Tình huống:</b> Lô vải mẫu 20 kg từ TP.HCM đi Paris trong 3 ngày → xe tải nhỏ giao ra kho hàng hóa Tân Sơn Nhất; không điều xe ra Nội Bài (miền Bắc) hay Đà Nẵng (miền Trung).",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
    "tokens": [
@@ -483,7 +482,6 @@
   {
    "front": "Lô áo may sẵn 65 m³, 9 tấn đi Rotterdam trong 6 tuần dùng container nào?",
    "back": "1 × 40'HC",
-   "example": "<b>Tình huống:</b> Áo may sẵn nhẹ nhưng cồng kềnh 65 m³ → dùng 1 × 40'HC (thể tích ≈76 m³), không cần 40'DC; hàng không gấp nên đi biển.",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
@@ -493,7 +491,6 @@
   {
    "front": "Lô vải mẫu 20 kg đi Paris trong 3 ngày chọn phương thức nào?",
    "back": "Hàng không hoặc chuyển phát",
-   "example": "<b>Tình huống:</b> 20 kg vải mẫu cần trong 3 ngày → hàng không/chuyển phát, kiện nhỏ đưa ra Tân Sơn Nhất bằng xe tải nhỏ; hỏi bộ phận Air về kích thước kiện, giá trị và thủ tục.",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
@@ -503,7 +500,6 @@
   {
    "front": "Máy dệt cao 3,2 m, nặng 18 tấn cần hỏi thêm gì trước khi chọn phương án chở?",
    "back": "Kích thước đủ, trọng tâm và giấy phép; chuyển chuyên gia",
-   "example": "<b>Tình huống:</b> Máy dệt 18 tấn cao 3,2 m. Hỏi chiều rộng thực tế, vị trí trọng tâm và giấy phép vận chuyển; người mới không tự chọn FR/OT mà ghi \"chuyển chuyên gia\".",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
@@ -513,7 +509,6 @@
   {
    "front": "Lô cá đông lạnh −18°C đi Tokyo cần hỏi thêm chứng từ gì trước khi chốt phương án?",
    "back": "Chứng từ kiểm dịch",
-   "example": "<b>Tình huống:</b> 2 cont cá −18°C đi Tokyo. Trước khi báo cước, hỏi khách đã có chứng từ kiểm dịch chưa; nếu thiếu, ghi vào cột \"thông tin còn thiếu\" trên Phiếu nhận diện và chuyển chuyên gia.",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
