@@ -134,13 +134,14 @@
    ]
   },
   {
-   "front": "VGM là gì?",
-   "back": "Tổng trọng lượng khai trước khi xếp tàu",
+   "front": "Trước khi xếp tàu, thông tin trọng lượng nào phải được khai báo cho container?",
+   "back": "VGM — tổng trọng lượng khai báo của container.",
    "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
    "section": "P01",
    "tokens": [
     "VGM là tổng trọng lượng khai trước khi xếp tàu"
-   ]
+   ],
+   "hash": "cbb7785f0bfb42ea4c7deb5c4cc540a1"
   },
   {
    "front": "Seal được niêm phong khi nào?",
