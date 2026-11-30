@@ -1,0 +1,46 @@
+{
+ "deck": "Logistics::Bee Academy::P02 Incoterms & chứng từ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Phí kiểm hóa có phát sinh trong mọi lô xuất không?",
+   "back": "Không — chỉ khi lô hàng được yêu cầu kiểm hóa",
+   "extra": "Slide 16 ghi “kiểm hóa (nếu có)” trong chặng Thủ tục xuất: không phải lô nào cũng có khoản này. Khi lập bảng chi phí, chỉ đưa phí kiểm hóa vào dự toán sau khi xác nhận lô được kiểm hóa; nếu có, khoản này vẫn xếp cùng phí khai hải quan và lệ phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "kiểm hóa (nếu có)",
+    "Thủ tục xuất"
+   ],
+   "hash": "ff6ba096382a7ed26dea7b1e98dcb070"
+  },
+  {
+   "front": "Phí khai hải quan thuộc chặng nào của lô xuất?",
+   "back": "Thủ tục xuất",
+   "extra": "Slide 16 xếp phí khai hải quan vào chặng Thủ tục xuất, cùng nhóm với kiểm hóa (nếu có) và lệ phí. Đây là chi phí làm thủ tục ở đầu xuất, khác với phí cảng đi như THC hay phí seal.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Phí khai hải quan",
+    "Thủ tục xuất"
+   ],
+   "hash": "a0a2983b61bfcb9d47e773adf7dd3dfb"
+  },
+  {
+   "front": "Lệ phí thuộc chặng nào của lô xuất?",
+   "back": "Thủ tục xuất",
+   "extra": "Slide 16 liệt kê lệ phí trong chặng Thủ tục xuất, cạnh phí khai hải quan và kiểm hóa (nếu có). Khi phân chia chi phí theo Incoterms, ba khoản này được gán chung một chặng, dù bên trả có thể khác nhau tùy điều kiện.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "lệ phí",
+    "Thủ tục xuất"
+   ],
+   "hash": "0e99e8daa8a4aef37188c11d85bbdf36"
+  }
+ ]
+}
