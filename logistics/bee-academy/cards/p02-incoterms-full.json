@@ -227,13 +227,13 @@
    ]
   },
   {
-   "front": "EXW, FCA, CPT, CIP, DAP, DPU và DDP dùng cho phương thức nào?",
-   "back": "Mọi phương thức vận tải",
-   "extra": "Các điều kiện này không gắn riêng với tàu biển, nên dùng được cho đường bộ, air, đường sắt và đa phương thức.",
+   "front": "Incoterms nào dùng được cho mọi phương thức vận tải?",
+   "back": "Tất cả trừ FAS, FOB, CFR và CIF",
+   "extra": "FAS (Free Alongside Ship), FOB (Free On Board), CFR (Cost and Freight) và CIF (Cost, Insurance and Freight) gắn với việc đặt hàng dọc mạn tàu hoặc xếp lên tàu ở cảng đi. Các điều kiện còn lại dùng được cho đường bộ, air, đường sắt và vận tải đa phương thức.",
    "source": "Bee Academy — slide 9 (PDF tr.9)",
    "section": "P02",
    "tokens": [
-    "Mọi phương thức: EXW, FCA, CPT, CIP, DAP, DPU, DDP"
+    "Chỉ đường biển, thủy nội địa: FAS, FOB, CFR, CIF"
    ]
   },
   {
