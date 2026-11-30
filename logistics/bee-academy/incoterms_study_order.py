@@ -10,7 +10,7 @@ reviews and suspension state.
 import os, json, sys, urllib.request
 HERE=os.path.dirname(os.path.abspath(__file__))
 STATE=os.path.join(HERE,"incoterms-order-state.json")
-PARENT="Logistics::Incoterms"
+PARENT="Logistics::Bee Academy::Incoterms"
 
 def anki(a,p=None):
     q=urllib.request.Request("http://127.0.0.1:8765",data=json.dumps({"action":a,"version":6,"params":p or {}}).encode(),headers={"Content-Type":"application/json"})

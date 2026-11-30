@@ -4,12 +4,12 @@
     python incoterms_restore.py restore
 
 changeDeck preserves scheduling and suspended state. Repo batch JSON still points at
-Logistics::Incoterms; push.py dedupes by hash and will not re-add moved notes.
+Logistics::Bee Academy::Incoterms; push.py dedupes by hash and will not re-add moved notes.
 """
 import os, json, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "incoterms-deck-state.json")
-DECK = "Logistics::Incoterms"
+DECK = "Logistics::Bee Academy::Incoterms"
 
 def anki(a, p=None):
     q = urllib.request.Request("http://127.0.0.1:8765",

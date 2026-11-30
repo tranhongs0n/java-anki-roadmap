@@ -1,0 +1,33 @@
+{
+ "deck": "Logistics::Bee Academy::Chứng từ::00 Tổng quan chứng từ",
+ "tags": [
+  "topic::chung-tu"
+ ],
+ "cards": [
+  {
+   "front": "Commercial Invoice ghi những thông tin chính nào?",
+   "back": "Các bên, mô tả hàng, số lượng, đơn giá, tổng giá trị.",
+   "extra": "Invoice do người bán lập, liệt kê các bên và giá trị lô hàng. Cùng số kiện và mô tả hàng trên invoice phải khớp với phiếu đóng gói và nháp vận đơn trước khi phát hành B/L.",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20) | slide 21 (PDF tr.21)",
+   "section": "P02",
+   "example": "Ví dụ: tên người bán, tên người mua và số kiện trên invoice phải trùng với packing list và vận đơn.",
+   "hash": "bc110247dba77039496d7c25185e40e7"
+  },
+  {
+   "front": "Bộ phận Bee nào đối chiếu Commercial Invoice?",
+   "back": "HQ và Docs.",
+   "extra": "Slide 20 xếp HQ và Docs vào ô bộ phận liên quan của hóa đơn. Docs là bên tìm sai lệch giữa invoice, phiếu đóng gói và nháp vận đơn trước khi phát hành B/L.",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20) | slide 21 (PDF tr.21)",
+   "section": "P02",
+   "hash": "f00fe758f3bcac1c702b912e969a23a9"
+  },
+  {
+   "front": "Commercial Invoice có phải chứng từ sở hữu hàng như vận đơn không?",
+   "back": "Không — vận đơn (B/L) mới là chứng từ sở hữu; invoice là chứng từ thương mại ghi giá trị lô hàng.",
+   "extra": "Slide 20 mô tả invoice ghi các bên và giá trị hàng; slide 21 xác nhận vận đơn đường biển là chứng từ sở hữu. Người nhận không xuất trình invoice để lấy hàng, mà xuất trình B/L gốc theo điều kiện thanh toán.",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20) | slide 21 (PDF tr.21)",
+   "section": "P02",
+   "hash": "8baa9b89d59e4d37c097a2ad8a874a1b"
+  }
+ ]
+}

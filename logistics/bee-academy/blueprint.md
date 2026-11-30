@@ -76,7 +76,7 @@ freight terms), 14 (practice corrections), 16-18 (cost stages, surcharges, alloc
 
 ## Incoterms study order
 
-`incoterms_study_order.py status` shows the six leaves under `Logistics::Incoterms`:
+`incoterms_study_order.py status` shows the six leaves under `Logistics::Bee Academy::Incoterms`:
 00 Tổng quan → 01 Cách đọc & phân nhóm → 02 EXW FCA FAS FOB → 03 CFR CIF CPT CIP →
 04 DAP DPU DDP → 05 CIF & DDP chuyên sâu. The parent and all leaves share preset
 `Incoterms Sequential` (new-card gather by deck, no shuffle) so studying the parent
@@ -91,7 +91,7 @@ learner meets the names first. Full names verified against the ICC Incoterms 202
 
 ## Chứng từ study order
 
-`Logistics::Chứng từ` holds 33 P02 document cards in five numbered leaves:
+`Logistics::Bee Academy::Chứng từ` holds 33 P02 document cards in five numbered leaves:
 00 Tổng quan chứng từ → 01 Vận đơn & AWB → 02 Đối chiếu 5 thông tin →
 03 Lỗi sai lệch & hệ quả → 04 Vai trò & lỗi trọng yếu. They share the sequential
 preset with the Incoterms tree; batch JSON lives in `cards/ctNN-*.json`.
