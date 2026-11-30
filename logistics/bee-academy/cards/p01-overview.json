@@ -136,14 +136,24 @@
    "hash": "a6f901d2a43ad68611905974cf3c8c60"
   },
   {
-   "front": "VGM viết tắt của cụm nào, và phải được khai khi nào?",
-   "back": "<b>Verified Gross Mass</b> — tổng trọng lượng đã xác minh của container, khai trước khi xếp tàu.",
+   "front": "VGM viết tắt của cụm nào?",
+   "back": "<b>Verified Gross Mass</b> — tổng trọng lượng đã xác minh của container",
    "source": "Bee Academy P01 — slide 15 (PDF tr.15); IMO SOLAS VI/2 (verified gross mass)",
    "section": "P01",
    "tokens": [
-    "VGM là tổng trọng lượng khai trước khi xếp tàu"
+    "VGM (Verified Gross Mass)"
    ],
-   "hash": "cbb7785f0bfb42ea4c7deb5c4cc540a1"
+   "extra": "VGM là tổng trọng lượng của container sau khi đóng hàng, được xác minh theo yêu cầu SOLAS. Đây là thông tin bắt buộc trên chứng từ trước khi xếp tàu."
+  },
+  {
+   "front": "VGM phải được khai khi nào?",
+   "back": "Trước khi xếp container lên tàu",
+   "extra": "P01 yêu cầu khai VGM trước khi xếp tàu — tức là trước khi container được đưa lên tàu, không phải sau khi tàu chạy.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15); IMO SOLAS VI/2 (verified gross mass)",
+   "section": "P01",
+   "tokens": [
+    "khai trước khi xếp tàu"
+   ]
   },
   {
    "front": "Seal được niêm phong khi nào?",
