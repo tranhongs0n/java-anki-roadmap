@@ -1,0 +1,164 @@
+[
+ {
+  "deck": "10 OF1 Stack::01 Build and Runtime::02 Java 21 Language",
+  "cards": [
+   {
+    "front": "Which Java language version do the OF1 backends target?",
+    "back": "Java 21",
+    "extra": "Every backend repo records Java 21 as its language target, and a few modules also apply a Groovy plugin. A newer local JDK is acceptable only while Gradle compiles with release 21, so neither the bytecode nor the API surface drifts. In OF1 a branch switch that changes the toolchain is a common source of 'works on my machine' build failures.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>java -version   # openjdk version \"21.x\"\n# Gradle toolchain must still target release 21</pre>",
+    "tokens": [
+     "Java 21"
+    ],
+    "tags": []
+   },
+   {
+    "front": "What does the Groovy plugin add in an OF1 module?",
+    "back": "It compiles .groovy sources into the same output as Java",
+    "extra": "A few modules in the workspace apply Gradle's Groovy plugin, so part of the backend source can live in .groovy files rather than .java files. The plugin does not change the runtime JVM or how the service starts. In OF1 this matters when you search for a class in source and find a Groovy file instead of the Java one you expected.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre># build.gradle in one module\nplugins { id \"groovy\" }\n# sources: src/main/groovy/**/*.groovy</pre>",
+    "tokens": [
+     "Groovy plugin"
+    ],
+    "tags": []
+   },
+   {
+    "front": "Which file wins when README and build disagree on Spring Boot version?",
+    "back": "gradle.properties",
+    "extra": "The confirmed Spring Boot 3.5.10 and Spring Framework 6.2.15 values come from gradle.properties in the repos that were read; older README files can still name different versions. The build inputs are authoritative, not the prose. In OF1 trusting a README version can send you debugging the wrong dependency set after a branch change.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre># gradle.properties (per repo)\n# springBootVersion = 3.5.10  <- build input\n# README.md may still say something older</pre>",
+    "tokens": [
+     "gradle.properties",
+     "3.5.10"
+    ],
+    "tags": []
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::01 Build and Runtime::03 JVM Server Bootstrap",
+  "cards": [
+   {
+    "front": "Which class bootstraps an OF1 backend process?",
+    "back": "datatp.server.ServerApp",
+    "extra": "Startup does not use a single fat java -jar app.jar. ServerApp is the shared bootstrap from of1-core; combined with addons and configuration it decides which components load. In OF1 the same bootstrap produces Platform, TMS and CRM processes, and the addon set is what makes their behaviour differ.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre># runtime entry point\ndatatp.server.ServerApp\n# components come from addons/, not from one JAR</pre>",
+    "tokens": [
+     "ServerApp"
+    ],
+    "tags": []
+   },
+   {
+    "front": "What decides which components an OF1 backend loads?",
+    "back": "The addons and configuration in its runtime folder",
+    "extra": "The release folder carries lib/, addons/ and config/ separately. ServerApp reads that layout at startup, so two processes can share the same core JARs and still load different features. In OF1 this is why copying only a JAR between servers is not a valid deployment.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>server/\n  config/\n  lib/\n  addons/core/\n  addons/platform/   # or tms/ or crm/</pre>",
+    "tokens": [
+     "addons"
+    ],
+    "tags": []
+   },
+   {
+    "front": "Which web server runs inside an OF1 backend locally?",
+    "back": "Embedded Jetty",
+    "extra": "Jetty runs inside each backend JVM rather than in a separate installed container, which is why the stack is three independent JVM processes on ports 7080, 7083 and 7086. In OF1 a health check on one embedded server says nothing about the other two backends.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre># observed at local startup\nplatform :7080   tms :7086   crm :7083\n# each is its own JVM with embedded Jetty</pre>",
+    "tokens": [
+     "Embedded Jetty"
+    ],
+    "tags": []
+   },
+   {
+    "front": "What else can happen during an OF1 backend startup?",
+    "back": "Migration, data init, cron registration and consumer startup",
+    "extra": "Opening the HTTP port is only one part of startup. Depending on configuration the process can apply Liquibase changesets, seed data, register scheduled jobs and start Kafka consumers. In OF1 a local start can therefore write to the shared dev database even if you only wanted to inspect a screen.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>startup -> Liquibase -> init data -> cron -> consumers -> HTTP :7080</pre>",
+    "tokens": [
+     "cron",
+     "consumer"
+    ],
+    "tags": []
+   },
+   {
+    "front": "What does app.home provide to an OF1 runtime?",
+    "back": "The root path used to locate configuration and instance data",
+    "extra": "The launcher supplies app.home together with classpath/addons, config locations, Spring profiles, ports and credentials. It is a runtime contract, not a build property. In OF1 getting app.home wrong shows up as missing config at startup rather than a compile error.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/local-setup.md",
+    "example": "<pre>-Dapp.home=/path/to/working/release-platform-local\n-Dspring.profiles.active=local</pre>",
+    "tokens": [
+     "app.home"
+    ],
+    "tags": []
+   },
+   {
+    "front": "Why are branch, build profile and runtime profile different things?",
+    "back": "They control source, packaging and startup independently",
+    "extra": "A Git branch selects source (release or develop), a build profile supplies parameters while packaging (dev, beta, prod), and Spring profiles plus app environment configure the running process. In OF1 a release-folder name such as release-tms-local does not mean the source branch was release.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>branch: develop       -> source\nbuild profile: dev    -> packaging\nruntime profile: local -> startup</pre>",
+    "tokens": [
+     "Git branch",
+     "Build profile",
+     "Runtime profile"
+    ],
+    "tags": []
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "cards": [
+   {
+    "front": "Which Gradle task packages an OF1 backend into a release folder?",
+    "back": ":datatp-<service>-release:releaseServer",
+    "extra": "The core repo uses :datatp-release:releaseServer, then each service repo uses its own releaseServer task such as :datatp-platform-release or :datatp-crm-release. Packaging is per repository because there is no aggregate build at the workspace root. In OF1 packaging the wrong repo leaves the runtime missing that service's JARs.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/local-setup.md",
+    "example": "<pre>gradle :datatp-release:releaseServer -x test\n# then, in the service repo:\ngradle :datatp-crm-release:releaseServer -x test</pre>",
+    "tokens": [
+     "releaseServer"
+    ],
+    "tags": []
+   },
+   {
+    "front": "Why pass -PbaseReleaseDir when packaging OF1?",
+    "back": "So generated paths match the documented runtime layout",
+    "extra": "The build writes runtime paths derived from an output root; passing -PbaseReleaseDir=C:/DATA/Project/ERP/working keeps it aligned with the folders used by the launchers. In OF1 a mismatch here produces a release folder that looks complete but fails to find config or addons at startup.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/local-setup.md",
+    "example": "<pre>gradle ... -PbaseReleaseDir=C:/DATA/Project/ERP/working</pre>",
+    "tokens": [
+     "baseReleaseDir"
+    ],
+    "tags": []
+   },
+   {
+    "front": "What does BUILD_SERVER_ENV=<service>-local set during packaging?",
+    "back": "The build's target environment for that service",
+    "extra": "Packaging expects an explicit environment per service, for example BUILD_SERVER_ENV=tms-local. It is a build-time decision and must not be confused with the Spring profile used at startup. In OF1 the local environment also keeps integration endpoints pointed at harmless local values.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/local-setup.md",
+    "example": "<pre>BUILD_SERVER_ENV=tms-local gradle :datatp-logistics-release:releaseServer</pre>",
+    "tokens": [
+     "BUILD_SERVER_ENV"
+    ],
+    "tags": []
+   },
+   {
+    "front": "What happens if you edit of1-core source but rebuild only TMS?",
+    "back": "TMS keeps using the previously resolved core artifact",
+    "extra": "Backend dependencies are resolved through published artifacts, so source changes do not propagate automatically. During development you publish the changed core to Maven Local first, then rebuild the consumer. In OF1 skipping that step produces a clean TMS build that still runs the old core logic.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>gradle publishToMavenLocal   # in of1-core\ngradle :datatp-logistics-release:releaseServer  # in of1-tms</pre>",
+    "tokens": [
+     "publish dependency local"
+    ],
+    "tags": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,491 @@
+[
+ {
+  "deck": "10 OF1 Stack::03 Identity and Security::01 Keycloak and OIDC",
+  "cards": [
+   {
+    "front": "Which component issues tokens for OF1 users and services?",
+    "back": "Keycloak",
+    "extra": "Keycloak is the external identity provider: the browser logs in through OIDC and each backend validates the resulting JWT. The inspected development realm is BeeCorp and the browser client is of1-web. In OF1 a wrong or missing client blocks login before any ACL or database call can happen.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>auth server: https://auth.bee-dev.datatp.net\nrealm: BeeCorp     client: of1-web</pre>",
+    "tokens": [
+     "Keycloak",
+     "BeeCorp",
+     "of1-web"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Which OIDC flow does the OF1 browser use?",
+    "back": "Authorization Code with PKCE",
+    "extra": "The browser redirects to Keycloak, receives an authorization code and exchanges it at the configured redirect origin; PKCE protects that exchange. In OF1 the redirect URI and web origin must both list the local host, otherwise login fails at the redirect step rather than in the application code.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Browser -> Keycloak (Authorization Code + PKCE)\nKeycloak -> Browser -> registered redirect origin</pre>",
+    "tokens": [
+     "PKCE"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Why is of1-web described as a public client?",
+    "back": "It cannot keep a client secret in the browser",
+    "extra": "A public client runs where users can inspect the code, so no backend client secret may be embedded in its bundle. This says nothing about whether login is required. In OF1 the browser client is of1-web and service identities such as svc-tms hold their own secrets only inside backend processes.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>of1-web (browser)  -> no client secret\n svc-tms (backend)  -> secret in process environment only</pre>",
+    "tokens": [
+     "Public client",
+     "client secret"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Which frontend client did the inspected release build use?",
+    "back": "spring-client",
+    "extra": "The release AuthRoute used spring-client while the develop stack reads of1-web from configuration. These clients have different allowed redirect URLs and contract details. In OF1 you cannot infer one client's allowlist from the other's observed behaviour.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>release: spring-client   |   develop: of1-web</pre>",
+    "tokens": [
+     "spring-client"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Which config key supplies the authority URL in the develop frontend?",
+    "back": "DATATP_CONFIG.auth.authority",
+    "extra": "The develop host reads authority, clientId and scope from runtime config instead of hardcoding an authServerUrl. In OF1 that config is served at /app/config.js through the host proxy. If the backend that serves it is down, the frontend cannot start its auth flow at all.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>DATATP_CONFIG.auth.authority\nDATATP_CONFIG.auth.clientId</pre>",
+    "tokens": [
+     "DATATP_CONFIG.auth.authority"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Which redirect URI must be registered for the local host?",
+    "back": "http://localhost:8080/*",
+    "extra": "The reference Keycloak configuration adds http://localhost:8080/* as a valid redirect URI and http://localhost:8080 as a web origin. Existing URLs must not be deleted and a blanket wildcard must not be granted. In OF1 the host, not the remote dev servers, is the origin that completes login.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Valid redirect URIs: http://localhost:8080/*\nWeb origins:         http://localhost:8080</pre>",
+    "tokens": [
+     "localhost:8080"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Why can a white host with missing auth.authority be a proxy problem?",
+    "back": "The host reads /app/config.js through a proxy that returned 504",
+    "extra": "When Platform was stopped, the local proxy returned 504 for the runtime config and AuthRoute crashed before rendering anything. In OF1 the config endpoint is a startup dependency of the frontend, so a blank screen can be a backend availability problem rather than a Keycloak problem.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>GET /app/config.js -> 504 (Platform down)\nAuthRoute: missing auth.authority -> blank host</pre>",
+    "tokens": [
+     "config.js",
+     "504"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   },
+   {
+    "front": "Which scope does the develop frontend request by default?",
+    "back": "openid organization:*",
+    "extra": "The develop AuthRoute uses the default scope openid organization:* when it starts the OIDC flow, while the inspected release route did not pass an explicit scope. In OF1 the organization claims are what let the host build company context after login.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>scope = openid organization:*</pre>",
+    "tokens": [
+     "organization:*"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::01-keycloak-and-oidc"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::03 Identity and Security::02 JWT and Audience",
+  "cards": [
+   {
+    "front": "What must a backend do before trusting a bearer token?",
+    "back": "Validate the JWT",
+    "extra": "Token validation is a backend responsibility: the browser presenting a token is not proof of identity. The inspected release converter lacks the newer audience check but still performs JWT validation. In OF1 skipping validation at one service would let any caller impersonate a user to that service.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Backend: JWT validation -> authorization -> database</pre>",
+    "tokens": [
+     "JWT validation"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::02-jwt-and-audience"
+    ]
+   },
+   {
+    "front": "Which audience check exists in develop but not in the read release converter?",
+    "back": "Audience validation per service client",
+    "extra": "The develop backend checks the audience against the service client it represents. The inspected release converter did not contain that newer check. In OF1 that difference is part of the auth contract: a token valid for one branch's service may not be accepted by the other.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Kiểm tra audience theo service client</pre>",
+    "tokens": [
+     "audience"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::02-jwt-and-audience"
+    ]
+   },
+   {
+    "front": "Does the missing audience check mean release skips JWT validation?",
+    "back": "No",
+    "extra": "Absence of one newer check is not the same as disabling authentication. The release converter still validates tokens; only the audience contract differs. In OF1 treat that as a compatibility risk when mixing branches, not as an open endpoint.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>release bỏ xác thực JWT</pre>",
+    "tokens": [
+     "release bỏ xác thực JWT"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::02-jwt-and-audience"
+    ]
+   },
+   {
+    "front": "What two token properties must match the receiving service?",
+    "back": "Issuer and audience",
+    "extra": "A request is trusted only when the token's issuer and audience match what that service is configured to accept. In OF1 each backend has its own service identity, so a token minted for TMS is not automatically valid at CRM.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>issuer/audience theo service</pre>",
+    "tokens": [
+     "issuer/audience"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::02-jwt-and-audience"
+    ]
+   },
+   {
+    "front": "What does 'Session Expired' after login often really mean?",
+    "back": "An API returned 401, not necessarily an expired token",
+    "extra": "That UI message was observed after login while the underlying response was an API 401. Diagnosing it requires the response status, body and company header, not just the visible text. In OF1 an expired session message can therefore be an authorization or context failure.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Session Expired</pre>",
+    "tokens": [
+     "Session Expired"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::02-jwt-and-audience"
+    ]
+   },
+   {
+    "front": "What is the risk of mixing a release frontend with develop core?",
+    "back": "The auth contract can drift out of sync",
+    "extra": "A previously observed stack paired release frontend bundles with develop core artifacts. Client ID, scope and audience rules differ between those lines, so popup or 401 symptoms may come from the mismatch. In OF1 rebuild the whole dependency chain when you switch branches.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Trộn release/develop</pre>",
+    "tokens": [
+     "Trộn release/develop"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::02-jwt-and-audience"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::03 Identity and Security::03 Service Tokens",
+  "cards": [
+   {
+    "front": "Which service identity does the TMS backend use?",
+    "back": "svc-tms",
+    "extra": "TMS holds a dedicated service client with its own secret, used when it needs a token to call another service. The local run loaded that secret and Bill Planning then fetched real data. In OF1 the identity belongs to the process, not to the human user.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>TMS process: OF1_SERVICE_CLIENT_SECRET = secret of svc-tms\n# token obtained -> Platform API call</pre>",
+    "tokens": [
+     "svc-tms"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Which service identity does the CRM backend use?",
+    "back": "svc-crm",
+    "extra": "CRM has its own client and secret for outbound service-token flows. Loading svc-crm's secret was what allowed Rate Finder to call SeaPriceService successfully. In OF1 reusing svc-tms here would authenticate as the wrong service.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>CRM process: OF1_SERVICE_CLIENT_SECRET = secret of svc-crm\n# Rate Finder -> SeaPriceService -> HTTP 200</pre>",
+    "tokens": [
+     "svc-crm"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Which identity represents Platform in outbound service-token flows?",
+    "back": "svc-platform",
+    "extra": "Platform uses svc-platform when it needs a service token of its own. That does not mean every Platform feature performs an outbound service-token call. In OF1 an inbound request to Platform still carries and validates the user's token.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>svc-platform</pre>",
+    "tokens": [
+     "svc-platform"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Which token flow is preferred when a valid user token exists?",
+    "back": "Token exchange, so the user identity is preserved",
+    "extra": "The code first tries token exchange using the user's subject token; client credentials are used when there is no subject token or the token belongs to a service account, with a fallback for expired user tokens. In OF1 preserving the subject matters because downstream authorization is per account and company.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>ưu tiên token exchange</pre>",
+    "tokens": [
+     "token exchange"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Which flow runs when no user subject token is available?",
+    "back": "Client credentials",
+    "extra": "Without a subject token there is no user identity to exchange, so the backend authenticates as its service client. In OF1 that is still subject to permission checks; a service identity is not a reason to skip authorization.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>client credentials</pre>",
+    "tokens": [
+     "client credentials"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Which environment variable carries the service client secret?",
+    "back": "OF1_SERVICE_CLIENT_SECRET",
+    "extra": "The setting datatp.security.service-client.secret is read from OF1_SERVICE_CLIENT_SECRET. In OF1 the variable name is identical in every process but its value must be the secret of that process's own client. Never place that value in a document, screenshot, shell history or Git.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>OF1_SERVICE_CLIENT_SECRET</pre>",
+    "tokens": [
+     "OF1_SERVICE_CLIENT_SECRET"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Can one secret value be shared across all OF1 processes?",
+    "back": "No — each process needs its own client's secret",
+    "extra": "The same environment variable name is used by TMS, CRM and Platform, but it must hold svc-tms, svc-crm or svc-platform respectively. In OF1 setting one machine-wide value makes the wrong service authenticate and breaks only the flows that call another service.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>giá trị phải là secret của đúng client</pre>",
+    "tokens": [
+     "secret của đúng client"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "Does HRM need a separate svc-hrm client?",
+    "back": "No",
+    "extra": "HRM is a module inside the Platform backend and is called through normal in-JVM service calls. Its requests still require an authenticated and authorized user. In OF1 inventing a svc-hrm identity would add a secret for a boundary that does not exist.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>HRM is a module inside Platform\nplatform JVM: HRM call -> in-JVM service, no service token</pre>",
+    "tokens": [
+     "svc-hrm"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   },
+   {
+    "front": "How were the local service credentials stored?",
+    "back": "In protected XML credential files under %LOCALAPPDATA%\\Temp\\opencode",
+    "extra": "The files were created with Get-Credential | Export-Clixml and read back with Import-Clixml on the same Windows account and machine. That is a local development convenience, not a production secret store. In OF1 the XML files contain secrets and must never be committed or pasted into chat.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Export-Clixml</pre>",
+    "tokens": [
+     "Export-Clixml"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::03-service-tokens"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::03 Identity and Security::04 ACL and Company Context",
+  "cards": [
+   {
+    "front": "What question does authentication answer in OF1?",
+    "back": "Who the user is",
+    "extra": "Authentication identifies the caller through Keycloak and backend token validation. It is distinct from permission checks and from the company context. In OF1 a valid token therefore does not by itself make a business operation available.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Xác định người dùng là ai</pre>",
+    "tokens": [
+     "Xác định người dùng là ai"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "What question does authorization answer in OF1?",
+    "back": "What the user is allowed to do",
+    "extra": "Authorization is enforced by ACL and permission classes in the application after the token is accepted. In OF1 permission data is loaded from Platform and filtered by the active company, so the same account can see different features under different companies.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Người dùng được phép làm gì</pre>",
+    "tokens": [
+     "Người dùng được phép làm gì"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "Which header carries company context from the browser?",
+    "back": "DATATP-COMPANY",
+    "extra": "The browser sends DATATP-COMPANY with requests to domain APIs. The host loads the ACL model for that company and uses it to gate menus and screens. In OF1 losing this header produces permission failures that look like missing ACL rows.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>DATATP-COMPANY</pre>",
+    "tokens": [
+     "DATATP-COMPANY"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "Which call loads ACL before the host session is established?",
+    "back": "CompanyACLService.loadACLModel",
+    "extra": "AuthRoute calls CompanyACLService.loadACLModel before setting the host session. In OF1 this means a Platform failure at that step blocks the whole UI rather than one screen, which is why the config and ACL chain is a startup dependency.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>loadACLModel</pre>",
+    "tokens": [
+     "loadACLModel"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "Which stale header did old JARs read instead of DATATP-COMPANY?",
+    "back": "DATATP-USER-INFO",
+    "extra": "An older core/platform artifact still read DATATP-USER-INFO while the frontend sent DATATP-COMPANY, producing a null or wrong companyId in logs and permission errors in Bill Planning. In OF1 the fix was a clean rebuild plus publish, verified against bytecode, not just a restart.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>DATATP-USER-INFO</pre>",
+    "tokens": [
+     "DATATP-USER-INFO"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "What does FunctionPermissionManager.withFail return on an API error?",
+    "back": "An empty permission Map",
+    "extra": "The manager returns an empty Map on failure, so the UI cannot distinguish a failed permission request from genuine denial. In OF1 diagnosing 'Không có quyền' requires the HTTP status, response body and company header together.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>permissionApi call -> error\nFunctionPermissionManager.withFail -> empty Map -> UI shows denial</pre>",
+    "tokens": [
+     "withFail"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "Does an empty permission map prove the user lacks permission?",
+    "back": "No",
+    "extra": "It can be the result of an API error that the manager swallowed into an empty Map. In OF1 treating that as denial sends you to check ACL rows when the real problem is an unavailable Platform endpoint or a missing company header.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>API 500 -> withFail -> empty Map\n# check status + response + DATATP-COMPANY before blaming ACL</pre>",
+    "tokens": [
+     "withFail"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   },
+   {
+    "front": "Can a user with database read access still fail Bill Planning permission checks?",
+    "back": "Yes, if the company context is null or wrong",
+    "extra": "Database read privileges and business permission checks are separate layers. The observed Bill Planning failure came from a header mismatch in old JARs, not from database grants. In OF1 always inspect the resolved companyId before widening DB permissions.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>company null</pre>",
+    "tokens": [
+     "company null"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::03-identity-and-security",
+     "topic::04-acl-and-company-context"
+    ]
+   }
+  ]
+ }
+]

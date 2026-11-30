@@ -1,0 +1,502 @@
+[
+ {
+  "deck": "10 OF1 Stack::04 Integration::01 Kafka",
+  "cards": [
+   {
+    "front": "What carries asynchronous events in the OF1 stack?",
+    "back": "Kafka producers and consumers",
+    "extra": "Kafka is configured as the event transport between components, not as a replacement for a business database. In OF1 health checks exercise HTTP only, so an actuator UP response is not evidence that an event was produced and consumed end to end.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>producer -> topic -> consumer\nHTTP health check does not visit this path</pre>",
+    "tokens": [
+     "Producer/consumer"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::01-kafka"
+    ]
+   },
+   {
+    "front": "What does a green HTTP health check not prove about Kafka?",
+    "back": "That events flow end to end",
+    "extra": "The documentation explicitly says HTTP UP must not be treated as an end-to-end event test. In OF1 you need to verify the producer, topic and consumer for the specific business flow you care about.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>health UP != event end-to-end tested</pre>",
+    "tokens": [
+     "health HTTP UP"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::01-kafka"
+    ]
+   },
+   {
+    "front": "How is Kafka's impact limited in local development?",
+    "back": "Some producers and consumers are disabled by runtime flags",
+    "extra": "Local launchers can switch off selected producers and consumers to reduce impact on shared dev systems. In OF1 that is partial mitigation: other background components, including cron, still start.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>runtime flags -> some Kafka producers/consumers off</pre>",
+    "tokens": [
+     "Tắt qua runtime flags"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::01-kafka"
+    ]
+   },
+   {
+    "front": "Are all background jobs disabled in the local stack?",
+    "back": "No",
+    "extra": "Cron components were observed running even with Kafka producers switched off. In OF1 a local startup can still write to shared dev databases through scheduled work, so treat the environment as connected, not isolated.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>cron/bot: co thanh phan van khoi dong</pre>",
+    "tokens": [
+     "cron"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::01-kafka"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::04 Integration::02 S3 Storage",
+  "cards": [
+   {
+    "front": "Does a healthy database prove uploads and downloads work?",
+    "back": "No",
+    "extra": "Database health says nothing about the object-storage path, which has its own endpoint and credentials. In OF1 an upload failure can appear while every backend reports health UP.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>DB khoe != upload/download works</pre>",
+    "tokens": [
+     "DB khỏe"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::02-s3-storage"
+    ]
+   },
+   {
+    "front": "What do some storage functions need beyond a DB connection?",
+    "back": "Real credentials and a reachable storage endpoint",
+    "extra": "Some features require working storage credentials and an actual endpoint, not just configuration that parses. In OF1 local runs should scope those integrations so they cannot write to a shared bucket.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>S3_ENDPOINT=...\nS3_ACCESS_KEY=...   # real credentials only where needed</pre>",
+    "tokens": [
+     "credentials/storage thực"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::02-s3-storage"
+    ]
+   },
+   {
+    "front": "Is S3 a relational database in the OF1 stack?",
+    "back": "No",
+    "extra": "S3 is object storage for files; PostgreSQL remains the relational store for business data. In OF1 the four named databases are PostgreSQL databases, and S3 is an additional integration.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>S3/object storage -> not a relational database</pre>",
+    "tokens": [
+     "Không phải database quan hệ"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::04-integration",
+     "topic::02-s3-storage"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::05 Frontend::01 React and TypeScript",
+  "cards": [
+   {
+    "front": "Which library do the OF1 frontends use?",
+    "back": "React 18",
+    "extra": "The host and business UIs are React applications, with internal abstractions built around them. In OF1 the host loads remote bundles into the same browser runtime, so all UIs must agree on a compatible React instance.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>host + remotes -> React 18</pre>",
+    "tokens": [
+     "React 18"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::01-react-and-typescript"
+    ]
+   },
+   {
+    "front": "Which language are the OF1 frontends written in?",
+    "back": "TypeScript",
+    "extra": "Frontend source is TypeScript rather than plain JavaScript. In OF1 both host and remote builds must resolve compatible type and package versions or federation breaks at runtime.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>*.tsx + *.ts in webui projects</pre>",
+    "tokens": [
+     "TypeScript"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::01-react-and-typescript"
+    ]
+   },
+   {
+    "front": "Which component style is common in the existing UI code?",
+    "back": "Class components",
+    "extra": "The inspected code contains many class components and internal abstractions. In OF1 you will meet older class-based screens alongside newer patterns rather than a uniform modern React codebase.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>class component + internal abstraction</pre>",
+    "tokens": [
+     "class component"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::01-react-and-typescript"
+    ]
+   },
+   {
+    "front": "What hides or shows apps, groups and screens in the host?",
+    "back": "The shell menu driven by ACL",
+    "extra": "UI feature gating is performed by the host shell and menu using loaded permissions. In OF1 a hidden screen is not proof that the API denies the call; the backend must enforce its own authorization.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>ACL -> host menu -> visible apps/screens</pre>",
+    "tokens": [
+     "UI feature gating"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::01-react-and-typescript"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::05 Frontend::02 pnpm",
+  "cards": [
+   {
+    "front": "Which package manager installs OF1 frontend dependencies?",
+    "back": "pnpm",
+    "extra": "The workspace uses pnpm with its lockfile for host and remote projects. In OF1 running npm install instead can resolve a different tree and produce federation version drift.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>pnpm install   # in host, CRM, TMS UI folders</pre>",
+    "tokens": [
+     "pnpm"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::02-pnpm"
+    ]
+   },
+   {
+    "front": "Why can a fresh machine fail to install OF1 frontend packages?",
+    "back": "The OF1 packages live in a private registry",
+    "extra": "Some @of1 packages require authentication to the internal Nexus npm registry; browser login does not automatically give the package manager credentials. In OF1 you need registry auth configured before pnpm install can succeed.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Package OF1 can private registry</pre>",
+    "tokens": [
+     "private registry"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::02-pnpm"
+    ]
+   },
+   {
+    "front": "Which frontend folders need dependency installation?",
+    "back": "platform UI, host, CRM UI and TMS UI",
+    "extra": "The documented folders are of1-platform/webui/platform, of1-platform/webui/host, of1-crm/webui/crm and of1-tms/webui/tms. In OF1 only host, CRM and TMS run dev servers; platform UI is compiled by the host.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/local-setup.md",
+    "example": "<pre>pnpm install  # webui/platform\npnpm install  # webui/host\npnpm install  # webui/crm\npnpm install  # webui/tms</pre>",
+    "tokens": [
+     "of1-platform/webui/host"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::02-pnpm"
+    ]
+   },
+   {
+    "front": "Which frontend needs no separate dev server?",
+    "back": "Platform UI",
+    "extra": "The host compiles platform UI from source, so there is no fifth process to start for it. In OF1 local startup is host, CRM remote and TMS remote, plus three backend JVMs.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Host resolve tu source; khong can platform remote dev server</pre>",
+    "tokens": [
+     "không cần dev server platform UI riêng"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::02-pnpm"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::05 Frontend::03 Module Federation",
+  "cards": [
+   {
+    "front": "How is the OF1 frontend assembled at runtime?",
+    "back": "A host shell loads separately built remotes",
+    "extra": "Module Federation lets the host load remote bundles at runtime so several builds behave as one application. In OF1 the host supplies shell, menu, routing and session while TMS and CRM contribute their own screens.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>UI HOST -> platform UI + CRM remote + TMS remote</pre>",
+    "tokens": [
+     "Module Federation"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "Which path serves the CRM remote entry?",
+    "back": "/platform/plugin/crm/webui/init.js",
+    "extra": "The host loads the CRM federation entry from that path; locally the proxy strips /platform/plugin/crm and the CRM dev server serves /webui/... . In OF1 the URL is a routing contract, not a static file in the host build.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>/platform/plugin/crm/webui/init.js</pre>",
+    "tokens": [
+     "/platform/plugin/crm/webui/init.js"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "Which path serves the TMS remote entry?",
+    "back": "/platform/plugin/tms/webui/init.js",
+    "extra": "The TMS entry follows the same plugin convention but its proxy route keeps the path because webpack serves under the TMS prefix. In OF1 applying the CRM rewrite to TMS is a common local setup mistake.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>/platform/plugin/tms/webui/init.js</pre>",
+    "tokens": [
+     "/platform/plugin/tms/webui/init.js"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "Which environment variable selects the local remotes?",
+    "back": "DATATP_WEBUI_PLUGINS=crm,tms",
+    "extra": "The newest local stack sets DATATP_WEBUI_PLUGINS to crm,tms on the host. In OF1 this flag only chooses which plugins the frontend loads; it is not a backend integration kill switch.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>DATATP_WEBUI_PLUGINS=crm,tms</pre>",
+    "tokens": [
+     "DATATP_WEBUI_PLUGINS"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "What must host and remotes share as singletons?",
+    "back": "The session, core and UI context instances",
+    "extra": "Host and remote must share one instance of session/core/UI dependencies, otherwise each bundle builds its own auth state. In OF1 a version mismatch here can look like a login problem even though Keycloak succeeded.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Shared singleton: session/core/UI context</pre>",
+    "tokens": [
+     "Shared singleton"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "Does a loaded remote prove its backend works?",
+    "back": "No",
+    "extra": "A remote entry can return HTTP 200 while the matching backend is down or the user lacks permission. In OF1 you must check the frontend bundle, the backend health and the API response separately.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Remote tai duoc khong dam bao backend tuong ung</pre>",
+    "tokens": [
+     "Remote tải được không đảm bảo"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "Why can version mismatches break federation?",
+    "back": "Host and remote need compatible dependency versions",
+    "extra": "Some TMS packages already show peer warnings; an incompatible host/remote pair can fail during shared-scope resolution. In OF1 rebuild the whole frontend chain when switching branches instead of reusing old bundles.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Version compatibility: can dong bo dependency host/remote</pre>",
+    "tokens": [
+     "Version compatibility"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   },
+   {
+    "front": "Is fault isolation between remotes guaranteed?",
+    "back": "No",
+    "extra": "A broken remote can prevent a plugin from loading or disturb host bootstrap. In OF1 do not assume the rest of the UI keeps working simply because each remote is a separate build.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>fault isolation</pre>",
+    "tokens": [
+     "fault isolation"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::03-module-federation"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::05 Frontend::04 Rsbuild and Rspack",
+  "cards": [
+   {
+    "front": "Which bundler builds the OF1 host and CRM UI?",
+    "back": "Rsbuild / Rspack",
+    "extra": "The host and the CRM frontend are built with Rsbuild, while the platform UI is compiled inside the host. In OF1 this means host and CRM share tooling but not the same dev-server configuration.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Platform host/UI: Rsbuild/Rspack\nCRM UI: Rsbuild</pre>",
+    "tokens": [
+     "Rsbuild"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::04-rsbuild-and-rspack"
+    ]
+   },
+   {
+    "front": "Which bundler builds the TMS remote?",
+    "back": "Webpack 5",
+    "extra": "TMS remains on Webpack 5 with Module Federation and its own proxy prefix. In OF1 copying CRM's Rsbuild settings onto TMS will break the remote entry route.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>TMS UI: Webpack 5</pre>",
+    "tokens": [
+     "Webpack 5"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::04-rsbuild-and-rspack"
+    ]
+   },
+   {
+    "front": "Which host file defines local port, proxy and federation?",
+    "back": "rsbuild.config.ts",
+    "extra": "The host config carries the local 8080 port, proxy rules, remote selection and Sass setup. In OF1 this is where OF1_LOCAL_DEV routes and remote entry paths are wired.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>of1-platform/webui/host/rsbuild.config.ts</pre>",
+    "tokens": [
+     "rsbuild.config.ts"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::04-rsbuild-and-rspack"
+    ]
+   },
+   {
+    "front": "Is platform UI served as its own remote dev server?",
+    "back": "No",
+    "extra": "The host resolves platform UI from source, so only host, CRM and TMS have dev servers in the local stack. In OF1 starting an extra platform UI server adds a process that the host does not consume.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Host resolve tu source</pre>",
+    "tokens": [
+     "Host resolve từ source"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::04-rsbuild-and-rspack"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::05 Frontend::05 Webpack 5",
+  "cards": [
+   {
+    "front": "Which port must the TMS remote use locally?",
+    "back": "3006",
+    "extra": "The host proxy expects the TMS remote at 127.0.0.1:3006, so the dev server must be forced to that port, for example with pnpm run dev-server --host 127.0.0.1 --port 3006. In OF1 a different port leaves the plugin failing to load.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/local-setup.md",
+    "example": "<pre>pnpm run dev-server --host 127.0.0.1 --port 3006</pre>",
+    "tokens": [
+     "3006"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::05-webpack-5"
+    ]
+   },
+   {
+    "front": "What rewrite applies to CRM webui paths?",
+    "back": "Strip /platform/plugin/crm before proxying",
+    "extra": "CRM's dev server serves /webui/... directly, so the host removes /platform/plugin/crm from the incoming path. In OF1 this differs from TMS and must not be copied across.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Bỏ /platform/plugin/crm; CRM dev serve /webui/...</pre>",
+    "tokens": [
+     "/platform/plugin/crm"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::05-webpack-5"
+    ]
+   },
+   {
+    "front": "What rewrite applies to TMS webui paths?",
+    "back": "Keep the path and serve under the TMS prefix",
+    "extra": "The TMS webpack dev server serves its bundle under the plugin prefix, so the proxy forwards the path unchanged. In OF1 the two remote routes must be configured independently.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Giữ nguyên path; webpack phục vụ dưới prefix TMS</pre>",
+    "tokens": [
+     "Giữ nguyên path"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::05-webpack-5"
+    ]
+   },
+   {
+    "front": "When are the remote proxy routes active?",
+    "back": "Only when OF1_LOCAL_DEV=true",
+    "extra": "The documented routes for remote bundles and plugin APIs are enabled by the local development flag. In OF1 that flag is frontend-only and says nothing about backend integration being disabled.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>OF1_LOCAL_DEV=true</pre>",
+    "tokens": [
+     "OF1_LOCAL_DEV"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::05-frontend",
+     "topic::05-webpack-5"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,290 @@
+[
+ {
+  "deck": "10 OF1 Stack::06 Delivery::01 Forgejo CI",
+  "cards": [
+   {
+    "front": "What does the core publish workflow do?",
+    "back": "Publishes Java libraries to Nexus on develop push or manually",
+    "extra": "The core workflow triggers on a push to develop or a manual run and publishes the Java libraries to Nexus. In OF1 this is how downstream repos get a resolvable core artifact.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>publish Java lib len Nexus</pre>",
+    "tokens": [
+     "publish Java lib lên Nexus"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::01-forgejo-ci"
+    ]
+   },
+   {
+    "front": "Does the core publish step prove the test suite passes?",
+    "back": "No",
+    "extra": "The publish step skips tests, and the documentation explicitly says that is not proof the full suite passed. In OF1 a published artifact is a build result, not a quality gate result.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>bo test trong buoc publish</pre>",
+    "tokens": [
+     "bỏ test trong bước publish"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::01-forgejo-ci"
+    ]
+   },
+   {
+    "front": "What does the Platform PR gate check?",
+    "back": "Compile, unit tests with exclusions, and UI/host build",
+    "extra": "The inspected gate compiles core and platform, runs unit tests with some classes excluded and builds platform UI plus host. In OF1 some integration tests are outside that gate, so a green PR does not cover everything.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Platform PR gate</pre>",
+    "tokens": [
+     "Platform PR gate"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::01-forgejo-ci"
+    ]
+   },
+   {
+    "front": "What is suspicious about the TMS deploy workflow?",
+    "back": "The actual deploy step is commented out",
+    "extra": "The workflow builds code and UI and checks out dependencies by branch, but the deployment action in the inspected file was commented. In OF1 a workflow named Deploy is not evidence that code reached a server.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>buoc deploy dang comment</pre>",
+    "tokens": [
+     "đang comment"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::01-forgejo-ci"
+    ]
+   },
+   {
+    "front": "Does a workflow named Deploy prove code reached the server?",
+    "back": "No",
+    "extra": "The name of a workflow is not a deployment record. In OF1 you need the executed job, the artifact it published and the deploy script that actually ran.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>khong du de ket luan code da len server</pre>",
+    "tokens": [
+     "không đủ để kết luận code đã lên server"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::01-forgejo-ci"
+    ]
+   },
+   {
+    "front": "What must you check before trusting a CI test result?",
+    "back": "ignoreFailures and the test report",
+    "extra": "Gradle can be configured to ignore failures, so a passing pipeline may hide failing tests. In OF1 read the XML or HTML report and the workflow definition, not only the green badge.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>ignoreFailures</pre>",
+    "tokens": [
+     "ignoreFailures"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::01-forgejo-ci"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::06 Delivery::02 Docker and Helm",
+  "cards": [
+   {
+    "front": "Where do the README files point for container packaging?",
+    "back": "of1-deploy",
+    "extra": "The inspected README references Dockerfile and Helm chart material in the of1-deploy repository, which is not present in the workspace. In OF1 that means container topology cannot be confirmed from source alone.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>README tro toi Dockerfile/Helm trong of1-deploy</pre>",
+    "tokens": [
+     "of1-deploy"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::02-docker-and-helm"
+    ]
+   },
+   {
+    "front": "Which production facts remain unconfirmed?",
+    "back": "Manifests, image digests, replicas, ingress and volumes",
+    "extra": "Even though Kubernetes-style addresses and Helm references exist, the applied manifests, image tags and runtime topology were not read. In OF1 do not draw a production diagram from local evidence alone.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Manifest, image digest, replica, ingress va volume</pre>",
+    "tokens": [
+     "Manifest, image digest"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::02-docker-and-helm"
+    ]
+   },
+   {
+    "front": "Which evidence hints at Kubernetes naming?",
+    "back": "Addresses ending in .svc and Helm references",
+    "extra": "The documentation records .svc addresses and chart references, but not the cluster or namespace in use. In OF1 that is a clue to ask for the deploy repo, not a confirmed production topology.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>dia chi .svc</pre>",
+    "tokens": [
+     "Kubernetes"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::02-docker-and-helm"
+    ]
+   },
+   {
+    "front": "Why can't the local topology be treated as production?",
+    "back": "It is dev servers, three JVMs and a remote database",
+    "extra": "The local stack uses Rsbuild/webpack dev servers, three backend JVMs and a shared dev PostgreSQL host. In OF1 that setup is explicitly not an HA or production model.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Khong phai mo hinh HA/production</pre>",
+    "tokens": [
+     "Không phải mô hình HA/production"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::02-docker-and-helm"
+    ]
+   }
+  ]
+ },
+ {
+  "deck": "10 OF1 Stack::06 Delivery::03 Release Folders",
+  "cards": [
+   {
+    "front": "What does an OF1 release folder contain?",
+    "back": "config/, lib/ and addons/",
+    "extra": "The runtime distribution is a folder with shared libraries, addons and configuration rather than a single executable JAR. In OF1 copying only the service JAR leaves the process without its component wiring.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>config/ lib/ addons/</pre>",
+    "tokens": [
+     "config/",
+     "addons/"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "Which shared libraries sit under lib/?",
+    "back": "Spring, Hibernate and Jetty jars",
+    "extra": "The lib folder is split into spring, hibernate and jetty subfolders. In OF1 those are provided by the build and must match the packaged core and service artifacts after a branch switch.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>lib/spring, lib/hibernate, lib/jetty</pre>",
+    "tokens": [
+     "spring/",
+     "hibernate/",
+     "jetty/"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "What does a backup/swap/restart SSH script indicate?",
+    "back": "A release-folder deployment mechanism exists",
+    "extra": "The inspected script uploads a release, stages it, swaps directories, restarts processes and checks health. In OF1 that proves a mechanism was written, not that it is the production path in use.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>backup/swap/restart</pre>",
+    "tokens": [
+     "backup/swap/restart"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "Does rollback of code roll back the database?",
+    "back": "No",
+    "extra": "A code swap does not automatically reverse a Liquibase migration. In OF1 database rollback needs its own strategy and must be agreed with a DBA before any destructive change.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>migration DB can chien luoc rieng</pre>",
+    "tokens": [
+     "migration DB cần chiến lược riêng"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "Is the existence of a deploy script proof that production uses it?",
+    "back": "No",
+    "extra": "A script in the repository is evidence that someone wrote a deployment path. In OF1 confirming the live mechanism needs the deploy repo, current configuration and execution records.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Co script khong chung minh</pre>",
+    "tokens": [
+     "Có script không chứng minh"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "What is unknown about production static UI delivery?",
+    "back": "Whether a backend, web server or CDN serves each bundle",
+    "extra": "Build output dist/ and backend resource serving both exist, but the inspected material does not say which one serves bundles in production. In OF1 that affects routing, caching and rollback of the frontend.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>Static UI delivery</pre>",
+    "tokens": [
+     "Static UI delivery"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "Which steps make up the inspected SSH deployment?",
+    "back": "Upload, stage, swap, stop/start and health-check",
+    "extra": "The script uploads the release, prepares a staging area, backs up and swaps directories, then stops and starts the process with configuration checks. In OF1 each step is a separate failure point to inspect during an incident.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>SSH deploy script</pre>",
+    "tokens": [
+     "SSH deploy script"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   },
+   {
+    "front": "Which details must accompany a packaged runtime?",
+    "back": "Classpath and addons, app.home, config locations, profiles, ports, URLs and credentials",
+    "extra": "A release folder alone is not a runnable process; the launcher supplies all of those values through the environment. In OF1 copying a shortened command from a diagram into production is unsafe.",
+    "source": "C:/Users/OF1VNHAN/Downloads/erp-overview 1/erp-overview/overview.md",
+    "example": "<pre>classpath/addons, app.home, instance/log/data</pre>",
+    "tokens": [
+     "classpath/addons"
+    ],
+    "tags": [
+     "roadmap::of1",
+     "sec::06-delivery",
+     "topic::03-release-folders"
+    ]
+   }
+  ]
+ }
+]
