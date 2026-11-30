@@ -39,3 +39,11 @@ is preserved and `restore` returns every card to its original state.
     python focus.py next        # P02 (20), P03 (15), QT (40), then all (92)
     python focus.py status
     python focus.py restore     # put the 1,387 textbook cards back
+
+## Dedicated deck
+
+All 92 Bee cards now live under `Logistics::Bee Academy` (P01/P02/P03 + four QT mode
+decks). `dedicated.py move` snapshots the original VNM placement and uses `changeDeck`, which
+preserves scheduling and suspended state; `dedicated.py restore` puts every card back. Batch
+JSON `deck` fields point at the new decks so re-pushes stay there. The empty old `Logistics::QT *`
+leaves were removed.
