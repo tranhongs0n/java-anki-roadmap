@@ -1,0 +1,114 @@
+{
+ "deck": "Logistics::Incoterms",
+ "tags": [
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "DDP (Delivered Duty Paid) nghĩa là gì?",
+   "back": "Người bán giao hàng đã thông quan nhập tại nơi chỉ định ở nước mua, sẵn sàng dỡ, và chịu mọi chi phí/rủi ro đến đó.",
+   "extra": "DDP là nghĩa vụ lớn nhất của người bán: làm thủ tục xuất, thuê tàu/xe, làm thủ tục nhập và nộp thuế tại nước mua. Rủi ro chỉ chuyển sang người mua khi hàng tới nơi chỉ định, sẵn sàng dỡ.",
+   "source": "Bee Academy P02 — slide 9-10 (PDF tr.9-10) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "example": "<b>Ví dụ:</b> Công ty Việt Nam bán theo DDP kho khách ở Berlin: tự thu xe, khai hải quan Đức, nộp thuế; hàng tới kho sẵn sàng dỡ thì rủi ro mới chuyển.",
+   "hash": "46a8a65d9b6e514000291c13d3adad30"
+  },
+  {
+   "front": "DDP: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng đến nơi chỉ định, sẵn sàng dỡ.",
+   "extra": "DDP là điều kiện giao tại đích: người bán chịu rủi ro suốt hành trình, kể cả chặng trong nước mua. Người mua chỉ nhận rủi ro sau khi hàng được đặt sẵn sàng dỡ tại địa điểm ghi trong hợp đồng.",
+   "source": "Bee Academy P02 — slide 10 (PDF tr.10) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "6b6cf0184981260def598f09e2ad11f2"
+  },
+  {
+   "front": "DDP có bắt người bán dỡ hàng tại nơi đến không?",
+   "back": "Không — hàng chỉ cần sẵn sàng dỡ (khác DPU).",
+   "extra": "DDP giao hàng trên phương tiện đến, sẵn sàng cho người mua dỡ; chỉ DPU bắt người bán dỡ. Nếu tiền dỡ không nằm trong hợp đồng vận chuyển, người mua trả cho hãng vận chuyển.",
+   "source": "Bee Academy P02 — slide 10 (PDF tr.10) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "e1d8adce4e841cf1824a02422cc4a1bc"
+  },
+  {
+   "front": "DDP có bắt người bán mua bảo hiểm cho người mua không?",
+   "back": "Không — chỉ CIF và CIP mới bắt mua bảo hiểm.",
+   "extra": "Rủi ro vẫn thuộc người bán đến nơi đến, nên người bán có thể tự mua bảo hiểm để bảo vệ mình. Tuy nhiên DDP không tạo nghĩa vụ mua bảo hiểm cho người mua.",
+   "source": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "1ef3c6d60bd0d1430cc64d6f952b1ac8"
+  },
+  {
+   "front": "Ai trả chi phí dỡ hàng ở nơi đến theo DDP?",
+   "back": "Người mua, trừ khi hợp đồng vận chuyển quy định bên bán chịu.",
+   "extra": "DDP không tự động gồm phí dỡ: người bán chỉ trả khi hợp đồng vận chuyển đã tính khoản này vào cước. Nếu không, người mua trả cho carrier và dỡ dưới rủi ro của mình.",
+   "source": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "def52dcf2cf8edf01f4126e3ae73eaeb"
+  },
+  {
+   "front": "Vì sao DDP khó áp dụng cho người bán nước ngoài?",
+   "back": "Vì người bán phải làm thủ tục nhập ngay tại nước mua.",
+   "extra": "Một số nước có rào cản hoặc cấm người bán nước ngoài tự thông quan, thậm chí yêu cầu Importer of Record bản địa. Trong trường hợp đó nên dùng DAP/DPU để người mua lo nhập khẩu.",
+   "source": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "82df29921b01760086d1088f170e9d83"
+  },
+  {
+   "front": "CIF (Cost, Insurance and Freight) nghĩa là gì?",
+   "back": "Người bán trả cước và mua bảo hiểm đến cảng đến, nhưng rủi ro chuyển khi hàng lên tàu ở cảng đi.",
+   "extra": "CIF dùng cho đường biển/thủy nội địa: người bán làm thủ tục xuất, thuê tàu và mua bảo hiểm tối thiểu ICC (C) cho hành trình tới cảng đích. Dù trả cước đến nơi đến, rủi ro giữa biển vẫn thuộc người mua.",
+   "source": "Bee Academy P02 — slide 6, 10 (PDF tr.6,10) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/",
+   "section": "P02",
+   "example": "<b>Ví dụ:</b> CIF Rotterdam: hàng xếp tàu ở Cát Lái là lúc rủi ro chuyển; người bán trả cước và mua ICC (C) tới Rotterdam, nên hàng hỏng giữa biển người mua đòi bảo hiểm.",
+   "hash": "178800b52528af4fcf0c4c289ae01cdb"
+  },
+  {
+   "front": "CIF khác CFR ở nghĩa vụ nào?",
+   "back": "CIF bắt người bán mua bảo hiểm; CFR không.",
+   "extra": "CFR (Cost and Freight) giống CIF về điểm chuyển rủi ro và cước tới cảng đến. Điểm khác duy nhất là CIF thêm nghĩa vụ mua bảo hiểm tối thiểu ICC (C) cho người mua.",
+   "source": "Bee Academy P02 — slide 10 (PDF tr.10) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/",
+   "section": "P02",
+   "hash": "1e13e7f8a3f1bb3702f0ca8f73982616"
+  },
+  {
+   "front": "CIF: ai thuê người chuyên chở và trả cước chính?",
+   "back": "Người bán.",
+   "extra": "Người bán ký hợp đồng vận chuyển port-to-port tới cảng đến và trả cước, nên vận đơn thường ghi FREIGHT PREPAID. Người mua chỉ nhận rủi ro từ lúc hàng xếp lên tàu ở cảng đi.",
+   "source": "Bee Academy P02 — slide 12 (PDF tr.12) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/",
+   "section": "P02",
+   "hash": "28ca54f066e955a254987c9e40a0559b"
+  },
+  {
+   "front": "CIF dùng được cho phương thức vận tải nào?",
+   "back": "Chỉ đường biển hoặc thủy nội địa, theo kiểu port-to-port.",
+   "extra": "CIF là một trong bốn điều kiện chỉ dùng cho tàu biển/đường sông, cùng FAS, FOB và CFR. Với hàng container hoặc vận tải đa phương thức, nên dùng FCA/CIP thay vì FOB/CIF.",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-cip-or-cif/",
+   "section": "P02",
+   "hash": "ed82be600ae368932e999742bd00df61"
+  },
+  {
+   "front": "Ai trả chi phí dỡ hàng ở cảng đến theo CIF?",
+   "back": "Người mua, trừ khi hợp đồng vận chuyển quy định bên bán chịu.",
+   "extra": "CIF chỉ bắt trả cước tới cảng đích; tiền dỡ phụ thuộc hợp đồng vận chuyển. Nếu không tính trong cước, người mua trả khi nhận hàng.",
+   "source": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "2f1002c70114c63f0440f302656497a5"
+  },
+  {
+   "front": "CIF: điểm giao hàng có phải là cảng đến không?",
+   "back": "Không — giao hàng và rủi ro ở cảng đi; cảng đến chỉ là nơi người bán trả cước.",
+   "extra": "Tên CIF luôn đi với cảng đến, nhưng 'giao hàng' theo Incoterms là lúc xếp hàng lên tàu ở cảng đi. Hàng hỏng giữa biển thì người mua đòi bảo hiểm, không phải người bán chịu.",
+   "source": "Bee Academy P02 — slide 11 (PDF tr.11) | https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "7b2acd537869dc274e3653b73b49834d"
+  },
+  {
+   "front": "Thông báo đã xếp hàng theo CIF có làm thay đổi thời điểm chuyển rủi ro không?",
+   "back": "Không — rủi ro đã chuyển khi hàng lên tàu, bất kể lúc nào báo.",
+   "extra": "Người bán phải báo thông tin tàu chuyến cho người mua (A10) để nhận hàng, nhưng thông báo không phải hành vi giao hàng. Báo trễ cũng không dời thời điểm chuyển rủi ro ở cảng đi.",
+   "source": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-c-or-d-rules/",
+   "section": "P02",
+   "hash": "c3e67868740d50b6f8b18a8a7a4e244f"
+  }
+ ]
+}
