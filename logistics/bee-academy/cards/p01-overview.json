@@ -22,7 +22,8 @@
    "section": "P01",
    "tokens": [
     "không sở hữu tàu"
-   ]
+   ],
+   "extra": "Forwarder là công ty logistics điều phối hành trình thay vì sở hữu phương thức vận tải. Định nghĩa đầy đủ được card \"Forwarder là gì trong một hành trình vận tải hàng hóa?\" che riêng."
   },
   {
    "front": "Trong hành trình door-to-door, ai làm thủ tục thông quan xuất?",
@@ -596,6 +597,17 @@
    ],
    "example": "<b>Sai (CE3):</b> Sales nhận lô máy dệt cao 3,2 m nhưng không ghi \"cần kích thước, trọng tâm, giấy phép\" và không nêu ai xác minh, rồi vẫn chốt phương án.<br><b>Đúng:</b> điền đủ cột \"thông tin còn thiếu\" và \"người xác minh\" trên Phiếu nhận diện trước khi chốt.",
    "extra": "CE3 là lỗi bỏ trống dữ liệu trên Phiếu nhận diện: khi thiếu \"thông tin còn thiếu\" hoặc \"người xác minh\", phương án được chốt trên phỏng đoán. Handout tr.6 bắt điền đủ hai cột này; cùng CE1/CE2, mắc CE nào thì bài kiểm tra không đạt dù điểm ≥80/100."
+  },
+  {
+   "front": "Forwarder là gì trong một hành trình vận tải hàng hóa?",
+   "back": "Công ty logistics tổ chức toàn bộ hành trình cho khách, nhưng không sở hữu tàu",
+   "extra": "Forwarder là đầu mối duy nhất của khách: thu xếp xe kéo ra cảng, thông quan, chặng quốc tế và giao hàng, dù không phải hãng tàu hay hãng bay. Bee ở slide 7 là ví dụ: Bee điều phối hành trình door-to-door thông qua hãng tàu, đại lý hải quan và đại lý nước ngoài. Khác với hãng tàu, forwarder không sở hữu tàu.",
+   "example": "<b>Ví dụ:</b> Khách giao lô hàng từ kho đi Rotterdam. Forwarder (Bee) thu xe kéo ra cảng, làm thủ tục xuất, đặt chỗ với hãng tàu, rồi giao đại lý nước ngoài nhận hàng — khách chỉ làm việc với một đầu mối.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [
+    "Bee là forwarder, không sở hữu tàu"
+   ]
   }
  ]
 }
