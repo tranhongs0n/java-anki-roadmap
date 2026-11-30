@@ -44,39 +44,43 @@
   },
   {
    "front": "THC là phí gì?",
-   "back": "Phí xếp dỡ container tại cảng",
+   "back": "THC (Terminal Handling Charge) — Phí xếp dỡ container tại cảng",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
     "Phí xếp dỡ tại cảng"
-   ]
+   ],
+   "hash": "3250f3be4f7c3990d236b06a747b14a9"
   },
   {
    "front": "DEM khác DET thế nào?",
-   "back": "DEM: lưu container quá hạn tại cảng; DET: giữ vỏ quá hạn ngoài cảng",
+   "back": "DEM (Demurrage): lưu container quá hạn tại cảng; DET (Detention): giữ vỏ quá hạn ngoài cảng",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
     "Container nằm ở cảng quá thời gian miễn phí"
-   ]
+   ],
+   "hash": "83ae454d52d6e77a86a7b9b6fd8f97f0"
   },
   {
    "front": "BAF/LSS là phụ phí gì?",
-   "back": "Phụ phí nhiên liệu, trong đó LSS là nhiên liệu ít lưu huỳnh",
+   "back": "BAF (Bunker Adjustment Factor) — Phụ phí nhiên liệu, trong đó LSS (Low Sulphur Surcharge) là nhiên liệu ít lưu huỳnh",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
     "Phụ phí nhiên liệu"
-   ]
+   ],
+   "hash": "78eea860a72afd267840661ef1109833"
   },
   {
    "front": "Phí phát sinh như DEM, DET hay sửa chứng từ thường đến từ đâu?",
-   "back": "Chậm trễ và sai sót",
+   "back": "DEM (Demurrage), DET (Detention) — Chậm trễ và sai sót.",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
     "thường đến từ chậm trễ và sai sót"
-   ]
+   ],
+   "hash": "22a08bab606ac62ae3a5bf2cf020f920"
   },
   {
    "front": "Khi đổi từ EXW sang CIF, ai trả cước biển và bảo hiểm?",

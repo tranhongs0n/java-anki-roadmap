@@ -53,12 +53,13 @@
   },
   {
    "front": "Trước khi đặt chỗ air xuất phải kiểm tra gì?",
-   "back": "Hàng đặc biệt: DG, pin",
+   "back": "Hàng đặc biệt: DG (Dangerous Goods), pin",
    "source": "Bee Academy QT06 — PDF tr.1",
    "section": "QT06",
    "tokens": [
     "Kiểm tra hàng đặc biệt (DG, pin)"
-   ]
+   ],
+   "hash": "5ad69d85cf0fe6b4395a97052cdd2ad6"
   },
   {
    "front": "Hàng được giao vào đâu trong air xuất?",
@@ -89,12 +90,13 @@
   },
   {
    "front": "Ai nhận POD trong air xuất?",
-   "back": "Agent đích",
+   "back": "POD (Proof of Delivery) — Agent đích",
    "source": "Bee Academy QT06 — PDF tr.1",
    "section": "QT06",
    "tokens": [
     "Nhận POD từ agent"
-   ]
+   ],
+   "hash": "e2e0127e1fbd2bc6a71b8df85b8f09b0"
   }
  ]
 }

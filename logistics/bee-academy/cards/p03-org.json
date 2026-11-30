@@ -8,39 +8,43 @@
  "cards": [
   {
    "front": "NVOCC khác forwarder thế nào?",
-   "back": "NVOCC phát hành House B/L của chính mình nhưng không sở hữu tàu",
+   "back": "NVOCC (Non-Vessel Operating Common Carrier) phát hành House B/L (House Bill of Lading) của chính mình nhưng không sở hữu tàu",
    "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
    "section": "P03",
    "tokens": [
     "NVOCC Forwarder phát hành vận đơn của chính mình"
-   ]
+   ],
+   "hash": "b427818027660543f1894b9c68f6943f"
   },
   {
    "front": "Bee đóng vai trò gì ở đầu xuất của lô Sao Mai?",
-   "back": "Nhận hàng, thủ tục xuất, booking, phát hành House B/L và gửi thông tin cho đại lý",
+   "back": "Nhận hàng, thủ tục xuất, booking, phát hành House B/L (Bill of Lading) và gửi thông tin cho đại lý",
    "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
    "section": "P03",
    "tokens": [
     "Bee (Việt Nam) – đầu xuất"
-   ]
+   ],
+   "hash": "383e6706c87a42fc432fdb73dc928e1c"
   },
   {
    "front": "Ai phát hành Master B/L và House B/L?",
-   "back": "Hãng tàu phát hành MBL cho Bee; Bee phát hành HBL cho Sao Mai",
+   "back": "B/L (Bill of Lading) — Hãng tàu phát hành MBL (Master Bill of Lading) cho Bee; Bee phát hành HBL (House Bill of Lading) cho Sao Mai",
    "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
    "section": "P03",
    "tokens": [
     "Hãng tàu phát hành MBL cho Bee"
-   ]
+   ],
+   "hash": "fc0c63ca19b7f6de06989a375f4ae0b7"
   },
   {
    "front": "Cus và Docs khác nhau thế nào?",
-   "back": "Cus giữ lịch và booking; Docs giữ chứng từ và vận đơn",
+   "back": "Cus (Customer Service) giữ lịch và booking; Docs (Documentation) giữ chứng từ và vận đơn",
    "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
    "section": "P03",
    "tokens": [
     "Cus giữ lịch và booking, Docs giữ chứng từ và vận đơn"
-   ]
+   ],
+   "hash": "8247233dcdee14dd6e75821705b6e7c6"
   },
   {
    "front": "Thông tin thất lạc nhiều nhất ở đâu trong lô hàng?",

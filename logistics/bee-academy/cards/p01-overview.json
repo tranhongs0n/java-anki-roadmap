@@ -127,12 +127,13 @@
   },
   {
    "front": "Chữ U trong số container ISO 6346 nghĩa là gì?",
-   "back": "Container chở hàng",
+   "back": "ISO (International Organization for Standardization) — Container chở hàng",
    "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
    "section": "P01",
    "tokens": [
     "U là container chở hàng"
-   ]
+   ],
+   "hash": "a6f901d2a43ad68611905974cf3c8c60"
   },
   {
    "front": "VGM viết tắt của cụm nào, và phải được khai khi nào?",
@@ -263,12 +264,13 @@
   },
   {
    "front": "Container RF khác container thường thế nào?",
-   "back": "Nhỏ hơn, có máy lạnh; dùng cho hàng cần nhiệt độ",
+   "back": "RF (Reefer Container) — Nhỏ hơn, có máy lạnh; dùng cho hàng cần nhiệt độ",
    "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
    "section": "P01",
    "tokens": [
     "Cont lạnh: nhỏ hơn cont thường, có máy lạnh"
-   ]
+   ],
+   "hash": "fec6131a8edeb8e81ea5ef9a51ccd440"
   },
   {
    "front": "OT và FR khác nhau thế nào?",
@@ -281,12 +283,13 @@
   },
   {
    "front": "ISO tank dùng cho loại hàng nào?",
-   "back": "Chất lỏng",
+   "back": "ISO (International Organization for Standardization) — Chất lỏng",
    "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
    "section": "P01",
    "tokens": [
     "ISO tank: bồn trong khung container"
-   ]
+   ],
+   "hash": "1f35802310e558d8e9532706f9e6cc62"
   },
   {
    "front": "Tải trọng tối đa của container được xác định bởi gì?",
@@ -308,21 +311,23 @@
   },
   {
    "front": "Với hàng OT hoặc FR cần hỏi thêm những gì?",
-   "back": "Kích thước và trọng lượng, rồi chuyển chuyên gia",
+   "back": "FR (Flat Rack) — OT (Open Top) — Kích thước và trọng lượng, rồi chuyển chuyên gia",
    "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
    "section": "P01",
    "tokens": [
     "OT/FR: hỏi kích thước, trọng lượng, chuyển chuyên gia"
-   ]
+   ],
+   "hash": "9b807899563ecb64519711a05d64c8a5"
   },
   {
    "front": "Với hóa chất, pin hoặc chất lỏng cần hỏi tài liệu nào?",
-   "back": "MSDS, rồi chuyển chuyên gia",
+   "back": "MSDS (Material Safety Data Sheet), rồi chuyển chuyên gia",
    "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
    "section": "P01",
    "tokens": [
     "Hỏi MSDS, chuyển chuyên gia"
-   ]
+   ],
+   "hash": "a1c8f4a271a53d56157a89259e82c3a4"
   },
   {
    "front": "Trong số container ABCU 123456 0, ba chữ ABC là gì?",
@@ -335,13 +340,14 @@
   },
   {
    "front": "Trong số container ABCU 123456 0, chữ số cuối 0 là gì?",
-   "back": "Số kiểm tra theo ISO 6346",
+   "back": "Số kiểm tra theo ISO (International Organization for Standardization) 6346",
    "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
    "section": "P01",
    "tokens": [
     "6 số sê-ri + 1 số kiểm tra",
     "Số kiểm tra tính theo ISO 6346"
-   ]
+   ],
+   "hash": "7e2a00e9bbab674a804c687487844cba"
   },
   {
    "front": "Đầu kéo + sơ-mi rơ-moóc chở loại hàng gì?",
@@ -426,30 +432,33 @@
   },
   {
    "front": "ICD là gì?",
-   "back": "Cảng cạn trong đất liền",
+   "back": "ICD (Inland Container Depot) — Cảng cạn trong đất liền",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
    "tokens": [
     "ICD, DEPOT Cảng cạn trong đất liền"
-   ]
+   ],
+   "hash": "0140dc749e7425b85257c6d232bd4def"
   },
   {
    "front": "Depot dùng để làm gì?",
-   "back": "Bãi chứa container rỗng",
+   "back": "Container depot — Bãi chứa container rỗng",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
    "tokens": [
     "bãi chứa container rỗng"
-   ]
+   ],
+   "hash": "d1be518d968ee660da285442550fb201"
   },
   {
    "front": "Kho CFS làm gì?",
-   "back": "Gom, tách hàng lẻ",
+   "back": "CFS (Container Freight Station) — Gom, tách hàng lẻ",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
    "tokens": [
     "KHO CFS, KHO NGOẠI QUAN Gom, tách hàng lẻ"
-   ]
+   ],
+   "hash": "2a08da3450ad857f7872d3ed254803de"
   },
   {
    "front": "Kho ngoại quan giữ hàng gì?",
@@ -516,12 +525,13 @@
   },
   {
    "front": "Docs dùng P01 để đối chiếu gì?",
-   "back": "Đúng số container và số seal",
+   "back": "Docs (Documentation) — Đúng số container và số seal",
    "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
    "section": "P01",
    "tokens": [
     "Docs: đối chiếu đúng số cont, seal"
-   ]
+   ],
+   "hash": "01733d459fb645a27fdf411a3ea171c0"
   },
   {
    "front": "Trucking dùng P01 để kiểm tra gì?",
@@ -552,12 +562,13 @@
   },
   {
    "front": "Điều kiện để đạt bài kiểm tra P01 là gì?",
-   "back": "≥ 80/100 và không mắc lỗi CE nào",
+   "back": "≥ 80/100 và không mắc lỗi CE (Critical Error) nào",
    "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
    "section": "P01",
    "tokens": [
     "≥ 80/100 và không mắc CE nào mới đạt"
-   ]
+   ],
+   "hash": "75da99e797443063b43d66fb242fec17"
   },
   {
    "front": "Lỗi trọng yếu CE3 của P01 là gì?",

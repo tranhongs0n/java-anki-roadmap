@@ -8,93 +8,103 @@
  "cards": [
   {
    "front": "LCL nhập được báo giá theo đơn vị nào?",
-   "back": "CBM/tấn (W/M)",
+   "back": "LCL (Less than Container Load) — CBM/tấn (W/M (Weight or Measurement))",
    "source": "Bee Academy QT03 — PDF tr.1",
    "section": "QT03",
    "tokens": [
     "báo giá theo CBM/tấn (W/M)"
-   ]
+   ],
+   "hash": "c7ce5390e7146d92692ef101f31291be"
   },
   {
    "front": "Booking LCL nhập được đặt với ai?",
-   "back": "Agent hoặc co-loader",
+   "back": "LCL (Less than Container Load) — Agent hoặc co-loader",
    "source": "Bee Academy QT03 — PDF tr.1",
    "section": "QT03",
    "tokens": [
     "Booking với agent / co-loader"
-   ]
+   ],
+   "hash": "ae6555af00163de505fa8574002e73e4"
   },
   {
    "front": "D/O trong LCL nhập được lấy theo gì?",
-   "back": "Theo House B/L",
+   "back": "LCL (Less than Container Load) — D/O (Delivery Order) — Theo House B/L (Bill of Lading)",
    "source": "Bee Academy QT03 — PDF tr.1",
    "section": "QT03",
    "tokens": [
     "Lấy D/O theo HBL"
-   ]
+   ],
+   "hash": "150d7df578eeed6185d0a4ce7988a315"
   },
   {
    "front": "Hàng LCL nhập được nhận tại đâu?",
-   "back": "Kho CFS",
+   "back": "LCL (Less than Container Load) — Kho CFS (Container Freight Station)",
    "source": "Bee Academy QT03 — PDF tr.1",
    "section": "QT03",
    "tokens": [
     "Làm thủ tục nhận hàng tại kho CFS"
-   ]
+   ],
+   "hash": "e90da5d6cd1eb20ce844702e3e8e6f17"
   },
   {
    "front": "Phí nào cộng thêm vào local charges ở LCL nhập?",
-   "back": "Phí CFS",
+   "back": "LCL (Less than Container Load) — Phí CFS (Container Freight Station)",
    "source": "Bee Academy QT03 — PDF tr.1",
    "section": "QT03",
    "tokens": [
     "Thanh toán local charges, phí CFS"
-   ]
+   ],
+   "hash": "1772d30fa00942f92a785de319978ca9"
   },
   {
    "front": "Booking LCL xuất được đặt với ai?",
-   "back": "Co-loader hoặc NVOCC",
+   "back": "LCL (Less than Container Load) — Co-loader hoặc NVOCC (Non-Vessel Operating Common Carrier)",
    "source": "Bee Academy QT04 — PDF tr.1",
    "section": "QT04",
    "tokens": [
     "Đặt chỗ với co-loader / NVOCC"
-   ]
+   ],
+   "hash": "66388dd1454817b2f02f109ee8a46966"
   },
   {
    "front": "Hạn nào được thông báo cho khách trong LCL xuất?",
-   "back": "Hạn giao hàng vào CFS",
+   "back": "LCL (Less than Container Load) — Hạn giao hàng vào CFS (Container Freight Station)",
    "source": "Bee Academy QT04 — PDF tr.1",
    "section": "QT04",
    "tokens": [
     "Thông báo hạn giao hàng vào CFS"
-   ]
+   ],
+   "hash": "8cae128cb29c63765fd18b04d53636af"
   },
   {
    "front": "Ở kho CFS, hàng được làm gì trước khi thông quan?",
-   "back": "Nhập kho, cân đo, kiểm đếm",
+   "back": "CFS (Container Freight Station) — Nhập kho, cân đo, kiểm đếm",
    "source": "Bee Academy QT04 — PDF tr.1",
    "section": "QT04",
    "tokens": [
     "Nhập kho, cân đo, kiểm đếm"
-   ]
+   ],
+   "hash": "922df0c7dbfe3e7f96bd9b74cbcf2373"
   },
   {
    "front": "CFS đóng ghép container ở bước nào?",
-   "back": "Sau thông quan, trước khi gửi SI",
+   "back": "CFS (Container Freight Station) — Sau thông quan, trước khi gửi SI (Shipping Instruction)",
    "source": "Bee Academy QT04 — PDF tr.1",
    "section": "QT04",
    "tokens": [
     "CFS đóng ghép container"
-   ]
+   ],
+   "hash": "6233352a2e075053554529ec626d85be"
   },
   {
    "front": "HBL được phát hành dưới hình thức nào trong LCL xuất?",
-   "back": "HBL / Telex / SWB",
+   "back": "LCL (Less than Container Load) — HBL (House Bill of Lading) / Telex / SWB (Sea Waybill)",
    "source": "Bee Academy QT04 — PDF tr.1",
    "section": "QT04",
    "tokens": [
     "Phát hành HBL / Telex / SWB"
-   ]
+   ],
+   "hash": "75d43391009ec539c0d44364b7df2de1"
   }
  ]
 }

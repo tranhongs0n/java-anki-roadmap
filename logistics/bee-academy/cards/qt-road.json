@@ -90,12 +90,13 @@
   },
   {
    "front": "Ai nhận POD trong đường bộ xuất?",
-   "back": "Đối tác vận chuyển",
+   "back": "POD (Proof of Delivery) — Đối tác vận chuyển",
    "source": "Bee Academy QT08 — PDF tr.1",
    "section": "QT08",
    "tokens": [
     "Nhận POD từ đối tác"
-   ]
+   ],
+   "hash": "59522b262753471f0fba061d425ccafd"
   }
  ]
 }
