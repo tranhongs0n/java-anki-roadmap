@@ -339,15 +339,15 @@
    ]
   },
   {
-   "front": "Trong số container ABCU 123456 0, chữ số cuối 0 là gì?",
-   "back": "Số kiểm tra theo ISO (International Organization for Standardization) 6346",
-   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "front": "Tính chữ số kiểm tra của số container ABCU 123456 theo ISO 6346 như thế nào?",
+   "back": "Đổi chữ thành số (A=10, bỏ các bội của 11), nhân lần lượt với 1, 2, 4, …, 512, cộng rồi chia 11 lấy dư",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15); ISO 6346: https://en.wikipedia.org/wiki/ISO_6346#Check_digit",
    "section": "P01",
    "tokens": [
-    "6 số sê-ri + 1 số kiểm tra",
-    "Số kiểm tra tính theo ISO 6346"
+    "ISO 6346 check digit"
    ],
-   "hash": "7e2a00e9bbab674a804c687487844cba"
+   "hash": "7e2a00e9bbab674a804c687487844cba",
+   "extra": "<b>Cách tính:</b> ABCU123456 → 10, 12, 13, 32, 1, 2, 3, 4, 5, 6; × 1, 2, 4, 8, 16, 32, 64, 128, 256, 512 → 10+24+52+256+16+64+192+512+1280+3072 = 5478; 5478 chia 11 dư 0 → chữ số kiểm tra là 0. Nếu phần dư là 10 thì ghi 0 (tiêu chuẩn khuyến nghị tránh mã cho ra 10)."
   },
   {
    "front": "Đầu kéo + sơ-mi rơ-moóc chở loại hàng gì?",
