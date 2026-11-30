@@ -101,12 +101,14 @@
   },
   {
    "front": "Container 40'HC khác 40'DC thế nào?",
-   "back": "Cao ≈ 2,69 m, thể tích ≈ 76 m³; dùng cho hàng nhẹ cồng kềnh",
+   "back": "<ul><li>40'HC (High Cube): cao ≈ 2,69 m, thể tích ≈ 76 m³ — hàng nhẹ, cồng kềnh</li><li>40'DC (Dry Container): cao ≈ 2,39 m, thể tích ≈ 67 m³ — hàng tổng hợp</li></ul>",
    "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
    "section": "P01",
    "tokens": [
-    "Cao ≈ 2,69 m · ≈ 76 m³"
-   ]
+    "Cao ≈ 2,69 m · ≈ 76 m³",
+    "Hàng tổng hợp"
+   ],
+   "extra": "40'HC (High Cube) cao hơn và thể tích lớn hơn 40'DC (Dry Container) khoảng 9 m³. Chọn HC khi hàng nhẹ nhưng chiếm nhiều chỗ; chọn DC cho hàng tổng hợp. Thể tích ghi trên vỏ chỉ là lý thuyết, xếp thực tế thấp hơn do bao bì, pallet và cách xếp."
   },
   {
    "front": "Thể tích ghi trên vỏ container có phải là thể tích xếp thực tế không?",
