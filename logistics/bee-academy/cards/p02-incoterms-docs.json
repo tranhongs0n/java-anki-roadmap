@@ -7,28 +7,6 @@
  ],
  "cards": [
   {
-   "front": "AWB có phải chứng từ sở hữu hàng không?",
-   "back": "Không — hàng giao cho người nhận ghi trên AWB (Air Waybill)",
-   "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
-   "section": "P02",
-   "tokens": [
-    "không phải chứng từ sở hữu"
-   ],
-   "hash": "b13f954d27c209ed6c510192f69181c5",
-   "extra": "AWB (Air Waybill) chỉ là biên lai và bằng chứng hợp đồng vận chuyển. Hàng giao cho người nhận ghi trên AWB, không cần xuất trình bản gốc như B/L (Bill of Lading)."
-  },
-  {
-   "front": "Original B/L khác Surrender/Seaway Bill ở chỗ nào?",
-   "back": "<ul><li>Original B/L — phải xuất trình bản gốc</li><li>Surrender/Seaway Bill — nhận hàng không cần bản gốc</li></ul>",
-   "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
-   "section": "P02",
-   "tokens": [
-    "Nhận hàng không cần bản gốc"
-   ],
-   "hash": "cb6e79603d808ef8a2d2fde1730f76ad",
-   "extra": "Original B/L (Bill of Lading) bắt xuất trình bản gốc để lấy hàng, phù hợp khi chưa thanh toán hoặc có L/C. Surrender/Seaway Bill không cần bản gốc, dùng khi người bán đã nhận tiền."
-  },
-  {
    "front": "Sai lệch nhỏ giữa vận đơn và L/C dẫn đến gì?",
    "back": "Ngân hàng có thể từ chối thanh toán",
    "source": "Bee Academy P02 — slide 22 (PDF tr.22)",
@@ -37,16 +15,6 @@
     "ngân hàng từ chối thanh toán"
    ],
    "extra": "Với L/C (Letter of Credit), ngân hàng kiểm tra chứng từ rất chặt. Một sai lệch nhỏ giữa vận đơn và L/C cũng có thể dẫn đến từ chối thanh toán, khách mất tiền."
-  },
-  {
-   "front": "Ai lập Commercial Invoice trong lô xuất?",
-   "back": "Người bán",
-   "source": "Bee Academy P02 — slide 20 (PDF tr.20)",
-   "section": "P02",
-   "tokens": [
-    "Hóa đơn (Commercial Invoice) Người bán"
-   ],
-   "extra": "Commercial Invoice do người bán lập, ghi các bên, mô tả hàng, số lượng, đơn giá và tổng giá trị. HQ và Docs là bộ phận Bee đối chiếu chứng từ này."
   }
  ]
 }

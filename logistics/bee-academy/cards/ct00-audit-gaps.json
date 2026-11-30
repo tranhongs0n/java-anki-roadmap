@@ -1,0 +1,30 @@
+{
+ "deck": "Logistics::Chứng từ::00 Tổng quan chứng từ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Ai lập Phiếu đóng gói trong lô xuất?",
+   "back": "Người bán",
+   "extra": "Packing List do người bán lập. HQ, Docs và Trucking dùng phiếu này để đối chiếu số kiện, trọng lượng và thể tích trước khi phát hành chứng từ.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Phiếu đóng gói (Packing List) Người bán"
+   ]
+  },
+  {
+   "front": "Ai lập Hợp đồng Sales Contract?",
+   "back": "Người bán và người mua",
+   "extra": "Hợp đồng là thỏa thuận của hai bên, ghi hàng, giá, Incoterms và thanh toán. Sales đọc Incoterms trên hợp đồng trước khi lập bảng chi phí.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Hợp đồng (Sales Contract) Bán + mua"
+   ]
+  }
+ ]
+}

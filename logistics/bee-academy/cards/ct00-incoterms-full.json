@@ -1,0 +1,81 @@
+{
+ "deck": "Logistics::Chứng từ::00 Tổng quan chứng từ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Hợp đồng Sales Contract ghi những thông tin chính nào?",
+   "back": "<ul><li>Hàng</li><li>Giá</li><li>Incoterms</li><li>Thanh toán</li></ul>",
+   "extra": "Sales đọc Incoterms trên hợp đồng trước khi báo giá. Nếu điều kiện hoặc địa điểm ghi sai, toàn bộ bảng phân chia chi phí về sau sẽ sai theo.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Hàng, giá, Incoterms, thanh toán"
+   ],
+   "hash": "0891a3dbfccfa2f79cec869f4e9c9f0c"
+  },
+  {
+   "front": "Phiếu đóng gói có nội dung chính gì?",
+   "back": "<ul><li>Số kiện</li><li>Trọng lượng tịnh và cả bì</li><li>Thể tích</li></ul>",
+   "extra": "Packing List do người bán lập. HQ, Docs và Trucking dùng phiếu này để đối chiếu số kiện, trọng lượng và cách xếp xe.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Số kiện, trọng lượng tịnh, cả bì, thể tích"
+   ]
+  },
+  {
+   "front": "Ai xác nhận booking trong lô xuất?",
+   "back": "Hãng tàu hoặc Bee",
+   "extra": "Booking xác nhận ghi tàu, chuyến, loại container và giờ cắt. Cus dùng thông tin này để kiểm soát việc đóng hàng và chứng từ.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Booking xác nhận Hãng tàu / Bee"
+   ]
+  },
+  {
+   "front": "Tờ khai hải quan xuất do ai khai?",
+   "back": "Bee HQ",
+   "extra": "Tờ khai là chứng từ khai báo hàng xuất với hải quan. HQ là bộ phận Bee trực tiếp làm thủ tục này.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Tờ khai hải quan xuất Người khai (Bee HQ)"
+   ]
+  },
+  {
+   "front": "Ai phát hành vận đơn đường biển trong quy trình Bee?",
+   "back": "Hãng tàu hoặc Bee",
+   "extra": "B/L (Bill of Lading) ghi người gửi, người nhận, hàng, container và cước. Docs là bộ phận Bee đối chiếu nội dung này với các chứng từ khác.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Vận đơn (B/L) Hãng tàu / Bee"
+   ]
+  },
+  {
+   "front": "C/O và các chứng từ kiểm dịch, hun trùng, MSDS do ai cấp?",
+   "back": "Cơ quan cấp có thẩm quyền",
+   "extra": "C/O (Certificate of Origin), chứng từ kiểm dịch, hun trùng và MSDS (Material Safety Data Sheet) không do bên giao nhận tự lập. HQ và Docs cần phối hợp để thu xếp và đối chiếu.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "C/O, chứng từ khác Cơ quan cấp"
+   ]
+  },
+  {
+   "front": "Bộ phận Bee nào đọc Incoterms trên hợp đồng?",
+   "back": "Sales",
+   "extra": "Sales cần đọc đúng điều kiện và địa điểm trước khi báo giá, rồi lập bảng chi phí trong phạm vi Bee làm.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Sales đọc Incoterms"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "deck": "Logistics::Chứng từ::00 Tổng quan chứng từ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Ai lập Commercial Invoice trong lô xuất?",
+   "back": "Người bán",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Hóa đơn (Commercial Invoice) Người bán"
+   ],
+   "extra": "Commercial Invoice do người bán lập, ghi các bên, mô tả hàng, số lượng, đơn giá và tổng giá trị. HQ và Docs là bộ phận Bee đối chiếu chứng từ này."
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "deck": "Logistics::Chứng từ::02 Đối chiếu 5 thông tin",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Tên và địa chỉ nào phải khớp giữa các chứng từ?",
+   "back": "<ul><li>Người bán</li><li>Người mua</li><li>Người nhận</li></ul>",
+   "extra": "Sai tên consignee dù chỉ một chữ cũng có thể khiến người nhận khó lấy hàng hoặc ngân hàng từ chối thanh toán theo L/C.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Tên, địa chỉ người bán, người mua, người nhận"
+   ]
+  },
+  {
+   "front": "Mô tả hàng nào phải khớp giữa các chứng từ?",
+   "back": "<ul><li>Tên hàng</li><li>Mã hàng</li></ul>",
+   "extra": "Hóa đơn, phiếu đóng gói và vận đơn phải dùng cùng cách mô tả hàng. Khác tên hàng hoặc mã hàng dễ dẫn đến nghi ngờ sai lô hàng.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Tên hàng, mã hàng"
+   ]
+  },
+  {
+   "front": "Số kiện phải khớp giữa những chứng từ nào?",
+   "back": "<ul><li>Hóa đơn</li><li>Phiếu đóng gói</li><li>Vận đơn</li></ul>",
+   "extra": "Số kiện lệch giữa các chứng từ làm tờ khai và manifest không khớp. Hải quan đầu nhập có thể kiểm tra hoặc phạt.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Số kiện Hóa đơn, phiếu đóng gói, vận đơn"
+   ]
+  },
+  {
+   "front": "Trọng lượng phải khớp giữa những chứng từ nào?",
+   "back": "<ul><li>Phiếu đóng gói</li><li>Vận đơn</li><li>VGM (Verified Gross Mass)</li></ul>",
+   "extra": "VGM (Verified Gross Mass) là một trong ba nơi đối chiếu trọng lượng. Lệch trọng lượng dẫn đến sửa vận đơn và lệch tờ khai.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Trọng lượng Phiếu đóng gói, vận đơn, VGM"
+   ]
+  },
+  {
+   "front": "Thông tin Incoterms, cước và container phải khớp những gì?",
+   "back": "<ul><li>Điều kiện cước</li><li>Số container</li><li>Số seal</li></ul>",
+   "extra": "CIF (Cost, Insurance and Freight) phải ghi FREIGHT PREPAID, không phải collect. Số container hoặc seal sai là lỗi trọng yếu vì có thể giao nhầm hàng.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms, cước, cont Điều kiện cước; số cont, seal"
+   ]
+  }
+ ]
+}

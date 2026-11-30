@@ -1,0 +1,32 @@
+{
+ "deck": "Logistics::Chứng từ::01 Vận đơn & AWB",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "AWB có phải chứng từ sở hữu hàng không?",
+   "back": "Không — hàng giao cho người nhận ghi trên AWB (Air Waybill)",
+   "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "không phải chứng từ sở hữu"
+   ],
+   "hash": "b13f954d27c209ed6c510192f69181c5",
+   "extra": "AWB (Air Waybill) chỉ là biên lai và bằng chứng hợp đồng vận chuyển. Hàng giao cho người nhận ghi trên AWB, không cần xuất trình bản gốc như B/L (Bill of Lading)."
+  },
+  {
+   "front": "Original B/L khác Surrender/Seaway Bill ở chỗ nào?",
+   "back": "<ul><li>Original B/L — phải xuất trình bản gốc</li><li>Surrender/Seaway Bill — nhận hàng không cần bản gốc</li></ul>",
+   "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Nhận hàng không cần bản gốc"
+   ],
+   "hash": "cb6e79603d808ef8a2d2fde1730f76ad",
+   "extra": "Original B/L (Bill of Lading) bắt xuất trình bản gốc để lấy hàng, phù hợp khi chưa thanh toán hoặc có L/C. Surrender/Seaway Bill không cần bản gốc, dùng khi người bán đã nhận tiền."
+  }
+ ]
+}

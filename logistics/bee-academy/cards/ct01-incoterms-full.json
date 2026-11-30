@@ -1,0 +1,80 @@
+{
+ "deck": "Logistics::Chứng từ::01 Vận đơn & AWB",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Vận đơn đường biển có chức năng biên lai nhận hàng của ai?",
+   "back": "Người chuyên chở",
+   "extra": "B/L (Bill of Lading) là biên lai do hãng tàu cấp khi nhận hàng. Chức năng này giúp người gửi chứng minh đã giao hàng cho tàu.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Biên lai nhận hàng"
+   ]
+  },
+  {
+   "front": "Vận đơn đường biển là bằng chứng của hợp đồng nào?",
+   "back": "Hợp đồng vận chuyển",
+   "extra": "B/L (Bill of Lading) không thay thế hợp đồng mua bán, mà là bằng chứng của hợp đồng vận chuyển giữa người gửi và hãng tàu.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "bằng chứng hợp đồng vận chuyển"
+   ]
+  },
+  {
+   "front": "Vận đơn đường biển có phải chứng từ sở hữu hàng không?",
+   "back": "Có",
+   "extra": "Khác với AWB (Air Waybill), B/L (Bill of Lading) là chứng từ sở hữu hàng. Người nhận cần xuất trình bản gốc hoặc dùng hình thức surrender/seaway theo điều kiện thanh toán.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "chứng từ sở hữu hàng"
+   ]
+  },
+  {
+   "front": "Original B/L được dùng khi nào?",
+   "back": "Khi chưa thanh toán hoặc có L/C",
+   "extra": "Original B/L (Bill of Lading) bắt người nhận xuất trình bản gốc để lấy hàng. Đây là cách bảo vệ quyền kiểm soát hàng khi người bán chưa nhận tiền.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "dùng khi chưa thanh toán, L/C"
+   ]
+  },
+  {
+   "front": "Surrender hoặc Seaway Bill được dùng khi nào?",
+   "back": "<ul><li>Người bán đã nhận tiền</li><li>Hai bên tin tưởng nhau</li></ul>",
+   "extra": "Surrender/Seaway Bill cho phép nhận hàng không cần bản gốc. Cách này chỉ phù hợp khi đã thanh toán và không cần chứng từ sở hữu làm bảo đảm.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Nhận hàng không cần bản gốc"
+   ]
+  },
+  {
+   "front": "Ai phát hành Master B/L?",
+   "back": "Hãng tàu",
+   "extra": "MBL (Master Bill of Lading) do hãng tàu phát hành cho forwarder. Đây là chứng từ ở chặng hãng tàu, khác với chứng từ forwarder phát hành cho chủ hàng.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Hãng tàu phát hành MBL cho forwarder"
+   ]
+  },
+  {
+   "front": "Ai phát hành House B/L?",
+   "back": "Bee hoặc forwarder",
+   "extra": "HBL (House Bill of Lading) do forwarder phát hành cho chủ hàng. Với lô do Bee điều phối, Bee là bên phát hành HBL.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Bee phát hành HBL cho chủ hàng"
+   ]
+  }
+ ]
+}

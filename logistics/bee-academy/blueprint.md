@@ -88,3 +88,11 @@ matching leaf as `deck`, so a re-push cannot undo the placement.
 `00 Tên viết tắt` (11 cards, `order00-ten-viet-tat.json`) maps each Incoterms
 code to its full official English name; it sorts before `00 Tổng quan` so a new
 learner meets the names first. Full names verified against the ICC Incoterms 2020 wallchart.
+
+## Chứng từ study order
+
+`Logistics::Chứng từ` holds 33 P02 document cards in five numbered leaves:
+00 Tổng quan chứng từ → 01 Vận đơn & AWB → 02 Đối chiếu 5 thông tin →
+03 Lỗi sai lệch & hệ quả → 04 Vai trò & lỗi trọng yếu. They share the sequential
+preset with the Incoterms tree; batch JSON lives in `cards/ctNN-*.json`.
+`python chung_tu_restore.py restore` returns every card to P02.
