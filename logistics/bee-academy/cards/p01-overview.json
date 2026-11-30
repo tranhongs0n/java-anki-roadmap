@@ -543,7 +543,8 @@
    "tokens": [
     "Docs: đối chiếu đúng số cont, seal"
    ],
-   "hash": "1d91e5d6a9956bfcc900e01e5233692e"
+   "hash": "1d91e5d6a9956bfcc900e01e5233692e",
+   "extra": "Docs (Documentation) là đầu mối chứng từ trong hành trình: đối chiếu số container và số seal giữa Phiếu nhận diện, booking và vận đơn. Sai dù chỉ một ký tự thì chứng từ bị sai, còn số seal không khớp niêm phong thực tế thì lô hàng có thể bị giữ lại khi làm thủ tục — vì vậy Docs phải kiểm tra hai số này trước khi phát hành chứng từ."
   },
   {
    "front": "Trucking kiểm tra gì trước khi điều xe?",
