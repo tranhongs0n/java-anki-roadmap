@@ -16,10 +16,13 @@ TPL={
    "Front":'{{#Prompt}}<div class="ann">{{Prompt}}</div>{{/Prompt}}<div class="q">{{cloze:Text}}</div>',
    "Back":'{{#Prompt}}<div class="ann">{{Prompt}}</div>{{/Prompt}}<div class="q">{{cloze:Text}}</div>{{#Extra}}<div class="extra">{{Extra}}</div>{{/Extra}}{{#Example}}<div class="ex">{{Example}}</div>{{/Example}}{{#Source}}<div class="src">{{Source}}{{#Section}} · {{Section}}{{/Section}}</div>{{/Source}}'}}}
 BOUND='''
-/* ---------- bounded images (same limits as Concrete Words) ---------- */
-.card img { display:block; width:auto; max-width:100%; height:auto; max-height:150px; object-fit:contain; margin:.8em auto .4em; }
-@media screen and (max-width:767px) { .card img { max-height:320px; } }
-:is(.mobile, .iphone, .android):not(.ipad) .card img { max-height:320px; }
+/* ---------- bounded images (width + height limits, like Concrete Words) ---------- */
+.card img {
+  display:block; width:auto; height:auto; max-width:min(420px, 100%);
+  max-height:150px; object-fit:contain; margin:.8em auto .4em;
+}
+@media screen and (max-width:767px) { .card img { max-width:100%; max-height:320px; } }
+:is(.mobile, .iphone, .android):not(.ipad) .card img { max-width:100%; max-height:320px; }
 '''
 def main():
     backup={}
