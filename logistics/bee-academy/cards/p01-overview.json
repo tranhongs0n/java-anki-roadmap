@@ -231,7 +231,7 @@
   },
   {
    "front": "Bốn dòng chảy nào phải khớp nhau trong một lô hàng XNK?",
-   "back": "Hàng hóa, tiền, chứng từ và thông tin",
+   "back": "<ul><li>Hàng hóa</li><li>Tiền</li><li>Chứng từ</li><li>Thông tin</li></ul>",
    "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
    "section": "P01",
    "tokens": [
