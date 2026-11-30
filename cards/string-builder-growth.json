@@ -1,0 +1,32 @@
+{
+ "deck": "00 Java Roadmap::01 Foundations::09 Strings and Methods",
+ "tags": [
+  "roadmap::java",
+  "sec::01-foundations",
+  "topic::strings-and-methods"
+ ],
+ "cards": [
+  {
+   "type": "basic",
+   "front": "What happens inside StringBuilder when append exceeds its capacity?",
+   "back": "A bigger buffer is allocated and the old content is copied into it",
+   "extra": "JDK 21 grows the backing buffer by roughly double the old capacity plus two characters, so starting from 16 a 100-character build reallocates about three times (16 to 34 to 70 to 142). The discarded arrays become garbage, but growth is geometric rather than one allocation per append, so the number of copies stays small.",
+   "source": "https://raw.githubusercontent.com/openjdk/jdk21u/master/src/java.base/share/classes/java/lang/AbstractStringBuilder.java",
+   "tags": [
+    "type::mechanism"
+   ],
+   "example": "<pre>StringBuilder sb = new StringBuilder();  // capacity 16\n// append 100 chars: 16 -> 34 -> 70 -> 142</pre>"
+  },
+  {
+   "type": "basic",
+   "front": "What does toString() on a StringBuilder produce?",
+   "back": "One <code>String</code> holding the builder's current content",
+   "extra": "Conversion is the point where the mutable buffer becomes an immutable String: JDK 21's toString() returns new String(this), a copy of the builder's content. Appending more characters afterwards changes the builder but not the String already handed out, which is why a loop keeps only the final converted result.",
+   "source": "https://raw.githubusercontent.com/openjdk/jdk21u/master/src/java.base/share/classes/java/lang/StringBuilder.java",
+   "tags": [
+    "type::definition"
+   ],
+   "example": "<pre>StringBuilder sb = new StringBuilder(\"ab\");\nsb.append(\"c\");\nString s = sb.toString();  // \"abc\"\nsb.append(\"d\");            // s is still \"abc\"</pre>"
+  }
+ ]
+}
