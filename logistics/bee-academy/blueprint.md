@@ -29,3 +29,13 @@ Total tree: 1,479 notes. Volume follows distinct facts, not a quota.
 ## Regenerate
     python <pip-python> extract.py "<folder>" "<workdir>"
     python push.py
+
+## Study order
+
+`focus.py` suspends the textbook cards and unlocks one Bee module at a time; card scheduling
+is preserved and `restore` returns every card to its original state.
+
+    python focus.py start P01   # already active: 17 cards
+    python focus.py next        # P02 (20), P03 (15), QT (40), then all (92)
+    python focus.py status
+    python focus.py restore     # put the 1,387 textbook cards back
