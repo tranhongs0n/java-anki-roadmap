@@ -1,0 +1,61 @@
+{
+ "deck": "Logistics::Incoterms",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Vì sao người bán trả cước nhưng rủi ro vẫn chuyển ở nơi đi với CIF?",
+   "back": "Vì nhóm C tách nghĩa vụ chi phí và rủi ro",
+   "source": "Bee Academy P02 — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "CHI PHÍ Người bán trả đến nơi đến"
+   ],
+   "extra": "Nhóm C tách nghĩa vụ: người bán trả cước đến nơi đến nhưng rủi ro chuyển ở nơi đi. Vì vậy CIF bắt người bán trả cước và mua bảo hiểm, còn rủi ro giữa biển thuộc người mua."
+  },
+  {
+   "front": "CIF có bắt người bán chịu rủi ro đến cảng đến không?",
+   "back": "Không — rủi ro chuyển khi hàng lên tàu ở cảng đi",
+   "source": "Bee Academy P02 — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "CIF thì người bán chịu rủi ro đến cảng đến"
+   ],
+   "extra": "CIF (Cost, Insurance and Freight) chuyển rủi ro khi hàng lên tàu ở cảng đi. Người bán trả cước và mua bảo hiểm đến cảng đến, nhưng không chịu rủi ro giữa biển."
+  },
+  {
+   "front": "Điều kiện nào thường ghi FREIGHT COLLECT trên vận đơn?",
+   "back": "<ul><li>EXW (Ex Works) — người mua trả cước</li><li>FCA (Free Carrier) — người mua trả cước</li><li>FAS (Free Alongside Ship) — người mua trả cước</li><li>FOB (Free On Board) — người mua trả cước</li></ul>",
+   "source": "Bee Academy P02 — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "FREIGHT COLLECT"
+   ],
+   "extra": "EXW (Ex Works), FCA (Free Carrier), FAS (Free Alongside Ship) và FOB (Free On Board) do người mua trả cước chính, nên vận đơn ghi FREIGHT COLLECT. Bee vẫn bán được xe, hải quan và phí đầu xuất."
+  },
+  {
+   "front": "Ghi sai Prepaid/Collect trên vận đơn gây hậu quả gì?",
+   "back": "Đại lý đầu nhập có thể thu cước người mua lần nữa, gây tranh chấp",
+   "source": "Bee Academy P02 — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "thu cước người mua lần nữa"
+   ],
+   "extra": "Đại lý đầu nhập có thể thu cước người mua dù người bán đã trả, gây thu lần hai và tranh chấp. Docs phải đối chiếu điều kiện Incoterms với vận đơn trước khi phát hành."
+  },
+  {
+   "front": "Khi đổi từ EXW sang CIF, ai trả cước biển và bảo hiểm?",
+   "back": "Người bán trả cả hai",
+   "source": "Bee Academy P02 — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "Cước biển, phụ phí"
+   ],
+   "extra": "EXW (Ex Works) để người mua trả cước và không bắt người bán mua bảo hiểm. CIF (Cost, Insurance and Freight) chuyển cả hai nghĩa vụ này sang người bán, dù rủi ro vẫn chuyển ở nơi đi."
+  }
+ ]
+}

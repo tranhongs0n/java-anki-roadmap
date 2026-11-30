@@ -7,17 +7,6 @@
  ],
  "cards": [
   {
-   "front": "EXW (Ex Works) nghĩa là gì trong một hợp đồng mua bán?",
-   "back": "Điều kiện người bán giao hàng ngay tại cơ sở của mình; người mua lo mọi chặng sau đó, kể cả thủ tục xuất khẩu.",
-   "extra": "EXW (Ex Works) là nghĩa vụ nhỏ nhất của người bán: hàng sẵn sàng tại kho hoặc nhà máy, chưa bốc lên xe. Người mua tự thu xe, làm thủ tục xuất, trả cước và chịu rủi ro từ điểm đó.",
-   "source": "Bee Academy — slide 10 (PDF tr.10)",
-   "section": "P02",
-   "tokens": [
-    "Hàng sẵn sàng tại cơ sở người bán (chưa bốc lên xe)"
-   ],
-   "example": "<b>Ví dụ:</b> Nhà máy ở Bình Dương bán EXW cho khách Đức. Khách tự thu xe đến kho lấy hàng, tự khai hải quan xuất và đặt tàu. Bee chỉ hỗ trợ nếu khách thuê riêng."
-  },
-  {
    "front": "DEM (Demurrage) phát sinh khi nào?",
    "back": "Khi container nằm ở cảng quá thời gian miễn phí",
    "extra": "DEM (Demurrage) là phí lưu container tại cảng đi hoặc cảng đến sau khi hết thời gian miễn phí. Chậm trả container do kẹt xe, chậm thông quan hoặc sai giờ cắt đều có thể phát sinh khoản này.",
