@@ -1,0 +1,91 @@
+{
+ "deck": "Logistics::VNM 14 Bộ máy QT",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03"
+ ],
+ "cards": [
+  {
+   "front": "NVOCC khác forwarder thế nào?",
+   "back": "NVOCC phát hành House B/L của chính mình nhưng không sở hữu tàu",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [
+    "NVOCC Forwarder phát hành vận đơn của chính mình"
+   ]
+  },
+  {
+   "front": "Bee đóng vai trò gì ở đầu xuất của lô Sao Mai?",
+   "back": "Nhận hàng, thủ tục xuất, booking, phát hành House B/L và gửi thông tin cho đại lý",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [
+    "Bee (Việt Nam) – đầu xuất"
+   ]
+  },
+  {
+   "front": "Ai phát hành Master B/L và House B/L?",
+   "back": "Hãng tàu phát hành MBL cho Bee; Bee phát hành HBL cho Sao Mai",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [
+    "Hãng tàu phát hành MBL cho Bee"
+   ]
+  },
+  {
+   "front": "Cus và Docs khác nhau thế nào?",
+   "back": "Cus giữ lịch và booking; Docs giữ chứng từ và vận đơn",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [
+    "Cus giữ lịch và booking, Docs giữ chứng từ và vận đơn"
+   ]
+  },
+  {
+   "front": "Thông tin thất lạc nhiều nhất ở đâu trong lô hàng?",
+   "back": "Tại các chỗ bàn giao giữa các bộ phận",
+   "source": "Bee Academy P03 — slide 11 (PDF tr.11)",
+   "section": "P03",
+   "tokens": [
+    "Thông tin thất lạc nhiều nhất ở chỗ bàn giao"
+   ]
+  },
+  {
+   "front": "Khách hỏi 'Hàng đâu rồi?' mà bạn không phải đầu mối thì làm gì?",
+   "back": "Ghi nhận, chuyển đầu mối, báo khách ai gọi lại và khi nào",
+   "source": "Bee Academy P03 — slide 19 (PDF tr.19)",
+   "section": "P03",
+   "tokens": [
+    "Ghi nhận, chuyển đầu mối"
+   ]
+  },
+  {
+   "front": "Khách ghét điều gì hơn là sự cố?",
+   "back": "Bị bất ngờ — phải cập nhật chủ động ở mỗi mốc",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [
+    "Khách ghét bị bất ngờ hơn ghét sự cố"
+   ]
+  },
+  {
+   "front": "Được dùng email hoặc tài khoản cá nhân cho việc công ty không?",
+   "back": "Không",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [
+    "không dùng email, tài khoản cá nhân"
+   ]
+  },
+  {
+   "front": "Được nhận tiền vào tài khoản cá nhân không?",
+   "back": "Không",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [
+    "Không nhận tiền vào tài khoản cá nhân"
+   ]
+  }
+ ]
+}

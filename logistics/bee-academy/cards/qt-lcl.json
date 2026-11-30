@@ -1,0 +1,100 @@
+{
+ "deck": "Logistics::QT LCL",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT03-04"
+ ],
+ "cards": [
+  {
+   "front": "LCL nhập được báo giá theo đơn vị nào?",
+   "back": "CBM/tấn (W/M)",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "báo giá theo CBM/tấn (W/M)"
+   ]
+  },
+  {
+   "front": "Booking LCL nhập được đặt với ai?",
+   "back": "Agent hoặc co-loader",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Booking với agent / co-loader"
+   ]
+  },
+  {
+   "front": "D/O trong LCL nhập được lấy theo gì?",
+   "back": "Theo House B/L",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Lấy D/O theo HBL"
+   ]
+  },
+  {
+   "front": "Hàng LCL nhập được nhận tại đâu?",
+   "back": "Kho CFS",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Làm thủ tục nhận hàng tại kho CFS"
+   ]
+  },
+  {
+   "front": "Phí nào cộng thêm vào local charges ở LCL nhập?",
+   "back": "Phí CFS",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Thanh toán local charges, phí CFS"
+   ]
+  },
+  {
+   "front": "Booking LCL xuất được đặt với ai?",
+   "back": "Co-loader hoặc NVOCC",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Đặt chỗ với co-loader / NVOCC"
+   ]
+  },
+  {
+   "front": "Hạn nào được thông báo cho khách trong LCL xuất?",
+   "back": "Hạn giao hàng vào CFS",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Thông báo hạn giao hàng vào CFS"
+   ]
+  },
+  {
+   "front": "Ở kho CFS, hàng được làm gì trước khi thông quan?",
+   "back": "Nhập kho, cân đo, kiểm đếm",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Nhập kho, cân đo, kiểm đếm"
+   ]
+  },
+  {
+   "front": "CFS đóng ghép container ở bước nào?",
+   "back": "Sau thông quan, trước khi gửi SI",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "CFS đóng ghép container"
+   ]
+  },
+  {
+   "front": "HBL được phát hành dưới hình thức nào trong LCL xuất?",
+   "back": "HBL / Telex / SWB",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Phát hành HBL / Telex / SWB"
+   ]
+  }
+ ]
+}

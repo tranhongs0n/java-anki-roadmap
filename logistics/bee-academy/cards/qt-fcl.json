@@ -1,0 +1,101 @@
+{
+ "deck": "Logistics::QT FCL",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT01-02"
+ ],
+ "cards": [
+  {
+   "front": "Ở FCL nhập full service, ai nhận pre-alert từ agent?",
+   "back": "Cus Sea",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Nhận Pre-alert từ Agent"
+   ]
+  },
+  {
+   "front": "D/O hoặc EDO được lấy sau bước nào?",
+   "back": "Sau Arrival Notice và thanh toán local charges",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Nhận Arrival Notice",
+    "Thanh toán local charges"
+   ]
+  },
+  {
+   "front": "Ai làm thủ tục tại cảng (gate in/out, EIR) trong FCL nhập?",
+   "back": "OPS/Cảng",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Làm thủ tục tại cảng (Gate in/out, EIR)"
+   ]
+  },
+  {
+   "front": "Điểm kiểm soát quan trọng đầu tiên của QT01 là gì?",
+   "back": "Báo giá đúng, đủ điều kiện",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Báo giá đúng, đủ điều kiện"
+   ]
+  },
+  {
+   "front": "Thời gian tham khảo để làm tờ khai và thông quan là bao lâu?",
+   "back": "1–2 ngày, tùy phân luồng",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "1 – 2 ngày (tùy phân luồng)"
+   ]
+  },
+  {
+   "front": "Ở FCL xuất, thông báo cut-off nào được gửi cho khách?",
+   "back": "SI, VGM và CY",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Thông báo cut-off (SI, VGM, CY) cho Khách"
+   ]
+  },
+  {
+   "front": "Container được hạ bãi trước giờ cắt nào?",
+   "back": "Giờ cắt máng",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Hạ bãi trước giờ cắt máng"
+   ]
+  },
+  {
+   "front": "B/L được phát hành dưới những hình thức nào?",
+   "back": "B/L gốc, Telex hoặc SWB",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Phát hành B/L / Telex / SWB"
+   ]
+  },
+  {
+   "front": "Ai nhận lệnh cấp container rỗng trong QT02?",
+   "back": "Cus Sea",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Nhận lệnh cấp container rỗng"
+   ]
+  },
+  {
+   "front": "Pre-alert được gửi cho ai sau khi phát hành vận đơn?",
+   "back": "Agent đích",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Pre-alert cho agent đích"
+   ]
+  }
+ ]
+}

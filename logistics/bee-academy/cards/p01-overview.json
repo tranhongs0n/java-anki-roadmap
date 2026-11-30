@@ -1,0 +1,163 @@
+{
+ "deck": "Logistics::VNM 00 Tổng quan",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01"
+ ],
+ "cards": [
+  {
+   "front": "Khi hàng đã đi nhưng chứng từ chưa xong, lỗi nằm ở đâu?",
+   "back": "Sự lệch giữa dòng chảy hàng hóa và dòng chảy chứng từ",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [
+    "hàng đã đi mà chứng từ chưa xong"
+   ]
+  },
+  {
+   "front": "Ai là đầu mối tổ chức hành trình door-to-door cho khách?",
+   "back": "Bee, với vai trò forwarder — không sở hữu tàu",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [
+    "không sở hữu tàu"
+   ]
+  },
+  {
+   "front": "Ai làm thủ tục thông quan xuất trong hành trình Sao Mai?",
+   "back": "Hải quan / đại lý hải quan, do Bee điều phối",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [
+    "Hải quan, đại lý hải quan"
+   ]
+  },
+  {
+   "front": "Vì sao không khẳng định giá với khách khi chưa có báo giá?",
+   "back": "Chi phí chỉ là xu hướng, tùy tuyến, lô hàng, phụ phí và mùa vụ",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [
+    "Chi phí chỉ là xu hướng"
+   ]
+  },
+  {
+   "front": "Theo 5 câu hỏi chọn phương thức, hàng gấp và nhẹ đi bằng gì?",
+   "back": "Hàng không",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [
+    "Gấp, nhẹ Hàng không"
+   ]
+  },
+  {
+   "front": "Hàng lớn nhưng không gấp thì chọn phương thức nào?",
+   "back": "Đường biển",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [
+    "Lớn, không gấp Đường biển"
+   ]
+  },
+  {
+   "front": "Hàng gần và nhiều điểm giao nhận thì chọn phương thức nào?",
+   "back": "Đường bộ",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [
+    "Gần, nhiều điểm Đường bộ"
+   ]
+  },
+  {
+   "front": "Hàng đi tuyến dài trên đất liền chọn phương thức nào?",
+   "back": "Đường sắt",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [
+    "Dài trên đất liền Đường sắt"
+   ]
+  },
+  {
+   "front": "Ví dụ nào trong P01 minh họa vận tải đa phương thức?",
+   "back": "Xe ra cảng → tàu biển → xe giao kho",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [
+    "xe ra cảng, tàu biển, xe giao kho"
+   ]
+  },
+  {
+   "front": "Container 20'DC dùng cho loại hàng nào?",
+   "back": "Hàng nặng, khối lượng vừa",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Hàng nặng, khối lượng vừa"
+   ]
+  },
+  {
+   "front": "Container 40'HC khác 40'DC thế nào?",
+   "back": "Cao ≈ 2,69 m, thể tích ≈ 76 m³; dùng cho hàng nhẹ cồng kềnh",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Cao ≈ 2,69 m · ≈ 76 m³"
+   ]
+  },
+  {
+   "front": "Thể tích ghi trên vỏ container có phải là thể tích xếp thực tế không?",
+   "back": "Không — xếp thực tế thường thấp hơn",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [
+    "Thể tích là lý thuyết"
+   ]
+  },
+  {
+   "front": "Người mới có được tự quyết với hàng lạnh, quá khổ hoặc nguy hiểm không?",
+   "back": "Không — hỏi thêm thông tin rồi chuyển chuyên gia",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [
+    "Người mới không tự quyết với hàng lạnh, quá khổ, nguy hiểm"
+   ]
+  },
+  {
+   "front": "Chữ U trong số container ISO 6346 nghĩa là gì?",
+   "back": "Container chở hàng",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [
+    "U là container chở hàng"
+   ]
+  },
+  {
+   "front": "VGM là gì?",
+   "back": "Tổng trọng lượng khai trước khi xếp tàu",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [
+    "VGM là tổng trọng lượng khai trước khi xếp tàu"
+   ]
+  },
+  {
+   "front": "Seal được niêm phong khi nào?",
+   "back": "Sau khi đóng hàng",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [
+    "Seal niêm phong sau đóng hàng"
+   ]
+  },
+  {
+   "front": "Sai một ký tự trong số container hoặc số seal dẫn đến gì?",
+   "back": "Sai chứng từ",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [
+    "số seal là sai chứng từ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "deck": "Logistics::VNM 08 Đầu ra",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Incoterms có quy định quyền sở hữu hàng chuyển khi nào không?",
+   "back": "Không",
+   "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Quyền sở hữu hàng chuyển khi nào"
+   ]
+  },
+  {
+   "front": "Incoterms có phải là luật không?",
+   "back": "Không — chỉ áp dụng khi hợp đồng dẫn chiếu",
+   "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Không phải luật"
+   ]
+  },
+  {
+   "front": "Cách ghi đúng một điều kiện Incoterms là gì?",
+   "back": "CIF Rotterdam, Netherlands – Incoterms® 2020",
+   "source": "Bee Academy P02 — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "CIF Rotterdam, Netherlands"
+   ]
+  },
+  {
+   "front": "Bảo hiểm là nghĩa vụ bắt buộc của điều kiện nào?",
+   "back": "CIF và CIP",
+   "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "chỉ CIF, CIP"
+   ]
+  },
+  {
+   "front": "Hàng máy bay không dùng điều kiện Incoterms nào?",
+   "back": "FOB và CIF — chỉ dùng cho đường biển/thủy nội địa",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Hàng air không dùng FOB, CIF"
+   ]
+  },
+  {
+   "front": "DDP khác DAP ở nghĩa vụ nào?",
+   "back": "DDP: người bán lo cả thuế và thủ tục nhập khẩu",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "DDP: cả thuế, thủ tục nhập"
+   ]
+  },
+  {
+   "front": "Theo EXW, ai làm thủ tục xuất khẩu?",
+   "back": "Người mua",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "kể cả thủ tục xuất"
+   ]
+  },
+  {
+   "front": "AWB có phải chứng từ sở hữu hàng không?",
+   "back": "Không — hàng giao cho người nhận ghi trên AWB",
+   "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "không phải chứng từ sở hữu"
+   ]
+  },
+  {
+   "front": "Original B/L khác Surrender/Seaway Bill ở chỗ nào?",
+   "back": "Original phải xuất trình bản gốc; Surrender/Seaway thì không",
+   "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Nhận hàng không cần bản gốc"
+   ]
+  },
+  {
+   "front": "Sai lệch nhỏ giữa vận đơn và L/C dẫn đến gì?",
+   "back": "Ngân hàng có thể từ chối thanh toán",
+   "source": "Bee Academy P02 — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "ngân hàng từ chối thanh toán"
+   ]
+  },
+  {
+   "front": "Ai lập Commercial Invoice trong lô xuất?",
+   "back": "Người bán",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Hóa đơn (Commercial Invoice) Người bán"
+   ]
+  }
+ ]
+}

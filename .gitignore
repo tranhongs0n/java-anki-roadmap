@@ -17,3 +17,5 @@ tools/.hermes_bridge_config.json
 tools/hermes_bridge.log
 tools/hermes_review_buttons/config.json
 tools/hermes_review_buttons.ankiaddon
+logistics/bee-academy/raw/
+logistics/bee-academy/out/

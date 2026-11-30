@@ -1,0 +1,101 @@
+{
+ "deck": "Logistics::QT Đường bộ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT07-08"
+ ],
+ "cards": [
+  {
+   "front": "Đường bộ nhập bắt đầu bằng đặt xe với ai?",
+   "back": "Đối tác nước xuất",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Đặt xe với đối tác nước xuất"
+   ]
+  },
+  {
+   "front": "Tờ khai nhập khẩu đường bộ được làm sau bước nào?",
+   "back": "Sau khi kiểm tra chứng từ tại cửa khẩu",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Kiểm tra chứng từ",
+    "Làm tờ khai nhập khẩu"
+   ]
+  },
+  {
+   "front": "Kiểm hóa diễn ra ở đâu trong đường bộ nhập?",
+   "back": "Tại bãi, nếu có",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Kiểm hóa tại bãi (nếu có)"
+   ]
+  },
+  {
+   "front": "Hàng được chuyển tải khi nào?",
+   "back": "Khi cần sang xe Việt Nam",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Chuyển tải sang xe Việt Nam (nếu cần)"
+   ]
+  },
+  {
+   "front": "Phí nào được thanh toán trước khi nhận hàng?",
+   "back": "Phí bãi và cửa khẩu",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Thanh toán phí bãi, cửa khẩu"
+   ]
+  },
+  {
+   "front": "Đường bộ xuất tư vấn gì trước khi báo giá?",
+   "back": "Tuyến và cửa khẩu",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Tư vấn tuyến, cửa khẩu & báo giá"
+   ]
+  },
+  {
+   "front": "Xe lấy hàng ở đâu trong QT08?",
+   "back": "Kho khách",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Xe đến kho Khách lấy hàng"
+   ]
+  },
+  {
+   "front": "Thủ tục nào được làm tại bãi cửa khẩu?",
+   "back": "Xuất cảnh hàng và phương tiện",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Thủ tục xuất cảnh hàng, phương tiện"
+   ]
+  },
+  {
+   "front": "Hàng được bàn giao cho ai sau cửa khẩu?",
+   "back": "Đối tác nước nhập",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Bàn giao cho đối tác nước nhập"
+   ]
+  },
+  {
+   "front": "Ai nhận POD trong đường bộ xuất?",
+   "back": "Đối tác vận chuyển",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Nhận POD từ đối tác"
+   ]
+  }
+ ]
+}

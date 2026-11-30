@@ -1,0 +1,31 @@
+# Bee Academy -> Logistics deck blueprint
+
+Source: 14 PDFs in `C:/Users/OF1VNHAN/Downloads/OneDrive_2026-11-30/Bee Academy`
+(3 slide decks, 3 learner handouts, 8 one-page full-service process charts).
+`extract.py` writes local `raw/*.txt` with PDF page markers; raw text is not committed.
+
+## Decisions
+- Keep the single existing `Logistics` root. No parallel Bee tree.
+- Language Vietnamese, model `Logistics Basic` (Front/Back/Source/LogisticsHash/Section),
+  matching the 1,387 pre-existing textbook cards. `LogisticsHash` is md5 of the Front for
+  new cards; the old opaque hashes are left untouched.
+- Placement: P01 -> VNM 00 Tong quan; P02 cost -> VNM 11 Chi phi; P02 Incoterms/documents
+  -> VNM 08 Dau ra; P03 organisation -> VNM 14 Bo may QT; P03 operations -> VNM 06 Tac nghiep.
+  The eight process charts have no home in the textbook tree, so four sibling leaves were
+  created under the same root: QT FCL, QT LCL, QT Air, QT Dong bo.
+- Tags: `logistics::bee`, `book::bee-academy`, `module::P01|P02|P03|QTxx-NN`, so a filtered
+  deck can pull Bee material across topic decks.
+- Source is a PDF citation with the PDF page, not a printed folio. Every card carries 1-2
+  verification tokens checked literally against `raw/*.txt` before writing.
+- Exercises, answer keys, closing slides and the handout lookup tables were not carded: they
+  are pedagogy/reference, not testable facts. The handouts yielded 0 cards for that reason.
+- Push via AnkiConnect with live-collection dedupe; all decks share config 1795083138535 (9999 new/day).
+
+## Coverage
+92 cards from 11 of the 14 PDFs. Per file: P01 17, P02 cost 9, P02 Incoterms/docs 11,
+P03 org 9, P03 ops 6, QT FCL 10, QT LCL 10, QT Air 10, QT road 10.
+Total tree: 1,479 notes. Volume follows distinct facts, not a quota.
+
+## Regenerate
+    python <pip-python> extract.py "<folder>" "<workdir>"
+    python push.py

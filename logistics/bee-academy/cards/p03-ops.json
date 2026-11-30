@@ -1,0 +1,64 @@
+{
+ "deck": "Logistics::VNM 06 Tác nghiệp",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03"
+ ],
+ "cards": [
+  {
+   "front": "Ai lấy rỗng, đóng hàng và niêm phong trong lô FCL xuất?",
+   "back": "Trucking",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [
+    "Lấy rỗng, đóng hàng tại kho, niêm phong"
+   ]
+  },
+  {
+   "front": "Ai khai hải quan xuất và thông quan trong lô FCL?",
+   "back": "HQ",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [
+    "Khai hải quan xuất, thông quan HQ"
+   ]
+  },
+  {
+   "front": "Ai nhận SI, làm nháp vận đơn và trình khách duyệt?",
+   "back": "Docs",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [
+    "Nhận chỉ dẫn vận đơn (SI), làm nháp, khách duyệt Docs"
+   ]
+  },
+  {
+   "front": "Trễ mốc đóng hàng hoặc thông quan dẫn đến gì?",
+   "back": "Lỡ giờ cắt, hàng rớt chuyến và phát sinh phí",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [
+    "lỡ giờ cắt →hàng rớt chuyến"
+   ]
+  },
+  {
+   "front": "Nháp vận đơn không khớp hóa đơn và packing list gây phí gì?",
+   "back": "Phí sửa vận đơn",
+   "source": "Bee Academy P03 — slide 16 (PDF tr.16)",
+   "section": "P03",
+   "tokens": [
+    "phí sửa vận đơn"
+   ]
+  },
+  {
+   "front": "Ai phát hành House B/L và gửi thông tin cho đại lý sau khi tàu chạy?",
+   "back": "Docs và Cus",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [
+    "gửi thông tin cho đại lý Docs, Cus"
+   ]
+  }
+ ]
+}
