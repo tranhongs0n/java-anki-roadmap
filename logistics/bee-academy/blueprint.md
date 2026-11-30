@@ -47,3 +47,10 @@ decks). `dedicated.py move` snapshots the original VNM placement and uses `chang
 preserves scheduling and suspended state; `dedicated.py restore` puts every card back. Batch
 JSON `deck` fields point at the new decks so re-pushes stay there. The empty old `Logistics::QT *`
 leaves were removed.
+
+## Visual style
+
+All 1,479 Logistics cards (1,142 `Logistics Basic`, 337 `Logistics Cloze`) use the CSS and
+template structure of the Java models via `apply_style.py`. Field lists are unchanged — no
+Extra/Example were added — so note identity and review history are untouched. Original
+CSS/templates are snapshotted in `out/model-style-backup.json`.
