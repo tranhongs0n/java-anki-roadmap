@@ -79,8 +79,8 @@
    ]
   },
   {
-   "front": "Chuỗi vận chuyển nào là ví dụ về vận tải đa phương thức?",
-   "back": "Xe ra cảng → tàu biển → xe giao kho — một hành trình dùng nhiều phương thức vận tải.",
+   "front": "Một lô hàng đi xe ra cảng, rồi tàu biển, rồi xe giao kho — đó là loại vận tải nào?",
+   "back": "Vận tải đa phương thức — một hành trình kết hợp nhiều phương thức vận tải.",
    "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
    "section": "P01",
    "tokens": [
