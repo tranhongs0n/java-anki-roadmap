@@ -21,8 +21,8 @@ BOUND='''
   display:block; width:auto; height:auto; max-width:min(420px, 100%);
   max-height:150px; object-fit:contain; margin:.8em auto .4em;
 }
-@media screen and (max-width:767px) { .card img { max-width:100%; max-height:320px; } }
-:is(.mobile, .iphone, .android):not(.ipad) .card img { max-width:100%; max-height:320px; }
+@media screen and (max-width:767px) { .card img { max-width:100%; max-height:180px; } }
+:is(.mobile, .iphone, .android):not(.ipad) .card img { max-width:100%; max-height:180px; }
 '''
 def main():
     backup={}
