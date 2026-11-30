@@ -289,7 +289,8 @@
    "section": "P01",
    "tokens": [
     "Open top không nóc; flat rack không vách"
-   ]
+   ],
+   "extra": "OT (Open Top) bỏ nóc, dùng khi hàng quá cao cần nâng từ trên xuống; vẫn còn vách và đáy. FR (Flat Rack) bỏ vách, dùng khi hàng quá khổ hoặc rộng cần xếp từ bên hông; vẫn còn khung và đáy. Cả hai đều là container chuyên dụng cho hàng không vừa cont thường, nên phải hỏi kích thước và chuyển chuyên gia."
   },
   {
    "front": "ISO tank dùng cho loại hàng nào?",
