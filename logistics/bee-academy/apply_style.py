@@ -6,8 +6,8 @@ def anki(a,p=None):
     return json.load(urllib.request.urlopen(q,timeout=30))
 TPL={
  "Logistics Basic": {"Card 1":{
-   "Front":'<div class="q">{{Front}}</div>',
-   "Back":'<div class="q">{{Front}}</div><div class="a">{{Back}}</div>{{#Source}}<div class="src">{{Source}}{{#Section}} · {{Section}}{{/Section}}</div>{{/Source}}'}},
+   "Front":'<div class="q">{{Front}}</div>{{#FrontImage}}<div class="fimg">{{FrontImage}}</div>{{/FrontImage}}',
+   "Back":'<div class="q">{{Front}}</div>{{#FrontImage}}<div class="fimg">{{FrontImage}}</div>{{/FrontImage}}<div class="a">{{Back}}</div>{{#BackImage}}<div class="bimg">{{BackImage}}</div>{{/BackImage}}{{#Example}}<div class="ex">{{Example}}</div>{{/Example}}{{#Source}}<div class="src">{{Source}}{{#Section}} · {{Section}}{{/Section}}</div>{{/Source}}'}},
  "Logistics Cloze": {"Cloze":{
    "Front":'{{#Prompt}}<div class="ann">{{Prompt}}</div>{{/Prompt}}<div class="q">{{cloze:Text}}</div>',
    "Back":'{{#Prompt}}<div class="ann">{{Prompt}}</div>{{/Prompt}}<div class="q">{{cloze:Text}}</div>{{#Source}}<div class="src">{{Source}}{{#Section}} · {{Section}}{{/Section}}</div>{{/Source}}'}}}

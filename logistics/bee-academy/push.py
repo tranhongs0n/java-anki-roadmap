@@ -5,6 +5,7 @@ URL="http://127.0.0.1:8765"
 def anki(a,p=None):
     q=urllib.request.Request(URL,data=json.dumps({"action":a,"version":6,"params":p or {}}).encode(),headers={"Content-Type":"application/json"})
     return json.load(urllib.request.urlopen(q,timeout=30))
+FIELD_KEYS={"example":"Example","front_image":"FrontImage","back_image":"BackImage"}
 def norm(s): return re.sub(r"\s+"," ",re.sub("<[^>]+>","",s)).strip().lower()
 def main():
     cfg=anki("getDeckConfig",{"deck":"Logistics::VNM 00 Tổng quan"})["result"]["id"]
@@ -29,7 +30,8 @@ def main():
             seen.add(h)
             notes.append({"deckName":deck,"modelName":"Logistics Basic",
                 "fields":{"Front":cd["front"],"Back":cd["back"],"Source":cd["source"],
-                          "LogisticsHash":h,"Section":cd["section"]},
+                          "LogisticsHash":h,"Section":cd["section"],
+                          **{FIELD_KEYS[k]:cd[k] for k in FIELD_KEYS if k in cd}},
                 "tags":b.get("tags",[]),
                 "options":{"allowDuplicate":False,"duplicateScope":"deck"}})
         if not notes: continue

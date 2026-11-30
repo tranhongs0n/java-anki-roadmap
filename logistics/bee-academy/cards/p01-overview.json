@@ -554,6 +554,7 @@
   {
    "front": "Lỗi trọng yếu CE2 của P01 là gì?",
    "back": "Hứa giá hoặc thời gian theo xu hướng thay vì báo giá thực",
+   "example": "<b>Sai (CE2):</b> Sales nói \"lô FCL đi Hamburg khoảng 1.200 USD, 25 ngày\" chỉ vì \"lần trước cũng thế\". Giá phải do Pricing báo, lịch do hãng xác nhận — khách lập kế hoạch trên con số hứa sai thì phát sinh tranh chấp và trễ.<br><b>Đúng:</b> \"Chi phí chỉ là xu hướng, tùy tuyến/lô hàng/phụ phí/mùa vụ; em để Pricing báo giá rồi báo lại.\"",
    "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
    "section": "P01",
    "tokens": [
