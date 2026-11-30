@@ -1,0 +1,16 @@
+{
+ "deck": "Logistics::Bee Academy::Chứng từ::00 Tổng quan chứng từ",
+ "tags": [
+  "topic::chung-tu"
+ ],
+ "cards": [
+  {
+   "front": "C/O là chứng từ dùng để chứng minh điều gì?",
+   "back": "Xuất xứ hàng hóa.",
+   "extra": "C/O (Certificate of Origin) nằm cùng nhóm với chứng từ kiểm dịch, hun trùng và MSDS trong bộ chứng từ lô xuất. C/O do cơ quan có thẩm quyền cấp, không do forwarder tự lập.",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "hash": "d21a919b56cdac8030589b33ec5a193b"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "deck": "Logistics::Bee Academy::Chứng từ::04 Vai trò & lỗi trọng yếu",
+ "tags": [
+  "topic::chung-tu"
+ ],
+ "cards": [
+  {
+   "front": "Bộ phận Bee nào phối hợp thu xếp và đối chiếu C/O?",
+   "back": "HQ và Docs.",
+   "extra": "Slide 20 xếp HQ và Docs vào ô bộ phận liên quan của nhóm 'C/O, chứng từ khác'. C/O do cơ quan có thẩm quyền cấp; mọi thắc mắc chuyên môn về C/O phải chuyển cho HQ.",
+   "source": "Bee Academy P02 — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "hash": "0fa8f8682816adeda501cdb1d6e865b7"
+  }
+ ]
+}
