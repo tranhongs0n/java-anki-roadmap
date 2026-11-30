@@ -99,8 +99,8 @@
   },
   {
    "front": "Nhóm D khác nhóm C ở điểm nào về rủi ro?",
-   "back": "Nhóm D: người bán chịu rủi ro đến nơi đến",
-   "extra": "DAP, DPU và DDP đều bắt người bán chịu rủi ro và chi phí đến địa điểm đích. Nhóm C chỉ trả cước, còn rủi ro chuyển từ nơi đi.",
+   "back": "Nhóm C: rủi ro chuyển ở nơi đi; nhóm D: người bán chịu rủi ro đến nơi đến",
+   "extra": "Cả hai nhóm đều có người bán trả cước tới nơi đến; khác biệt nằm ở thời điểm chuyển rủi ro. Hàng hỏng giữa biển là rủi ro của người mua theo CIF, nhưng vẫn là rủi ro của người bán theo DAP, DPU hoặc DDP.",
    "source": "Bee Academy — slide 9 (PDF tr.9)",
    "section": "P02",
    "tokens": [
