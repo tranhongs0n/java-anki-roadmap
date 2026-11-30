@@ -7,7 +7,7 @@
  ],
  "cards": [
   {
-   "front": "Xe trong ảnh số 1 là xe gì?",
+   "front": "Đây là xe gì?",
    "back": "Đầu kéo + sơ-mi rơ-moóc",
    "extra": "Chở container 20/40 feet; hỏi loại cont, điểm lấy rỗng, đóng hàng và hạ bãi.",
    "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
@@ -15,10 +15,11 @@
    "tokens": [
     "Đầu kéo + sơ-mi rơ-moóc"
    ],
-   "front_image": ""
+   "front_image": "",
+   "hash": "36c1b804f3ed52d63f80944665345480"
   },
   {
-   "front": "Xe trong ảnh số 2 là xe gì?",
+   "front": "Đây là xe gì?",
    "back": "Xe tải thùng kín",
    "extra": "Chở hàng lẻ, kiện, pallet giao nội thành; hỏi trọng lượng, số pallet và giờ cấm tải.",
    "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
@@ -26,10 +27,11 @@
    "tokens": [
     "Xe tải thùng kín"
    ],
-   "front_image": ""
+   "front_image": "",
+   "hash": "5e027b8ca42cce10319971b9b77e5756"
   },
   {
-   "front": "Xe trong ảnh số 3 là xe gì?",
+   "front": "Đây là xe gì?",
    "back": "Xe tải mui bạt",
    "extra": "Chở hàng cồng kềnh, bốc dỡ bên hông; hỏi kích thước kiện và cách bốc dỡ.",
    "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
@@ -37,10 +39,11 @@
    "tokens": [
     "Xe tải mui bạt"
    ],
-   "front_image": ""
+   "front_image": "",
+   "hash": "2e1b5632ff8419641764a93eeac9af60"
   },
   {
-   "front": "Xe trong ảnh số 4 là xe gì?",
+   "front": "Đây là xe gì?",
    "back": "Xe lạnh",
    "extra": "Chở hàng cần nhiệt độ; hỏi nhiệt độ và thời gian giữ lạnh.",
    "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
@@ -48,10 +51,11 @@
    "tokens": [
     "Xe lạnh"
    ],
-   "front_image": ""
+   "front_image": "",
+   "hash": "05a2883d7fa63c08e5142473e057e10e"
   },
   {
-   "front": "Xe trong ảnh số 5 là xe gì?",
+   "front": "Đây là xe gì?",
    "back": "Xe chuyên dụng (moóc sàn thấp, xe bồn…)",
    "extra": "Chở hàng quá khổ, quá tải, hàng lỏng; hỏi kích thước, trọng lượng và giấy phép lưu hành.",
    "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
@@ -59,7 +63,8 @@
    "tokens": [
     "Xe chuyên dụng (moóc sàn thấp, xe bồn…)"
    ],
-   "front_image": ""
+   "front_image": "",
+   "hash": "72bb431d31552c3ce89588357954b798"
   }
  ]
 }
