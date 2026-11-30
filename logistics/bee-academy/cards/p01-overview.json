@@ -211,11 +211,22 @@
   },
   {
    "front": "Khi nhận lô hàng, câu hỏi nào buộc phải xác định người xác minh?",
-   "back": "Còn thiếu gì, hỏi ai?",
+   "back": "Hỏi ai?",
    "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
    "section": "P01",
    "tokens": [
     "Còn thiếu gì, hỏi ai?"
+   ],
+   "extra": "Câu hỏi thứ 5 trong 5 câu nhận diện lô hàng gồm hai nửa: \"Còn thiếu gì?\" chỉ ra thông tin cần xác minh; \"Hỏi ai?\" chỉ ra người xác minh. Cả hai được ghi vào Phiếu nhận diện phương án vận tải (slide 2). Bỏ sót một nửa thì phương án chốt trên phỏng đoán — đó là CE3 (slide 26)."
+  },
+  {
+   "front": "Khi nhận lô hàng, câu hỏi nào xác định thông tin cần xác minh?",
+   "back": "Còn thiếu gì?",
+   "extra": "Câu hỏi thứ 5 trong 5 câu nhận diện lô hàng gồm hai nửa: \"Còn thiếu gì?\" chỉ ra thông tin cần xác minh; \"Hỏi ai?\" chỉ ra người xác minh. Cả hai được ghi vào Phiếu nhận diện phương án vận tải (slide 2). Bỏ sót một nửa thì phương án chốt trên phỏng đoán — đó là CE3 (slide 26).",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [
+    "Còn thiếu gì → thông tin cần xác minh"
    ]
   },
   {
