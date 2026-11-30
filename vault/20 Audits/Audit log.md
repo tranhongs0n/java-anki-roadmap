@@ -176,3 +176,8 @@ Front có prefix "Effective Java Item 68" — số item của sách không phả
 ### 2026-11-29 — bài bit masking
 
 Giữ thẻ đọc bit `jv-70-375459ceed`. Thay thẻ gộp `jv-70-ba5df2c082` (Back là danh sách, Extra nhét cả 4 công thức) bằng 5 thẻ atomic: set `jv-0001-ad5c659ba9`, clear `jv-0001-423d0d3ff1`, toggle `jv-0001-8a3323ff33`, trích kênh đỏ ARGB `jv-0001-dc325e7fdb`, và lý do gói flag `jv-0001-fab30be218`. Mọi công thức đã chạy javac; EnumSet/BitSet giữ nguyên (đã có thẻ riêng).
+
+
+### 2026-11-30 — bulk xoá prefix "Effective Java Item N" khỏi Front
+
+108 thẻ EJ3E có prefix số item trong Front (nguồn đã có trong Source). 107 thẻ đổi Front in-place và đổi luôn CardKey để giữ nguyên note id/history; repo `cards/ej3e-*.json` cập nhật theo. Thẻ `jv-4003-cf9d564a09` (note 1795746563625, Item 11, reps 0) sau khi bỏ prefix trùng hẳn với `jv-3017-71d55eefd2` (note 1795745335423, Thinking in Java ch17, reps 0) trong Collections::Map; contract equals/hashCode cũng đã có `jv-3017-41de2f3f2e`. Đã xoá thẻ EJ trùng và entry repo, giữ thẻ TiJ.
