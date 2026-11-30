@@ -1,0 +1,96 @@
+{
+ "deck": "Logistics::Incoterms::00 Tên viết tắt",
+ "tags": [
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "EXW là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Ex Works",
+   "extra": "Nghĩa đen: 'tại xưởng' — hàng sẵn ở cơ sở người bán, chưa bốc lên xe. Nhóm E, luôn ghi kèm địa điểm: EXW <named place> Incoterms® 2020.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "a6bdcb94d8dedb4a4ccf2d395fd7749f"
+  },
+  {
+   "front": "FCA là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Free Carrier",
+   "extra": "Nghĩa đen: 'giao cho người chuyên chở' — nhóm F, dùng được mọi phương thức, kể cả air và container.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "5a31357cab9849a7d6fae1a2033b2a5c"
+  },
+  {
+   "front": "FAS là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Free Alongside Ship",
+   "extra": "Nghĩa đen: 'dọc mạn tàu' — nhóm F, chỉ đường biển/thủy nội địa; hàng được đặt dọc mạn tàu ở cảng đi.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "06035cecbe7e7a24d887ba495e99cd17"
+  },
+  {
+   "front": "FOB là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Free on Board",
+   "extra": "Nghĩa đen: 'trên tàu' — nhóm F, chỉ đường biển; rủi ro chuyển khi hàng xếp lên tàu ở cảng đi.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "96c38a60d1679325d8b2753a0bb534f2"
+  },
+  {
+   "front": "CFR là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Cost and Freight",
+   "extra": "Nghĩa đen: 'giá cộng cước' — nhóm C; người bán trả cước đến cảng đến nhưng không mua bảo hiểm.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "6a2c694e17ff0ffe4e99fdf055d2d69b"
+  },
+  {
+   "front": "CIF là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Cost, Insurance and Freight",
+   "extra": "Nghĩa đen: 'giá, bảo hiểm và cước' — nhóm C; thêm nghĩa vụ mua bảo hiểm tối thiểu ICC (C).",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "933a8677fdc34de198253e58d3117608"
+  },
+  {
+   "front": "CPT là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Carriage Paid To",
+   "extra": "Nghĩa đen: 'cước đã trả đến' — nhóm C, mọi phương thức; rủi ro chuyển khi giao cho người chuyên chở đầu tiên.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "de89008dad3ee12df938fc7baa888946"
+  },
+  {
+   "front": "CIP là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Carriage and Insurance Paid To",
+   "extra": "Nghĩa đen: 'cước và bảo hiểm đã trả đến' — nhóm C, mọi phương thức; bảo hiểm mức ICC (A).",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "f9873e7cb1107557d933c724656e1112"
+  },
+  {
+   "front": "DAP là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Delivered at Place",
+   "extra": "Nghĩa đen: 'giao tại nơi chỉ định' — nhóm D; hàng sẵn sàng dỡ, người mua dỡ và làm thủ tục nhập.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "341f0e492edcd4f298e63dabeb33614b"
+  },
+  {
+   "front": "DPU là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Delivered at Place Unloaded",
+   "extra": "Nghĩa đen: 'giao tại nơi đã dỡ' — nhóm D; chính người bán dỡ hàng tại địa điểm đích.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "aec5449e0f0bbcf50ddcb4cc4503231f"
+  },
+  {
+   "front": "DDP là viết tắt của cụm tiếng Anh nào trong Incoterms?",
+   "back": "Delivered Duty Paid",
+   "extra": "Nghĩa đen: 'giao đã nộp thuế' — nhóm D; người bán làm thủ tục nhập và nộp thuế ở nước mua.",
+   "source": "ICC Academy — Incoterms® 2020 Wallchart (https://academy.iccwbo.org/wp-content/uploads/2020/08/803E_Incoterms-2020-Wallchart-A4.pdf) | Bee Academy P02 — slide 9",
+   "section": "P02",
+   "hash": "a19ad39f29454ad329da24ab2fce04c6"
+  }
+ ]
+}

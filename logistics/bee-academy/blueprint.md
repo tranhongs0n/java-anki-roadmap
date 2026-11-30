@@ -84,3 +84,7 @@ walks the leaves in that order. Batch JSON lives in `cards/orderNN-*.json` with 
 matching leaf as `deck`, so a re-push cannot undo the placement.
 `python incoterms_study_order.py restore` moves every card back to the parent;
 `incoterms-order-state.json` records the original leaf and scheduling position.
+
+`00 Tên viết tắt` (11 cards, `order00-ten-viet-tat.json`) maps each Incoterms
+code to its full official English name; it sorts before `00 Tổng quan` so a new
+learner meets the names first. Full names verified against the ICC Incoterms 2020 wallchart.
