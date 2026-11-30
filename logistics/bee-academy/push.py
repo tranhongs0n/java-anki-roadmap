@@ -5,7 +5,7 @@ URL="http://127.0.0.1:8765"
 def anki(a,p=None):
     q=urllib.request.Request(URL,data=json.dumps({"action":a,"version":6,"params":p or {}}).encode(),headers={"Content-Type":"application/json"})
     return json.load(urllib.request.urlopen(q,timeout=30))
-FIELD_KEYS={"example":"Example","front_image":"FrontImage","back_image":"BackImage"}
+FIELD_KEYS={"example":"Example","extra":"Extra","front_image":"FrontImage","back_image":"BackImage"}
 def norm(s): return re.sub(r"\s+"," ",re.sub("<[^>]+>","",s)).strip().lower()
 def main():
     cfg=anki("getDeckConfig",{"deck":"Logistics::VNM 00 Tổng quan"})["result"]["id"]

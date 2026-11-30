@@ -424,6 +424,8 @@
   {
    "front": "Sân bay hàng hóa phía Nam được P01 nêu tên là gì?",
    "back": "Tân Sơn Nhất",
+   "extra": "P01 lists three cargo airports: Nội Bài (north), Tân Sơn Nhất (south), Đà Nẵng (central). For a shipment originating in the south, Tân Sơn Nhất is the named airport — choosing Nội Bài or Đà Nẵng would send the truck to the wrong city.",
+   "example": "<b>Tình huống:</b> Lô vải mẫu 20 kg từ TP.HCM đi Paris trong 3 ngày → xe tải nhỏ giao ra kho hàng hóa Tân Sơn Nhất; không điều xe ra Nội Bài (miền Bắc) hay Đà Nẵng (miền Trung).",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
    "tokens": [
