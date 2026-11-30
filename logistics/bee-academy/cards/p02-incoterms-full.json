@@ -1,0 +1,880 @@
+{
+ "deck": "Logistics::Bee Academy::P02 Incoterms & chứng từ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02"
+ ],
+ "cards": [
+  {
+   "front": "Để phân chia chi phí của một lô hàng theo Incoterms, Bee dùng sản phẩm nào?",
+   "back": "Bảng phân chia chi phí theo Incoterms",
+   "extra": "Mỗi khoản trong bảng ghi rõ chặng phát sinh, bên trả và việc Bee có làm hay không. Bảng này là một trong hai sản phẩm chính của module nền tảng về Incoterms.",
+   "source": "Bee Academy — slide 2 (PDF tr.2)",
+   "section": "P02",
+   "tokens": [
+    "Bảng phân chia chi phí theo Incoterms"
+   ]
+  },
+  {
+   "front": "Để tìm sai lệch và ghi hậu quả trong bộ chứng từ, Bee dùng sản phẩm nào?",
+   "back": "Phiếu đối chiếu chứng từ",
+   "extra": "Phiếu đối chiếu ghi sai lệch, giá trị đúng phải là gì và hậu quả nếu bỏ sót. Đây là sản phẩm dùng trước khi phát hành vận đơn.",
+   "source": "Bee Academy — slide 2 (PDF tr.2)",
+   "section": "P02",
+   "tokens": [
+    "Phiếu đối chiếu chứng từ"
+   ]
+  },
+  {
+   "front": "Incoterms xác định rủi ro chuyển sang người mua ở điểm nào?",
+   "back": "Tại điểm giao hàng đã chọn trong điều kiện",
+   "extra": "Người bán và người mua chọn một điều kiện rồi ghi trong hợp đồng. Điểm đó quyết định chặng hàng nào thuộc rủi ro của ai, không phải lúc nào cũng là nơi đến.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Rủi ro chuyển sang người mua ở điểm nào"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định ai trả chi phí từng chặng không?",
+   "back": "Có",
+   "extra": "Quy tắc này cho phép lập bảng phân chia chi phí: xe ra cảng, phí cảng, cước biển và phí đầu nhập được gán cho bên mua hoặc bên bán tùy điều kiện.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Ai trả chi phí chặng nào"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định ai làm thủ tục xuất khẩu, nhập khẩu không?",
+   "back": "Có",
+   "extra": "Nghĩa vụ làm thủ tục là một phần của mỗi điều kiện. Ví dụ EXW bắt người mua làm thủ tục xuất, còn DDP bắt người bán làm thủ tục nhập.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Ai làm thủ tục xuất khẩu, nhập khẩu"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định giá bán và phương thức thanh toán không?",
+   "back": "Không",
+   "extra": "Giá và cách trả tiền là thỏa thuận thương mại riêng trong hợp đồng. Incoterms chỉ chuẩn hóa nghĩa vụ giao hàng, chi phí, rủi ro và thủ tục.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Giá bán, phương thức thanh toán"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định luật áp dụng và xử lý vi phạm hợp đồng không?",
+   "back": "Không",
+   "extra": "Đây là nội dung của điều khoản pháp lý trong hợp đồng, không phải phạm vi của Incoterms.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Xử lý vi phạm, luật áp dụng"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định bắt buộc chọn hãng tàu hoặc forwarder nào không?",
+   "back": "Không",
+   "extra": "Việc chọn hãng tàu hay forwarder nằm ở thỏa thuận và thực tế booking. Incoterms chỉ nói bên nào chịu chi phí và tổ chức chặng đó.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Chọn hãng tàu, forwarder nào"
+   ]
+  },
+  {
+   "front": "Ai ban hành bộ quy tắc Incoterms?",
+   "back": "ICC (International Chamber of Commerce)",
+   "extra": "Incoterms là bộ quy tắc thương mại do ICC ban hành, không phải luật của một quốc gia. Khi hợp đồng dẫn chiếu, bộ quy tắc này mới áp dụng cho các bên.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms do ICC ban hành"
+   ]
+  },
+  {
+   "front": "Phiên bản Incoterms nên ghi trong hợp đồng hiện nay là gì?",
+   "back": "Incoterms® 2020",
+   "extra": "Ghi phiên bản tránh tranh chấp khi quy tắc thay đổi giữa các năm. Phiên bản 2020 đang được dùng phổ biến và phải đi kèm tên điều kiện cùng địa điểm.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms® 2020"
+   ]
+  },
+  {
+   "front": "Với điều kiện nhóm F, địa điểm trong Incoterms là nơi đi hay nơi đến?",
+   "back": "Nơi đi",
+   "extra": "FOB Cát Lái nghĩa là Cát Lái là nơi người bán giao hàng lên tàu. Ghi nhầm nơi đến sẽ sai điểm chuyển rủi ro.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "Nhóm F: địa điểm là nơi đi"
+   ]
+  },
+  {
+   "front": "Với điều kiện nhóm C hoặc D, địa điểm trong Incoterms là nơi đi hay nơi đến?",
+   "back": "Nơi đến",
+   "extra": "CIF Rotterdam hay DAP kho người mua đều dùng địa điểm đến. Điểm này cần cụ thể: tên cảng hoặc địa chỉ kho, không chỉ ghi tên quốc gia.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "Nhóm C, D: địa điểm là nơi đến"
+   ]
+  },
+  {
+   "front": "Vì sao không nên ghi điều kiện chỉ là “FOB”?",
+   "back": "Thiếu địa điểm và phiên bản",
+   "extra": "Cách đúng là FOB Cát Lái, Việt Nam – Incoterms® 2020. Thiếu địa điểm thì không xác định được nơi giao hàng và nơi chuyển rủi ro.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "\"fob\" →thiếu địa điểm, phiên bản"
+   ]
+  },
+  {
+   "front": "Vì sao không nên ghi điều kiện chỉ là “CIF 2020”?",
+   "back": "Thiếu cảng đến",
+   "extra": "Cách đúng là CIF Rotterdam, Netherlands – Incoterms® 2020. CIF là nhóm C nên bắt buộc có tên cảng đến.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "\"cif 2020\" →thiếu cảng đến"
+   ]
+  },
+  {
+   "front": "Vì sao ghi “DAP Hà Lan” là quá rộng?",
+   "back": "Cần ghi địa chỉ kho người mua",
+   "extra": "DAP là nhóm D, địa điểm phải là nơi đến cụ thể. Ghi cả tên nước không đủ để xác định nơi giao hàng và nghĩa vụ dỡ hàng.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "\"dap hà lan\" →địa điểm quá rộng"
+   ]
+  },
+  {
+   "front": "Nhóm E trong Incoterms giao hàng ở đâu?",
+   "back": "Tại cơ sở của người bán",
+   "extra": "EXW là điều kiện nhóm E. Hàng sẵn sàng tại kho hoặc nhà máy của người bán, chưa bốc lên xe; người mua lo gần như mọi chặng sau đó.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người bán giao tại cơ sở mình"
+   ]
+  },
+  {
+   "front": "Với nhóm F, ai thuê người chuyên chở và trả cước chính?",
+   "back": "Người mua",
+   "extra": "FCA, FAS và FOB đều có người bán giao hàng cho phương thức do người mua thuê. Người mua vì thế trả cước chính.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người mua trả cước chính"
+   ]
+  },
+  {
+   "front": "Với nhóm C, người bán trả cước đến đâu?",
+   "back": "Đến nơi đến",
+   "extra": "CFR, CIF, CPT và CIP đều có người bán trả cước chính đến địa điểm đã ghi, dù rủi ro đã chuyển ở nơi đi.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người bán trả cước đến nơi đến"
+   ]
+  },
+  {
+   "front": "Với nhóm C, rủi ro chuyển sang người mua ở đâu?",
+   "back": "Ở nơi đi",
+   "extra": "Đây là điểm dễ nhầm nhất: người bán trả cước đến nơi đến nhưng rủi ro không đi theo cước. Với CIF/CFR, rủi ro chuyển khi hàng lên tàu ở cảng đi.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "rủi ro đã chuyển ở nơi đi"
+   ]
+  },
+  {
+   "front": "Nhóm D khác nhóm C ở điểm nào về rủi ro?",
+   "back": "Nhóm D: người bán chịu rủi ro đến nơi đến",
+   "extra": "DAP, DPU và DDP đều bắt người bán chịu rủi ro và chi phí đến địa điểm đích. Nhóm C chỉ trả cước, còn rủi ro chuyển từ nơi đi.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người bán chịu rủi ro, chi phí đến nơi đến"
+   ]
+  },
+  {
+   "front": "FAS dùng được cho phương thức vận tải nào?",
+   "back": "Đường biển hoặc thủy nội địa",
+   "extra": "FAS (Free Alongside Ship) yêu cầu đặt hàng dọc mạn tàu ở cảng đi, nên không dùng cho hàng máy bay.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "FAS, FOB, CFR, CIF"
+   ]
+  },
+  {
+   "front": "CFR dùng được cho phương thức vận tải nào?",
+   "back": "Đường biển hoặc thủy nội địa",
+   "extra": "CFR (Cost and Freight) gắn với hàng xếp lên tàu ở cảng đi. Với hàng air phải dùng CPT hoặc CIP.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "FAS, FOB, CFR, CIF"
+   ]
+  },
+  {
+   "front": "EXW, FCA, CPT, CIP, DAP, DPU và DDP dùng cho phương thức nào?",
+   "back": "Mọi phương thức vận tải",
+   "extra": "Các điều kiện này không gắn riêng với tàu biển, nên dùng được cho đường bộ, air, đường sắt và đa phương thức.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Mọi phương thức: EXW, FCA, CPT, CIP, DAP, DPU, DDP"
+   ]
+  },
+  {
+   "front": "Hàng máy bay nên dùng điều kiện nào thay vì FOB?",
+   "back": "FCA (Free Carrier)",
+   "extra": "FOB (Free On Board) chỉ dùng cho đường biển hoặc thủy nội địa. Với air, điểm giao là người chuyên chở do người mua thuê, nên dùng FCA.",
+   "source": "Bee Academy — slide 14 (PDF tr.14)",
+   "section": "P02",
+   "tokens": [
+    "nên là FCA Tân Sơn Nhất"
+   ]
+  },
+  {
+   "front": "Vì sao EXW có thể không phù hợp với người mua nước ngoài?",
+   "back": "Người mua khó tự làm thủ tục xuất tại nước bán",
+   "extra": "EXW (Ex Works) bắt người mua lo thủ tục xuất khẩu ở Việt Nam. Với người mua ở nước ngoài, nên hỏi lại xem FCA có phù hợp hơn không.",
+   "source": "Bee Academy — slide 14 (PDF tr.14)",
+   "section": "P02",
+   "tokens": [
+    "người mua nước ngoài khó tự làm ở Việt Nam"
+   ]
+  },
+  {
+   "front": "EXW: ai trả cước chính?",
+   "back": "Người mua",
+   "extra": "EXW (Ex Works) giao hàng tại cơ sở người bán. Mọi chặng sau điểm đó, kể cả cước chính, thuộc nghĩa vụ của người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "EXW Mua Mua"
+   ]
+  },
+  {
+   "front": "FCA: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi giao hàng cho người chuyên chở tại nơi chỉ định",
+   "extra": "FCA (Free Carrier) là điều kiện mọi phương thức. Người bán làm thủ tục xuất nhưng rủi ro chuyển ngay khi giao cho carrier do người mua thuê.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Giao cho người chuyên chở tại nơi chỉ định"
+   ]
+  },
+  {
+   "front": "FAS: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng đặt dọc mạn tàu ở cảng đi",
+   "extra": "FAS (Free Alongside Ship) không đưa hàng lên tàu. Người bán chỉ cần đặt hàng dọc mạn tàu; sau đó rủi ro thuộc người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đặt dọc mạn tàu ở cảng đi"
+   ]
+  },
+  {
+   "front": "FOB: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng đã xếp lên tàu ở cảng đi",
+   "extra": "FOB (Free On Board) là nhóm F: người bán làm thủ tục xuất và xếp hàng lên tàu. Từ thời điểm hàng lên tàu, rủi ro thuộc người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đã xếp lên tàu ở cảng đi"
+   ]
+  },
+  {
+   "front": "CFR: ai trả cước chính?",
+   "back": "Người bán",
+   "extra": "CFR (Cost and Freight) là nhóm C: người bán trả cước đến cảng đến nhưng rủi ro vẫn chuyển ở cảng đi khi hàng lên tàu.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "CFR Bán Bán"
+   ]
+  },
+  {
+   "front": "CPT: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi giao hàng cho người chuyên chở đầu tiên",
+   "extra": "CPT (Carriage Paid To) là nhóm C dùng cho mọi phương thức. Người bán trả cước đến nơi đến, nhưng rủi ro chuyển từ người chuyên chở đầu tiên.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Giao cho người chuyên chở đầu tiên"
+   ]
+  },
+  {
+   "front": "CIP: mức bảo hiểm người bán phải mua là gì?",
+   "back": "ICC (A)",
+   "extra": "CIP (Carriage and Insurance Paid To) bắt người bán mua bảo hiểm ở mức ICC (A), cao hơn mức tối thiểu của CIF.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "CIP Bán Bán Bán · ICC (A)"
+   ]
+  },
+  {
+   "front": "DPU khác DAP ở nghĩa vụ dỡ hàng thế nào?",
+   "back": "DPU: người bán dỡ hàng; DAP: người mua dỡ",
+   "extra": "Với DAP (Delivered at Place), hàng đến nơi chỉ định và sẵn sàng dỡ, người mua dỡ. Với DPU (Delivered at Place Unloaded), người bán phải dỡ xuống.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đến nơi chỉ định, đã dỡ xuống"
+   ]
+  },
+  {
+   "front": "DDP: ai làm thủ tục và nộp thuế nhập khẩu?",
+   "back": "Người bán",
+   "extra": "DDP (Delivered Duty Paid) là nghĩa vụ lớn nhất của người bán: người bán làm cả thủ tục nhập và nộp thuế tại nước người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "DDP Bán Bán – Bán"
+   ]
+  },
+  {
+   "front": "CIF: mức bảo hiểm tối thiểu người bán phải mua là gì?",
+   "back": "ICC (C)",
+   "extra": "CIF (Cost, Insurance and Freight) bắt người bán mua bảo hiểm ở mức tối thiểu ICC (C). Người mua vẫn được quyền đòi bồi thường từ bảo hiểm đó.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "CIF Bán Bán Bán · tối thiểu ICC (C)"
+   ]
+  },
+  {
+   "front": "CFR: hàng hỏng giữa biển thì rủi ro thuộc ai?",
+   "back": "Người mua",
+   "extra": "CFR (Cost and Freight) chuyển rủi ro khi hàng lên tàu ở cảng đi. Người bán chỉ trả cước đến cảng đến, không chịu rủi ro giữa biển.",
+   "source": "Bee Academy — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "rủi ro của người mua"
+   ]
+  },
+  {
+   "front": "CIF: hàng hỏng giữa biển thì ai đòi bồi thường từ bảo hiểm?",
+   "back": "Người mua",
+   "extra": "Dù người bán đã mua bảo hiểm theo CIF (Cost, Insurance and Freight), rủi ro đã chuyển ở cảng đi. Người mua là bên đòi bồi thường.",
+   "source": "Bee Academy — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "người mua đòi bồi thường từ bảo hiểm người bán đã mua"
+   ]
+  },
+  {
+   "front": "CIF: người bán trả cước đến đâu?",
+   "back": "Cảng đến",
+   "extra": "CIF (Cost, Insurance and Freight) tách chi phí và rủi ro: người bán trả cước tàu đến Rotterdam nhưng rủi ro chuyển khi hàng lên tàu ở cảng đi.",
+   "source": "Bee Academy — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "Người bán trả đến nơi đến: cước tàu đến Rotterdam"
+   ]
+  },
+  {
+   "front": "CFR, CIF, CPT và CIP thường ghi điều kiện cước gì trên vận đơn?",
+   "back": "FREIGHT PREPAID",
+   "extra": "Nhóm C có người bán trả cước chính, nên vận đơn ghi prepaid. Đây là cơ hội để Bee bán cước cho người bán.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "CFR, CIF, CPT, CIP Người bán FREIGHT PREPAID"
+   ]
+  },
+  {
+   "front": "DAP, DPU và DDP thường ghi điều kiện cước gì trên vận đơn?",
+   "back": "FREIGHT PREPAID",
+   "extra": "Nhóm D có người bán lo đến nơi đến, nên cước chính được trả trước. Bee cần chuẩn bị đại lý đầu nhập cho chặng này.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "DAP, DPU, DDP Người bán FREIGHT PREPAID"
+   ]
+  },
+  {
+   "front": "Khi Bee có cơ hội bán cước cho người bán?",
+   "back": "Khi điều kiện thuộc nhóm C",
+   "extra": "Với CFR, CIF, CPT, CIP, người bán chọn forwarder và trả cước chính. Với nhóm F, người mua là bên trả cước nên Bee thường bán dịch vụ xe, hải quan và phí đầu xuất.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "Người bán chọn forwarder: cơ hội bán cước của Bee"
+   ]
+  },
+  {
+   "front": "Khi Bee cần chuẩn bị đại lý đầu nhập?",
+   "back": "Khi điều kiện thuộc nhóm D",
+   "extra": "DAP, DPU và DDP bắt người bán lo đến nơi đến. Bee cần có đại lý ở đầu nhập để xử lý thủ tục, giao hàng hoặc nghĩa vụ thuế theo điều kiện.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "cần đại lý đầu nhập của Bee"
+   ]
+  },
+  {
+   "front": "Chi phí chờ xe thuộc chặng nào của lô xuất?",
+   "back": "Nội địa đầu xuất",
+   "extra": "Chờ xe phát sinh trước khi hàng đến cảng, cùng nhóm với cước xe, nâng hạ và lấy rỗng. Đây là chặng dễ bị bỏ sót khi lập bảng chi phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Cước xe, nâng hạ, lấy rỗng, chờ xe"
+   ]
+  },
+  {
+   "front": "Phí kiểm hóa thuộc chặng nào của lô xuất?",
+   "back": "Thủ tục xuất",
+   "extra": "Kiểm hóa chỉ phát sinh nếu cơ quan hải quan yêu cầu. Khi lập bảng chi phí, khoản này nằm cùng nhóm với phí khai hải quan và lệ phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Phí khai hải quan, kiểm hóa (nếu có), lệ phí"
+   ]
+  },
+  {
+   "front": "Phí seal thuộc chặng nào của lô xuất?",
+   "back": "Phí cảng đi",
+   "extra": "Seal niêm phong sau khi đóng hàng và nằm trong nhóm phí cảng đi cùng THC, phí vận đơn và khai báo trước.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "THC, phí vận đơn, seal, khai báo trước"
+   ]
+  },
+  {
+   "front": "Phí khai báo trước phát sinh khi nào?",
+   "back": "Khi tuyến yêu cầu",
+   "extra": "Không phải tuyến nào cũng có phí khai báo trước. Đây là khoản nằm ở cảng đi và tùy yêu cầu của hãng tàu hoặc tuyến.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "khai báo trước (tuyến yêu cầu)"
+   ]
+  },
+  {
+   "front": "Cước biển thường đi kèm những phụ phí nào?",
+   "back": "BAF, LSS, PSS và GRI",
+   "extra": "Cước quốc tế không chỉ là giá cước biển. Các phụ phí nhiên liệu và mùa cao điểm có thể làm tổng chi phí lô hàng thay đổi theo tuyến và thời điểm.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Cước biển + phụ phí: BAF, LSS, PSS, GRI"
+   ]
+  },
+  {
+   "front": "Phí lệnh giao hàng D/O phát sinh ở chặng nào?",
+   "back": "Đầu nhập",
+   "extra": "D/O (Delivery Order) là phí lấy lệnh giao hàng ở cảng đến. Nó nằm cùng nhóm với THC đầu nhập, thủ tục, thuế và xe giao kho.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "THC, phí lệnh giao hàng (D/O), thủ tục, thuế, xe giao kho"
+   ]
+  },
+  {
+   "front": "Có nên học thuộc tên và mức phí cụ thể của từng hãng tàu không?",
+   "back": "Không",
+   "extra": "Tên và mức phí thay đổi theo hãng tàu, cảng và tuyến. Người mới cần nắm nhóm phí và chặng phát sinh để hỏi đúng người, không cần thuộc con số.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Tên, mức phí thay đổi theo hãng tàu, cảng, tuyến"
+   ]
+  },
+  {
+   "front": "PSS là phí gì?",
+   "back": "PSS (Peak Season Surcharge) — phụ phí mùa cao điểm",
+   "extra": "Hãng tàu áp dụng PSS theo mùa và tuyến khi nhu cầu đặt chỗ tăng. Khi báo giá, cần hỏi xem PSS đã được tính vào cước hay chưa.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "PSS/GRI Mùa cao điểm / tăng giá chung"
+   ]
+  },
+  {
+   "front": "GRI là phí gì?",
+   "back": "GRI (General Rate Increase) — tăng giá chung",
+   "extra": "GRI là thông báo tăng cước chung của hãng tàu, thường áp dụng theo tuyến và thời điểm. Nó khác phụ phí nhiên liệu vì đến từ điều chỉnh giá, không phải giá dầu.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "PSS/GRI Mùa cao điểm / tăng giá chung"
+   ]
+  },
+  {
+   "front": "B/L fee phát sinh khi nào?",
+   "back": "Khi phát hành vận đơn",
+   "extra": "B/L (Bill of Lading) fee là phí chứng từ do hãng tàu hoặc Bee thu khi phát hành vận đơn. Sửa vận đơn sau đó có thể phát sinh thêm phí sửa.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "B/L fee Phí chứng từ Phát hành vận đơn"
+   ]
+  },
+  {
+   "front": "Phí chờ xe thường đến từ đâu?",
+   "back": "Chậm trễ trong khai thác",
+   "extra": "Chờ xe nằm trong nhóm phí đầu xuất. Kế hoạch xe, giờ cắt và thời gian đóng hàng không khớp nhau là nguyên nhân thường gặp.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "chờ xe) thường đến từ chậm trễ và sai sót"
+   ]
+  },
+  {
+   "front": "Ai có thể ngăn phí phát sinh như DEM, DET hoặc sửa chứng từ?",
+   "back": "Mọi bộ phận trong hành trình",
+   "extra": "DEM (Demurrage), DET (Detention) và phí sửa chứng từ thường đến từ chậm trễ hoặc sai sót. Sales, Cus, Docs, HQ và Trucking đều có điểm kiểm soát để tránh các khoản này.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "mọi bộ phận đều ngăn được"
+   ]
+  },
+  {
+   "front": "Hợp đồngSales Contract ghi những thông tin chính nào?",
+   "back": "Hàng, giá, Incoterms và thanh toán",
+   "extra": "Sales đọc Incoterms trên hợp đồng trước khi báo giá. Nếu điều kiện hoặc địa điểm ghi sai, toàn bộ bảng phân chia chi phí về sau sẽ sai theo.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Hàng, giá, Incoterms, thanh toán"
+   ]
+  },
+  {
+   "front": "Phiếu đóng gói có nội dung chính gì?",
+   "back": "Số kiện, trọng lượng tịnh, cả bì và thể tích",
+   "extra": "Packing List do người bán lập. HQ, Docs và Trucking dùng phiếu này để đối chiếu số kiện, trọng lượng và cách xếp xe.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Số kiện, trọng lượng tịnh, cả bì, thể tích"
+   ]
+  },
+  {
+   "front": "Ai xác nhận booking trong lô xuất?",
+   "back": "Hãng tàu hoặc Bee",
+   "extra": "Booking xác nhận ghi tàu, chuyến, loại container và giờ cắt. Cus dùng thông tin này để kiểm soát việc đóng hàng và chứng từ.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Booking xác nhận Hãng tàu / Bee"
+   ]
+  },
+  {
+   "front": "Tờ khai hải quan xuất do ai khai?",
+   "back": "Bee HQ",
+   "extra": "Tờ khai là chứng từ khai báo hàng xuất với hải quan. HQ là bộ phận Bee trực tiếp làm thủ tục này.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Tờ khai hải quan xuất Người khai (Bee HQ)"
+   ]
+  },
+  {
+   "front": "Ai phát hành vận đơn đường biển trong quy trình Bee?",
+   "back": "Hãng tàu hoặc Bee",
+   "extra": "B/L (Bill of Lading) ghi người gửi, người nhận, hàng, container và cước. Docs là bộ phận Bee đối chiếu nội dung này với các chứng từ khác.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Vận đơn (B/L) Hãng tàu / Bee"
+   ]
+  },
+  {
+   "front": "C/O và các chứng từ kiểm dịch, hun trùng, MSDS do ai cấp?",
+   "back": "Cơ quan cấp có thẩm quyền",
+   "extra": "C/O (Certificate of Origin), chứng từ kiểm dịch, hun trùng và MSDS (Material Safety Data Sheet) không do bên giao nhận tự lập. HQ và Docs cần phối hợp để thu xếp và đối chiếu.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "C/O, chứng từ khác Cơ quan cấp"
+   ]
+  },
+  {
+   "front": "Bộ phận Bee nào đọc Incoterms trên hợp đồng?",
+   "back": "Sales",
+   "extra": "Sales cần đọc đúng điều kiện và địa điểm trước khi báo giá, rồi lập bảng chi phí trong phạm vi Bee làm.",
+   "source": "Bee Academy — slide 20 (PDF tr.20)",
+   "section": "P02",
+   "tokens": [
+    "Sales đọc Incoterms"
+   ]
+  },
+  {
+   "front": "Vận đơn đường biển có chức năng biên lai nhận hàng của ai?",
+   "back": "Người chuyên chở",
+   "extra": "B/L (Bill of Lading) là biên lai do hãng tàu cấp khi nhận hàng. Chức năng này giúp người gửi chứng minh đã giao hàng cho tàu.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Biên lai nhận hàng"
+   ]
+  },
+  {
+   "front": "Vận đơn đường biển là bằng chứng của hợp đồng nào?",
+   "back": "Hợp đồng vận chuyển",
+   "extra": "B/L (Bill of Lading) không thay thế hợp đồng mua bán, mà là bằng chứng của hợp đồng vận chuyển giữa người gửi và hãng tàu.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "bằng chứng hợp đồng vận chuyển"
+   ]
+  },
+  {
+   "front": "Vận đơn đường biển có phải chứng từ sở hữu hàng không?",
+   "back": "Có",
+   "extra": "Khác với AWB (Air Waybill), B/L (Bill of Lading) là chứng từ sở hữu hàng. Người nhận cần xuất trình bản gốc hoặc dùng hình thức surrender/seaway theo điều kiện thanh toán.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "chứng từ sở hữu hàng"
+   ]
+  },
+  {
+   "front": "Original B/L được dùng khi nào?",
+   "back": "Khi chưa thanh toán hoặc có L/C",
+   "extra": "Original B/L (Bill of Lading) bắt người nhận xuất trình bản gốc để lấy hàng. Đây là cách bảo vệ quyền kiểm soát hàng khi người bán chưa nhận tiền.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "dùng khi chưa thanh toán, L/C"
+   ]
+  },
+  {
+   "front": "Surrender hoặc Seaway Bill được dùng khi nào?",
+   "back": "Khi người bán đã nhận tiền và hai bên tin tưởng",
+   "extra": "Surrender/Seaway Bill cho phép nhận hàng không cần bản gốc. Cách này chỉ phù hợp khi đã thanh toán và không cần chứng từ sở hữu làm bảo đảm.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Nhận hàng không cần bản gốc"
+   ]
+  },
+  {
+   "front": "Ai phát hành Master B/L?",
+   "back": "Hãng tàu",
+   "extra": "MBL (Master Bill of Lading) do hãng tàu phát hành cho forwarder. Đây là chứng từ ở chặng hãng tàu, khác với chứng từ forwarder phát hành cho chủ hàng.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Hãng tàu phát hành MBL cho forwarder"
+   ]
+  },
+  {
+   "front": "Ai phát hành House B/L?",
+   "back": "Bee hoặc forwarder",
+   "extra": "HBL (House Bill of Lading) do forwarder phát hành cho chủ hàng. Với lô do Bee điều phối, Bee là bên phát hành HBL.",
+   "source": "Bee Academy — slide 21 (PDF tr.21)",
+   "section": "P02",
+   "tokens": [
+    "Bee phát hành HBL cho chủ hàng"
+   ]
+  },
+  {
+   "front": "Tên và địa chỉ nào phải khớp giữa các chứng từ?",
+   "back": "Người bán, người mua và người nhận",
+   "extra": "Sai tên consignee dù chỉ một chữ cũng có thể khiến người nhận khó lấy hàng hoặc ngân hàng từ chối thanh toán theo L/C.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Tên, địa chỉ người bán, người mua, người nhận"
+   ]
+  },
+  {
+   "front": "Mô tả hàng nào phải khớp giữa các chứng từ?",
+   "back": "Tên hàng và mã hàng",
+   "extra": "Hóa đơn, phiếu đóng gói và vận đơn phải dùng cùng cách mô tả hàng. Khác tên hàng hoặc mã hàng dễ dẫn đến nghi ngờ sai lô hàng.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Tên hàng, mã hàng"
+   ]
+  },
+  {
+   "front": "Số kiện phải khớp giữa những chứng từ nào?",
+   "back": "Hóa đơn, phiếu đóng gói và vận đơn",
+   "extra": "Số kiện lệch giữa các chứng từ làm tờ khai và manifest không khớp. Hải quan đầu nhập có thể kiểm tra hoặc phạt.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Số kiện Hóa đơn, phiếu đóng gói, vận đơn"
+   ]
+  },
+  {
+   "front": "Trọng lượng phải khớp giữa những chứng từ nào?",
+   "back": "Phiếu đóng gói, vận đơn và VGM",
+   "extra": "VGM (Verified Gross Mass) là một trong ba nơi đối chiếu trọng lượng. Lệch trọng lượng dẫn đến sửa vận đơn và lệch tờ khai.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Trọng lượng Phiếu đóng gói, vận đơn, VGM"
+   ]
+  },
+  {
+   "front": "Thông tin Incoterms, cước và container phải khớp những gì?",
+   "back": "Điều kiện cước, số container và số seal",
+   "extra": "CIF (Cost, Insurance and Freight) phải ghi FREIGHT PREPAID, không phải collect. Số container hoặc seal sai là lỗi trọng yếu vì có thể giao nhầm hàng.",
+   "source": "Bee Academy — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms, cước, cont Điều kiện cước; số cont, seal"
+   ]
+  },
+  {
+   "front": "Nếu nháp vận đơn ghi “Nordic Apparels BV” thay vì “Nordic Apparel B.V.” thì sao?",
+   "back": "Người nhận khó nhận hàng; L/C có thể bị từ chối",
+   "extra": "Đây là lỗi sai tên consignee. Phải sửa đúng tên trên hóa đơn và phiếu đóng gói trước khi phát hành vận đơn.",
+   "source": "Bee Academy — slide 25 (PDF tr.25)",
+   "section": "P02",
+   "tokens": [
+    "Nordic Apparels BV Nordic Apparel B.V."
+   ]
+  },
+  {
+   "front": "Nếu nháp vận đơn ghi 1.205 cartons thay vì 1.250 cartons thì sao?",
+   "back": "Lệch tờ khai và manifest; hải quan đầu nhập có thể kiểm tra, phạt",
+   "extra": "Số kiện trên vận đơn phải khớp hóa đơn và phiếu đóng gói. Sai số kiện là lỗi trọng yếu vì liên quan trực tiếp đến hàng hóa thực nhận.",
+   "source": "Bee Academy — slide 25 (PDF tr.25)",
+   "section": "P02",
+   "tokens": [
+    "1.205 cartons 1.250 cartons"
+   ]
+  },
+  {
+   "front": "Nếu nháp vận đơn ghi 9.800 kg thay vì 9.000 kg thì sao?",
+   "back": "Lệch VGM và tờ khai; sửa vận đơn mất phí",
+   "extra": "Trọng lượng cả bì trên vận đơn phải lấy theo phiếu đóng gói. Lệch trọng lượng kéo theo lệch VGM (Verified Gross Mass) và phát sinh phí sửa chứng từ.",
+   "source": "Bee Academy — slide 25 (PDF tr.25)",
+   "section": "P02",
+   "tokens": [
+    "9.800 kg 9.000 kg (theo phiếu đóng gói)"
+   ]
+  },
+  {
+   "front": "Nếu lô CIF Rotterdam nhưng nháp vận đơn ghi FREIGHT COLLECT thì sao?",
+   "back": "Đại lý đầu nhập có thể thu cước người mua lần nữa, gây tranh chấp",
+   "extra": "CIF (Cost, Insurance and Freight) là nhóm C, cước do người bán trả. Vận đơn phải ghi FREIGHT PREPAID.",
+   "source": "Bee Academy — slide 25 (PDF tr.25)",
+   "section": "P02",
+   "tokens": [
+    "FREIGHT COLLECT FREIGHT PREPAID (CIF)"
+   ]
+  },
+  {
+   "front": "Nếu nháp vận đơn ghi số container SMLU 401243 7 thay vì SMLU 401234 7 thì sao?",
+   "back": "Sai số container; số kiểm tra không hợp lệ, đúng phải là 4",
+   "extra": "Số container gồm mã chủ, loại thiết bị, sê-ri và chữ số kiểm tra ISO 6346. Sai một ký tự làm sai chứng từ và có thể giao nhầm container.",
+   "source": "Bee Academy — slide 25 (PDF tr.25)",
+   "section": "P02",
+   "tokens": [
+    "SMLU 401243 7 SMLU 401234 7"
+   ]
+  },
+  {
+   "front": "Lỗi nào khi đối chiếu chứng từ được coi là trọng yếu?",
+   "back": "Sai điều kiện cước hoặc sai số container",
+   "extra": "Bỏ sót lỗi người nhận, số kiện hay trọng lượng vẫn cần sửa, nhưng sai cước hoặc số container bị coi là lỗi trọng yếu trong bài kiểm tra P02 và trong thực tế giao nhận.",
+   "source": "Bee Academy — slide 25 (PDF tr.25)",
+   "section": "P02",
+   "tokens": [
+    "Bỏ sót lỗi cước hoặc số cont = CE"
+   ]
+  },
+  {
+   "front": "Sales phải hỏi thông tin gì trước khi báo giá một lô xuất?",
+   "back": "Incoterms",
+   "extra": "Sales cần biết điều kiện, địa điểm và phiên bản để lập bảng chi phí đúng phạm vi Bee làm, đồng thời biết ai chọn forwarder.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Sales: hỏi Incoterms trước khi báo giá"
+   ]
+  },
+  {
+   "front": "Cus phải kiểm tra gì khi booking?",
+   "back": "Đúng bên trả cước và đúng điều kiện",
+   "extra": "Booking sai bên trả cước hoặc sai điều kiện sẽ làm vận đơn ghi sai Prepaid/Collect và gây tranh chấp tại đầu nhập.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Cus: booking đúng bên trả cước, đúng điều kiện"
+   ]
+  },
+  {
+   "front": "Docs đối chiếu gì trước khi phát hành vận đơn?",
+   "back": "5 thông tin và đúng Prepaid/Collect",
+   "extra": "Docs là bộ phận chịu trách nhiệm tìm sai lệch giữa hóa đơn, phiếu đóng gói và nháp vận đơn, đặc biệt là điều kiện cước.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Docs: đối chiếu 5 thông tin, đúng Prepaid/Collect"
+   ]
+  },
+  {
+   "front": "Incoterms ảnh hưởng thế nào đến trị giá khai báo?",
+   "back": "Incoterms là một căn cứ xác định trị giá khai báo",
+   "extra": "HQ cần đọc điều kiện và địa điểm trong hợp đồng. Câu hỏi về thuế, mã HS và C/O phải chuyển đúng bộ phận hải quan, không tự trả lời.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms ảnh hưởng trị giá khai báo"
+   ]
+  },
+  {
+   "front": "Trucking cần biết điều gì từ bảng phân chia chi phí?",
+   "back": "Chặng xe do bên nào trả",
+   "extra": "Dù xe ra cảng hay xe giao kho, Trucking cần biết bên trả để điều xe và lập chứng từ phù hợp, tránh thu nhầm cước.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Trucking: biết chặng xe do bên nào trả"
+   ]
+  },
+  {
+   "front": "Nói “CIF thì người bán chịu rủi ro đến cảng đến” sai ở đâu?",
+   "back": "Rủi ro chuyển khi hàng lên tàu ở cảng đi",
+   "extra": "CIF (Cost, Insurance and Freight) chỉ bắt người bán trả cước và mua bảo hiểm đến cảng đến. Nói người bán chịu rủi ro đến nơi đến là nhầm giữa chi phí và rủi ro.",
+   "source": "Bee Academy — slide 27 (PDF tr.27)",
+   "section": "P02",
+   "tokens": [
+    "Nói CIF người bán chịu rủi ro đến cảng đến"
+   ]
+  },
+  {
+   "front": "Bỏ sót sai lệch về người nhận, số kiện, cước hoặc số container có được không?",
+   "back": "Không — đó là lỗi trọng yếu",
+   "extra": "Những sai lệch này làm giao nhầm hàng, lệch chứng từ hoặc tranh chấp cước. Chúng phải được tìm và ghi đúng trước khi phát hành vận đơn.",
+   "source": "Bee Academy — slide 27 (PDF tr.27)",
+   "section": "P02",
+   "tokens": [
+    "Không phát hiện lỗi người nhận, số kiện, cước, số cont"
+   ]
+  },
+  {
+   "front": "Nhân viên được tự tư vấn thuế, mã HS hoặc C/O cho khách không?",
+   "back": "Không — chuyển cho bộ phận hải quan",
+   "extra": "Thuế, mã HS và C/O (Certificate of Origin) là nội dung chuyên môn của HQ. Tự trả lời dễ gây sai khai báo và trách nhiệm cho công ty.",
+   "source": "Bee Academy — slide 27 (PDF tr.27)",
+   "section": "P02",
+   "tokens": [
+    "Trả lời khách thay bộ phận hải quan"
+   ]
+  }
+ ]
+}

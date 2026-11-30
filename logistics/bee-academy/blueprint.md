@@ -60,3 +60,16 @@ CSS/templates are snapshotted in `out/model-style-backup.json`.
 Every acronym on a Bee card carries its full English expansion in the Back, e.g. `VGM (Verified
 Gross Mass)`, `CFS (Container Freight Station)`, `DEM (Demurrage)`. Keep that convention when
 adding cards.
+
+## P02 full-source sweep
+
+`cards/p02-incoterms-full.json` adds 87 atomic cards from all substantive slides of
+`Bee_Academy_P02_Incoterms_chi_phi_chung_tu_120p.pdf` (30 pages). Skipped: title, section
+dividers, agenda/objective, exercise instructions, review and closing slides — those are
+pedagogy, not testable facts. Every card carries a literal token verified against its cited
+page; fronts were swept against the live `Logistics` collection (0 duplicates). Source
+citations use `Bee Academy — slide N (PDF tr.N)`; no `P02` label is written into a prompt.
+Coverage by page: 2 (products), 6-7 (scope, citation), 9-12 (groups, 11 conditions,
+freight terms), 14 (practice corrections), 16-18 (cost stages, surcharges, allocation),
+20-22 (documents, B/L, reconciliation), 24-25 (five document errors and consequences),
+26-27 (role usage, error behaviours).
