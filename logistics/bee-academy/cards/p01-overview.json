@@ -479,8 +479,9 @@
    ]
   },
   {
-   "front": "Lô A trong case P01 (áo 65 m³, 9 tấn đi Rotterdam trong 6 tuần) dùng container nào?",
+   "front": "Lô áo may sẵn 65 m³, 9 tấn đi Rotterdam trong 6 tuần dùng container nào?",
    "back": "1 × 40'HC",
+   "example": "<b>Tình huống:</b> Áo may sẵn nhẹ nhưng cồng kềnh 65 m³ → dùng 1 × 40'HC (thể tích ≈76 m³), không cần 40'DC; hàng không gấp nên đi biển.",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
@@ -488,8 +489,9 @@
    ]
   },
   {
-   "front": "Lô B trong case P01 (20 kg vải mẫu đi Paris trong 3 ngày) chọn phương thức nào?",
+   "front": "Lô vải mẫu 20 kg đi Paris trong 3 ngày chọn phương thức nào?",
    "back": "Hàng không hoặc chuyển phát",
+   "example": "<b>Tình huống:</b> 20 kg vải mẫu cần trong 3 ngày → hàng không/chuyển phát, kiện nhỏ đưa ra Tân Sơn Nhất bằng xe tải nhỏ; hỏi bộ phận Air về kích thước kiện, giá trị và thủ tục.",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
@@ -497,8 +499,9 @@
    ]
   },
   {
-   "front": "Lô C trong case P01 (máy dệt cao 3,2 m, 18 tấn) cần hỏi thêm gì?",
-   "back": "Kích thước đủ, trọng tâm và giấy phép",
+   "front": "Máy dệt cao 3,2 m, nặng 18 tấn cần hỏi thêm gì trước khi chọn phương án chở?",
+   "back": "Kích thước đủ, trọng tâm và giấy phép; chuyển chuyên gia",
+   "example": "<b>Tình huống:</b> Máy dệt 18 tấn cao 3,2 m. Hỏi chiều rộng thực tế, vị trí trọng tâm và giấy phép vận chuyển; người mới không tự chọn FR/OT mà ghi \"chuyển chuyên gia\".",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
@@ -506,8 +509,9 @@
    ]
   },
   {
-   "front": "Lô D trong case P01 (2 cont cá −18°C đi Tokyo) cần hỏi thêm gì?",
-   "back": "Nhiệt độ và chứng từ kiểm dịch",
+   "front": "Lô cá đông lạnh −18°C đi Tokyo cần hỏi thêm chứng từ gì trước khi chốt phương án?",
+   "back": "Chứng từ kiểm dịch",
+   "example": "<b>Tình huống:</b> 2 cont cá −18°C đi Tokyo. Trước khi báo cước, hỏi khách đã có chứng từ kiểm dịch chưa; nếu thiếu, ghi vào cột \"thông tin còn thiếu\" trên Phiếu nhận diện và chuyển chuyên gia.",
    "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
    "section": "P01",
    "tokens": [
