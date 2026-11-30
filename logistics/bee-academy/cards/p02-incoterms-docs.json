@@ -13,7 +13,8 @@
    "section": "P02",
    "tokens": [
     "Quyền sở hữu hàng chuyển khi nào"
-   ]
+   ],
+   "extra": "Incoterms chỉ quy định giao hàng, rủi ro, chi phí và thủ tục. Thời điểm chuyển quyền sở hữu thuộc hợp đồng mua bán và luật áp dụng."
   },
   {
    "front": "Incoterms có phải là luật không?",
@@ -22,7 +23,8 @@
    "section": "P02",
    "tokens": [
     "Không phải luật"
-   ]
+   ],
+   "extra": "Incoterms là bộ quy tắc do ICC ban hành, không có giá trị pháp lý tự động. Nó chỉ áp dụng khi hợp đồng dẫn chiếu rõ điều kiện và phiên bản."
   },
   {
    "front": "Cách ghi đúng một điều kiện Incoterms là gì?",
@@ -31,34 +33,38 @@
    "section": "P02",
    "tokens": [
     "CIF Rotterdam, Netherlands"
-   ]
+   ],
+   "extra": "Một điều kiện Incoterms đầy đủ gồm tên điều kiện, địa điểm cụ thể, quốc gia và phiên bản. Ví dụ CIF Rotterdam, Netherlands – Incoterms® 2020."
   },
   {
    "front": "Bảo hiểm là nghĩa vụ bắt buộc của điều kiện nào?",
-   "back": "CIF và CIP",
+   "back": "<ul><li>CIF (Cost, Insurance and Freight) — bảo hiểm ICC (C) tối thiểu</li><li>CIP (Carriage and Insurance Paid To) — bảo hiểm ICC (A)</li></ul>",
    "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
    "section": "P02",
    "tokens": [
     "chỉ CIF, CIP"
-   ]
+   ],
+   "extra": "Chỉ CIF (Cost, Insurance and Freight) và CIP (Carriage and Insurance Paid To) bắt người bán mua bảo hiểm. CIF dùng mức tối thiểu ICC (C); CIP dùng ICC (A)."
   },
   {
    "front": "Hàng máy bay không dùng điều kiện Incoterms nào?",
-   "back": "FOB và CIF — chỉ dùng cho đường biển/thủy nội địa",
+   "back": "<ul><li>FOB (Free On Board)</li><li>CIF (Cost, Insurance and Freight)</li></ul>",
    "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
    "section": "P02",
    "tokens": [
     "Hàng air không dùng FOB, CIF"
-   ]
+   ],
+   "extra": "FOB (Free On Board) và CIF (Cost, Insurance and Freight) gắn với hàng xếp lên tàu ở cảng đi. Với air, dùng FCA (Free Carrier) hoặc CPT/CIP (Carriage/Carriage and Insurance Paid To)."
   },
   {
    "front": "DDP khác DAP ở nghĩa vụ nào?",
-   "back": "DDP: người bán lo cả thuế và thủ tục nhập khẩu",
+   "back": "<ul><li>DAP (Delivered at Place) — người mua làm thủ tục, nộp thuế nhập</li><li>DDP (Delivered Duty Paid) — người bán lo cả hai</li></ul>",
    "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
    "section": "P02",
    "tokens": [
     "DDP: cả thuế, thủ tục nhập"
-   ]
+   ],
+   "extra": "DAP (Delivered at Place) để người mua làm thủ tục và nộp thuế nhập; DDP (Delivered Duty Paid) bắt người bán lo cả hai. Đây là nghĩa vụ lớn nhất của người bán trong 11 điều kiện."
   },
   {
    "front": "Theo EXW, ai làm thủ tục xuất khẩu?",
@@ -67,7 +73,8 @@
    "section": "P02",
    "tokens": [
     "kể cả thủ tục xuất"
-   ]
+   ],
+   "extra": "EXW (Ex Works) giao hàng tại cơ sở người bán, chưa bốc lên xe. Người mua lo gần như mọi chặng, kể cả thủ tục xuất khẩu ở nước bán."
   },
   {
    "front": "AWB có phải chứng từ sở hữu hàng không?",
@@ -77,17 +84,19 @@
    "tokens": [
     "không phải chứng từ sở hữu"
    ],
-   "hash": "b13f954d27c209ed6c510192f69181c5"
+   "hash": "b13f954d27c209ed6c510192f69181c5",
+   "extra": "AWB (Air Waybill) chỉ là biên lai và bằng chứng hợp đồng vận chuyển. Hàng giao cho người nhận ghi trên AWB, không cần xuất trình bản gốc như B/L (Bill of Lading)."
   },
   {
    "front": "Original B/L khác Surrender/Seaway Bill ở chỗ nào?",
-   "back": "B/L (Bill of Lading) — Original phải xuất trình bản gốc; Surrender/Seaway thì không",
+   "back": "<ul><li>Original B/L — phải xuất trình bản gốc</li><li>Surrender/Seaway Bill — nhận hàng không cần bản gốc</li></ul>",
    "source": "Bee Academy P02 — slide 21 (PDF tr.21)",
    "section": "P02",
    "tokens": [
     "Nhận hàng không cần bản gốc"
    ],
-   "hash": "cb6e79603d808ef8a2d2fde1730f76ad"
+   "hash": "cb6e79603d808ef8a2d2fde1730f76ad",
+   "extra": "Original B/L (Bill of Lading) bắt xuất trình bản gốc để lấy hàng, phù hợp khi chưa thanh toán hoặc có L/C. Surrender/Seaway Bill không cần bản gốc, dùng khi người bán đã nhận tiền."
   },
   {
    "front": "Sai lệch nhỏ giữa vận đơn và L/C dẫn đến gì?",
@@ -96,7 +105,8 @@
    "section": "P02",
    "tokens": [
     "ngân hàng từ chối thanh toán"
-   ]
+   ],
+   "extra": "Với L/C (Letter of Credit), ngân hàng kiểm tra chứng từ rất chặt. Một sai lệch nhỏ giữa vận đơn và L/C cũng có thể dẫn đến từ chối thanh toán, khách mất tiền."
   },
   {
    "front": "Ai lập Commercial Invoice trong lô xuất?",
@@ -105,7 +115,8 @@
    "section": "P02",
    "tokens": [
     "Hóa đơn (Commercial Invoice) Người bán"
-   ]
+   ],
+   "extra": "Commercial Invoice do người bán lập, ghi các bên, mô tả hàng, số lượng, đơn giá và tổng giá trị. HQ và Docs là bộ phận Bee đối chiếu chứng từ này."
   }
  ]
 }

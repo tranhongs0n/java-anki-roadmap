@@ -128,7 +128,7 @@
   },
   {
    "front": "Vì sao không nên ghi điều kiện chỉ là “FOB”?",
-   "back": "Thiếu địa điểm và phiên bản",
+   "back": "<ul><li>Thiếu địa điểm</li><li>Thiếu phiên bản</li></ul>",
    "extra": "Cách đúng là FOB Cát Lái, Việt Nam – Incoterms® 2020. Thiếu địa điểm thì không xác định được nơi giao hàng và nơi chuyển rủi ro.",
    "source": "Bee Academy — slide 7 (PDF tr.7)",
    "section": "P02",
@@ -239,7 +239,7 @@
   {
    "front": "Hàng máy bay nên dùng điều kiện nào thay vì FOB?",
    "back": "FCA (Free Carrier)",
-   "extra": "FOB (Free On Board) chỉ dùng cho đường biển hoặc thủy nội địa. Với air, điểm giao là người chuyên chở do người mua thuê, nên dùng FCA.",
+   "extra": "Người mua nước ngoài thường không thể tự làm thủ tục xuất khẩu tại Việt Nam. Sales nên gợi ý đổi sang FCA (Free Carrier), với người bán làm thủ tục xuất và giao hàng cho carrier do người mua thuê.",
    "source": "Bee Academy — slide 14 (PDF tr.14)",
    "section": "P02",
    "tokens": [
@@ -247,14 +247,15 @@
    ]
   },
   {
-   "front": "Vì sao EXW có thể không phù hợp với người mua nước ngoài?",
+   "front": "EXW có phù hợp với người mua nước ngoài không?",
    "back": "Người mua khó tự làm thủ tục xuất tại nước bán",
    "extra": "EXW (Ex Works) bắt người mua lo thủ tục xuất khẩu ở Việt Nam. Với người mua ở nước ngoài, nên hỏi lại xem FCA có phù hợp hơn không.",
    "source": "Bee Academy — slide 14 (PDF tr.14)",
    "section": "P02",
    "tokens": [
     "người mua nước ngoài khó tự làm ở Việt Nam"
-   ]
+   ],
+   "hash": "cb13d2517cc3ffe718dd42bbd1a37209"
   },
   {
    "front": "EXW: ai trả cước chính?",
@@ -317,18 +318,19 @@
    ]
   },
   {
-   "front": "CIP: mức bảo hiểm người bán phải mua là gì?",
+   "front": "CIP bắt người bán mua bảo hiểm ở mức nào?",
    "back": "ICC (A)",
    "extra": "CIP (Carriage and Insurance Paid To) bắt người bán mua bảo hiểm ở mức ICC (A), cao hơn mức tối thiểu của CIF.",
    "source": "Bee Academy — slide 10 (PDF tr.10)",
    "section": "P02",
    "tokens": [
     "CIP Bán Bán Bán · ICC (A)"
-   ]
+   ],
+   "hash": "54ba87b1901dca31b2a75e2579a34959"
   },
   {
    "front": "DPU khác DAP ở nghĩa vụ dỡ hàng thế nào?",
-   "back": "DPU: người bán dỡ hàng; DAP: người mua dỡ",
+   "back": "<ul><li>DPU (Delivered at Place Unloaded): người bán dỡ hàng</li><li>DAP (Delivered at Place): người mua dỡ hàng</li></ul>",
    "extra": "Với DAP (Delivered at Place), hàng đến nơi chỉ định và sẵn sàng dỡ, người mua dỡ. Với DPU (Delivered at Place Unloaded), người bán phải dỡ xuống.",
    "source": "Bee Academy — slide 10 (PDF tr.10)",
    "section": "P02",
@@ -347,14 +349,15 @@
    ]
   },
   {
-   "front": "CIF: mức bảo hiểm tối thiểu người bán phải mua là gì?",
+   "front": "CIF bắt người bán mua bảo hiểm tối thiểu ở mức nào?",
    "back": "ICC (C)",
    "extra": "CIF (Cost, Insurance and Freight) bắt người bán mua bảo hiểm ở mức tối thiểu ICC (C). Người mua vẫn được quyền đòi bồi thường từ bảo hiểm đó.",
    "source": "Bee Academy — slide 10 (PDF tr.10)",
    "section": "P02",
    "tokens": [
     "CIF Bán Bán Bán · tối thiểu ICC (C)"
-   ]
+   ],
+   "hash": "01af35e17d6d033cbab869648acba2fc"
   },
   {
    "front": "CFR: hàng hỏng giữa biển thì rủi ro thuộc ai?",
@@ -468,7 +471,7 @@
   },
   {
    "front": "Cước biển thường đi kèm những phụ phí nào?",
-   "back": "BAF, LSS, PSS và GRI",
+   "back": "<ul><li>BAF (Bunker Adjustment Factor)</li><li>LSS (Low Sulphur Surcharge)</li><li>PSS (Peak Season Surcharge)</li><li>GRI (General Rate Increase)</li></ul>",
    "extra": "Cước quốc tế không chỉ là giá cước biển. Các phụ phí nhiên liệu và mùa cao điểm có thể làm tổng chi phí lô hàng thay đổi theo tuyến và thời điểm.",
    "source": "Bee Academy — slide 16 (PDF tr.16)",
    "section": "P02",
@@ -499,7 +502,7 @@
   {
    "front": "PSS là phí gì?",
    "back": "PSS (Peak Season Surcharge) — phụ phí mùa cao điểm",
-   "extra": "Hãng tàu áp dụng PSS theo mùa và tuyến khi nhu cầu đặt chỗ tăng. Khi báo giá, cần hỏi xem PSS đã được tính vào cước hay chưa.",
+   "extra": "PSS (Peak Season Surcharge) là phụ phí mùa cao điểm do hãng tàu áp dụng theo mùa và tuyến. Khi báo giá, cần hỏi rõ khoản này đã được tính vào cước hay chưa.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -547,18 +550,19 @@
    ]
   },
   {
-   "front": "Hợp đồngSales Contract ghi những thông tin chính nào?",
-   "back": "Hàng, giá, Incoterms và thanh toán",
+   "front": "Hợp đồng Sales Contract ghi những thông tin chính nào?",
+   "back": "<ul><li>Hàng</li><li>Giá</li><li>Incoterms</li><li>Thanh toán</li></ul>",
    "extra": "Sales đọc Incoterms trên hợp đồng trước khi báo giá. Nếu điều kiện hoặc địa điểm ghi sai, toàn bộ bảng phân chia chi phí về sau sẽ sai theo.",
    "source": "Bee Academy — slide 20 (PDF tr.20)",
    "section": "P02",
    "tokens": [
     "Hàng, giá, Incoterms, thanh toán"
-   ]
+   ],
+   "hash": "0891a3dbfccfa2f79cec869f4e9c9f0c"
   },
   {
    "front": "Phiếu đóng gói có nội dung chính gì?",
-   "back": "Số kiện, trọng lượng tịnh, cả bì và thể tích",
+   "back": "<ul><li>Số kiện</li><li>Trọng lượng tịnh và cả bì</li><li>Thể tích</li></ul>",
    "extra": "Packing List do người bán lập. HQ, Docs và Trucking dùng phiếu này để đối chiếu số kiện, trọng lượng và cách xếp xe.",
    "source": "Bee Academy — slide 20 (PDF tr.20)",
    "section": "P02",
@@ -658,7 +662,7 @@
   },
   {
    "front": "Surrender hoặc Seaway Bill được dùng khi nào?",
-   "back": "Khi người bán đã nhận tiền và hai bên tin tưởng",
+   "back": "<ul><li>Người bán đã nhận tiền</li><li>Hai bên tin tưởng nhau</li></ul>",
    "extra": "Surrender/Seaway Bill cho phép nhận hàng không cần bản gốc. Cách này chỉ phù hợp khi đã thanh toán và không cần chứng từ sở hữu làm bảo đảm.",
    "source": "Bee Academy — slide 21 (PDF tr.21)",
    "section": "P02",
@@ -688,7 +692,7 @@
   },
   {
    "front": "Tên và địa chỉ nào phải khớp giữa các chứng từ?",
-   "back": "Người bán, người mua và người nhận",
+   "back": "<ul><li>Người bán</li><li>Người mua</li><li>Người nhận</li></ul>",
    "extra": "Sai tên consignee dù chỉ một chữ cũng có thể khiến người nhận khó lấy hàng hoặc ngân hàng từ chối thanh toán theo L/C.",
    "source": "Bee Academy — slide 22 (PDF tr.22)",
    "section": "P02",
@@ -698,7 +702,7 @@
   },
   {
    "front": "Mô tả hàng nào phải khớp giữa các chứng từ?",
-   "back": "Tên hàng và mã hàng",
+   "back": "<ul><li>Tên hàng</li><li>Mã hàng</li></ul>",
    "extra": "Hóa đơn, phiếu đóng gói và vận đơn phải dùng cùng cách mô tả hàng. Khác tên hàng hoặc mã hàng dễ dẫn đến nghi ngờ sai lô hàng.",
    "source": "Bee Academy — slide 22 (PDF tr.22)",
    "section": "P02",
@@ -708,7 +712,7 @@
   },
   {
    "front": "Số kiện phải khớp giữa những chứng từ nào?",
-   "back": "Hóa đơn, phiếu đóng gói và vận đơn",
+   "back": "<ul><li>Hóa đơn</li><li>Phiếu đóng gói</li><li>Vận đơn</li></ul>",
    "extra": "Số kiện lệch giữa các chứng từ làm tờ khai và manifest không khớp. Hải quan đầu nhập có thể kiểm tra hoặc phạt.",
    "source": "Bee Academy — slide 22 (PDF tr.22)",
    "section": "P02",
@@ -718,7 +722,7 @@
   },
   {
    "front": "Trọng lượng phải khớp giữa những chứng từ nào?",
-   "back": "Phiếu đóng gói, vận đơn và VGM",
+   "back": "<ul><li>Phiếu đóng gói</li><li>Vận đơn</li><li>VGM (Verified Gross Mass)</li></ul>",
    "extra": "VGM (Verified Gross Mass) là một trong ba nơi đối chiếu trọng lượng. Lệch trọng lượng dẫn đến sửa vận đơn và lệch tờ khai.",
    "source": "Bee Academy — slide 22 (PDF tr.22)",
    "section": "P02",
@@ -728,7 +732,7 @@
   },
   {
    "front": "Thông tin Incoterms, cước và container phải khớp những gì?",
-   "back": "Điều kiện cước, số container và số seal",
+   "back": "<ul><li>Điều kiện cước</li><li>Số container</li><li>Số seal</li></ul>",
    "extra": "CIF (Cost, Insurance and Freight) phải ghi FREIGHT PREPAID, không phải collect. Số container hoặc seal sai là lỗi trọng yếu vì có thể giao nhầm hàng.",
    "source": "Bee Academy — slide 22 (PDF tr.22)",
    "section": "P02",
@@ -738,7 +742,7 @@
   },
   {
    "front": "Nếu nháp vận đơn ghi “Nordic Apparels BV” thay vì “Nordic Apparel B.V.” thì sao?",
-   "back": "Người nhận khó nhận hàng; L/C có thể bị từ chối",
+   "back": "<ul><li>Người nhận khó nhận hàng</li><li>L/C có thể bị từ chối</li></ul>",
    "extra": "Đây là lỗi sai tên consignee. Phải sửa đúng tên trên hóa đơn và phiếu đóng gói trước khi phát hành vận đơn.",
    "source": "Bee Academy — slide 25 (PDF tr.25)",
    "section": "P02",
@@ -748,7 +752,7 @@
   },
   {
    "front": "Nếu nháp vận đơn ghi 1.205 cartons thay vì 1.250 cartons thì sao?",
-   "back": "Lệch tờ khai và manifest; hải quan đầu nhập có thể kiểm tra, phạt",
+   "back": "<ul><li>Lệch tờ khai và manifest</li><li>Hải quan đầu nhập có thể kiểm tra, phạt</li></ul>",
    "extra": "Số kiện trên vận đơn phải khớp hóa đơn và phiếu đóng gói. Sai số kiện là lỗi trọng yếu vì liên quan trực tiếp đến hàng hóa thực nhận.",
    "source": "Bee Academy — slide 25 (PDF tr.25)",
    "section": "P02",
@@ -758,7 +762,7 @@
   },
   {
    "front": "Nếu nháp vận đơn ghi 9.800 kg thay vì 9.000 kg thì sao?",
-   "back": "Lệch VGM và tờ khai; sửa vận đơn mất phí",
+   "back": "<ul><li>Lệch VGM và tờ khai</li><li>Sửa vận đơn mất phí</li></ul>",
    "extra": "Trọng lượng cả bì trên vận đơn phải lấy theo phiếu đóng gói. Lệch trọng lượng kéo theo lệch VGM (Verified Gross Mass) và phát sinh phí sửa chứng từ.",
    "source": "Bee Academy — slide 25 (PDF tr.25)",
    "section": "P02",
@@ -778,7 +782,7 @@
   },
   {
    "front": "Nếu nháp vận đơn ghi số container SMLU 401243 7 thay vì SMLU 401234 7 thì sao?",
-   "back": "Sai số container; số kiểm tra không hợp lệ, đúng phải là 4",
+   "back": "<ul><li>Sai số container</li><li>Số kiểm tra không hợp lệ, đúng phải là 4</li></ul>",
    "extra": "Số container gồm mã chủ, loại thiết bị, sê-ri và chữ số kiểm tra ISO 6346. Sai một ký tự làm sai chứng từ và có thể giao nhầm container.",
    "source": "Bee Academy — slide 25 (PDF tr.25)",
    "section": "P02",
@@ -789,7 +793,7 @@
   {
    "front": "Lỗi nào khi đối chiếu chứng từ được coi là trọng yếu?",
    "back": "Sai điều kiện cước hoặc sai số container",
-   "extra": "Bỏ sót lỗi người nhận, số kiện hay trọng lượng vẫn cần sửa, nhưng sai cước hoặc số container bị coi là lỗi trọng yếu trong bài kiểm tra P02 và trong thực tế giao nhận.",
+   "extra": "Những sai lệch này làm giao nhầm hàng, lệch chứng từ hoặc tranh chấp cước. Chúng phải được tìm và ghi đúng trước khi phát hành vận đơn.",
    "source": "Bee Academy — slide 25 (PDF tr.25)",
    "section": "P02",
    "tokens": [
@@ -808,7 +812,7 @@
   },
   {
    "front": "Cus phải kiểm tra gì khi booking?",
-   "back": "Đúng bên trả cước và đúng điều kiện",
+   "back": "<ul><li>Đúng bên trả cước</li><li>Đúng điều kiện</li></ul>",
    "extra": "Booking sai bên trả cước hoặc sai điều kiện sẽ làm vận đơn ghi sai Prepaid/Collect và gây tranh chấp tại đầu nhập.",
    "source": "Bee Academy — slide 26 (PDF tr.26)",
    "section": "P02",
@@ -818,7 +822,7 @@
   },
   {
    "front": "Docs đối chiếu gì trước khi phát hành vận đơn?",
-   "back": "5 thông tin và đúng Prepaid/Collect",
+   "back": "<ul><li>5 thông tin phải khớp</li><li>Đúng Prepaid/Collect</li></ul>",
    "extra": "Docs là bộ phận chịu trách nhiệm tìm sai lệch giữa hóa đơn, phiếu đóng gói và nháp vận đơn, đặc biệt là điều kiện cước.",
    "source": "Bee Academy — slide 26 (PDF tr.26)",
    "section": "P02",
