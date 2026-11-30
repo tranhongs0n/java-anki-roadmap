@@ -134,9 +134,9 @@
    ]
   },
   {
-   "front": "Trước khi xếp tàu, thông tin trọng lượng nào phải được khai báo cho container?",
-   "back": "VGM — tổng trọng lượng khai báo của container.",
-   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "front": "VGM viết tắt của cụm nào, và phải được khai khi nào?",
+   "back": "<b>Verified Gross Mass</b> — tổng trọng lượng đã xác minh của container, khai trước khi xếp tàu.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15); IMO SOLAS VI/2 (verified gross mass)",
    "section": "P01",
    "tokens": [
     "VGM là tổng trọng lượng khai trước khi xếp tàu"
