@@ -25,13 +25,14 @@
    ]
   },
   {
-   "front": "Ai làm thủ tục thông quan xuất trong hành trình Sao Mai?",
-   "back": "Hải quan / đại lý hải quan, do Bee điều phối",
+   "front": "Trong hành trình door-to-door, ai làm thủ tục thông quan xuất?",
+   "back": "Hải quan hoặc đại lý hải quan.",
    "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
    "section": "P01",
    "tokens": [
     "Hải quan, đại lý hải quan"
-   ]
+   ],
+   "hash": "a03c2c0cf6d18c3d36c870a8e6fa9484"
   },
   {
    "front": "Vì sao không khẳng định giá với khách khi chưa có báo giá?",
