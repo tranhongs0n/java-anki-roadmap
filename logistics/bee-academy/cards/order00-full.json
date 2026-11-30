@@ -1,0 +1,121 @@
+{
+ "deck": "Logistics::Incoterms::00 Tổng quan",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Để phân chia chi phí của một lô hàng theo Incoterms, Bee dùng sản phẩm nào?",
+   "back": "Bảng phân chia chi phí theo Incoterms",
+   "extra": "Mỗi khoản trong bảng ghi rõ chặng phát sinh, bên trả và việc Bee có làm hay không. Bảng này là một trong hai sản phẩm chính của module nền tảng về Incoterms.",
+   "source": "Bee Academy — slide 2 (PDF tr.2)",
+   "section": "P02",
+   "tokens": [
+    "Bảng phân chia chi phí theo Incoterms"
+   ]
+  },
+  {
+   "front": "Để tìm sai lệch và ghi hậu quả trong bộ chứng từ, Bee dùng sản phẩm nào?",
+   "back": "Phiếu đối chiếu chứng từ",
+   "extra": "Phiếu đối chiếu ghi sai lệch, giá trị đúng phải là gì và hậu quả nếu bỏ sót. Đây là sản phẩm dùng trước khi phát hành vận đơn.",
+   "source": "Bee Academy — slide 2 (PDF tr.2)",
+   "section": "P02",
+   "tokens": [
+    "Phiếu đối chiếu chứng từ"
+   ]
+  },
+  {
+   "front": "Incoterms xác định rủi ro chuyển sang người mua ở điểm nào?",
+   "back": "Tại điểm giao hàng đã chọn trong điều kiện",
+   "extra": "Người bán và người mua chọn một điều kiện rồi ghi trong hợp đồng. Điểm đó quyết định chặng hàng nào thuộc rủi ro của ai, không phải lúc nào cũng là nơi đến.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Rủi ro chuyển sang người mua ở điểm nào"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định ai trả chi phí từng chặng không?",
+   "back": "Có",
+   "extra": "Quy tắc này cho phép lập bảng phân chia chi phí: xe ra cảng, phí cảng, cước biển và phí đầu nhập được gán cho bên mua hoặc bên bán tùy điều kiện.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Ai trả chi phí chặng nào"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định ai làm thủ tục xuất khẩu, nhập khẩu không?",
+   "back": "Có",
+   "extra": "Nghĩa vụ làm thủ tục là một phần của mỗi điều kiện. Ví dụ EXW bắt người mua làm thủ tục xuất, còn DDP bắt người bán làm thủ tục nhập.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Ai làm thủ tục xuất khẩu, nhập khẩu"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định giá bán và phương thức thanh toán không?",
+   "back": "Không",
+   "extra": "Giá và cách trả tiền là thỏa thuận thương mại riêng trong hợp đồng. Incoterms chỉ chuẩn hóa nghĩa vụ giao hàng, chi phí, rủi ro và thủ tục.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Giá bán, phương thức thanh toán"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định luật áp dụng và xử lý vi phạm hợp đồng không?",
+   "back": "Không",
+   "extra": "Đây là nội dung của điều khoản pháp lý trong hợp đồng, không phải phạm vi của Incoterms.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Xử lý vi phạm, luật áp dụng"
+   ]
+  },
+  {
+   "front": "Incoterms có quy định bắt buộc chọn hãng tàu hoặc forwarder nào không?",
+   "back": "Không",
+   "extra": "Việc chọn hãng tàu hay forwarder nằm ở thỏa thuận và thực tế booking. Incoterms chỉ nói bên nào chịu chi phí và tổ chức chặng đó.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Chọn hãng tàu, forwarder nào"
+   ]
+  },
+  {
+   "front": "Ai ban hành bộ quy tắc Incoterms?",
+   "back": "ICC (International Chamber of Commerce)",
+   "extra": "Incoterms là bộ quy tắc thương mại do ICC ban hành, không phải luật của một quốc gia. Khi hợp đồng dẫn chiếu, bộ quy tắc này mới áp dụng cho các bên.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms do ICC ban hành"
+   ]
+  },
+  {
+   "front": "Phiên bản Incoterms nên ghi trong hợp đồng hiện nay là gì?",
+   "back": "Incoterms® 2020",
+   "extra": "Ghi phiên bản tránh tranh chấp khi quy tắc thay đổi giữa các năm. Phiên bản 2020 đang được dùng phổ biến và phải đi kèm tên điều kiện cùng địa điểm.",
+   "source": "Bee Academy — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms® 2020"
+   ]
+  },
+  {
+   "front": "Incoterms nào dùng được cho mọi phương thức vận tải?",
+   "back": "Tất cả trừ FAS, FOB, CFR và CIF",
+   "extra": "FAS (Free Alongside Ship), FOB (Free On Board), CFR (Cost and Freight) và CIF (Cost, Insurance and Freight) gắn với việc đặt hàng dọc mạn tàu hoặc xếp lên tàu ở cảng đi. Các điều kiện còn lại dùng được cho đường bộ, air, đường sắt và vận tải đa phương thức.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Chỉ đường biển, thủy nội địa: FAS, FOB, CFR, CIF"
+   ]
+  }
+ ]
+}

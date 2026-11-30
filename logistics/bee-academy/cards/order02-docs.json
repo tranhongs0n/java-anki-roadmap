@@ -1,0 +1,21 @@
+{
+ "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Theo EXW, ai làm thủ tục xuất khẩu?",
+   "back": "Người mua",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "kể cả thủ tục xuất"
+   ],
+   "extra": "EXW (Ex Works) giao hàng tại cơ sở người bán, chưa bốc lên xe. Người mua lo gần như mọi chặng, kể cả thủ tục xuất khẩu ở nước bán."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "deck": "Logistics::Incoterms::00 Tổng quan",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Incoterms có quy định quyền sở hữu hàng chuyển khi nào không?",
+   "back": "Không",
+   "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Quyền sở hữu hàng chuyển khi nào"
+   ],
+   "extra": "Incoterms chỉ quy định giao hàng, rủi ro, chi phí và thủ tục. Thời điểm chuyển quyền sở hữu thuộc hợp đồng mua bán và luật áp dụng."
+  },
+  {
+   "front": "Incoterms có phải là luật không?",
+   "back": "Không — chỉ áp dụng khi hợp đồng dẫn chiếu",
+   "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "Không phải luật"
+   ],
+   "extra": "Incoterms là bộ quy tắc do ICC ban hành, không có giá trị pháp lý tự động. Nó chỉ áp dụng khi hợp đồng dẫn chiếu rõ điều kiện và phiên bản."
+  },
+  {
+   "front": "Hàng máy bay không dùng điều kiện Incoterms nào?",
+   "back": "<ul><li>FOB (Free On Board)</li><li>CIF (Cost, Insurance and Freight)</li></ul>",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Hàng air không dùng FOB, CIF"
+   ],
+   "extra": "FOB (Free On Board) và CIF (Cost, Insurance and Freight) gắn với hàng xếp lên tàu ở cảng đi. Với air, dùng FCA (Free Carrier) hoặc CPT/CIP (Carriage/Carriage and Insurance Paid To)."
+  }
+ ]
+}

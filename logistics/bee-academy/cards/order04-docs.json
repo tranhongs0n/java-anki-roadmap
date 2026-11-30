@@ -1,0 +1,21 @@
+{
+ "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "DDP khác DAP ở nghĩa vụ nào?",
+   "back": "<ul><li>DAP (Delivered at Place) — người mua làm thủ tục, nộp thuế nhập</li><li>DDP (Delivered Duty Paid) — người bán lo cả hai</li></ul>",
+   "source": "Bee Academy P02 — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "DDP: cả thuế, thủ tục nhập"
+   ],
+   "extra": "DAP (Delivered at Place) để người mua làm thủ tục và nộp thuế nhập; DDP (Delivered Duty Paid) bắt người bán lo cả hai. Đây là nghĩa vụ lớn nhất của người bán trong 11 điều kiện."
+  }
+ ]
+}

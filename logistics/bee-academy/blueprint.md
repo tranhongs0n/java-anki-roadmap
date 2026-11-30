@@ -73,3 +73,14 @@ Coverage by page: 2 (products), 6-7 (scope, citation), 9-12 (groups, 11 conditio
 freight terms), 14 (practice corrections), 16-18 (cost stages, surcharges, allocation),
 20-22 (documents, B/L, reconciliation), 24-25 (five document errors and consequences),
 26-27 (role usage, error behaviours).
+
+## Incoterms study order
+
+`incoterms_study_order.py status` shows the six leaves under `Logistics::Incoterms`:
+00 Tổng quan → 01 Cách đọc & phân nhóm → 02 EXW FCA FAS FOB → 03 CFR CIF CPT CIP →
+04 DAP DPU DDP → 05 CIF & DDP chuyên sâu. The parent and all leaves share preset
+`Incoterms Sequential` (new-card gather by deck, no shuffle) so studying the parent
+walks the leaves in that order. Batch JSON lives in `cards/orderNN-*.json` with the
+matching leaf as `deck`, so a re-push cannot undo the placement.
+`python incoterms_study_order.py restore` moves every card back to the parent;
+`incoterms-order-state.json` records the original leaf and scheduling position.

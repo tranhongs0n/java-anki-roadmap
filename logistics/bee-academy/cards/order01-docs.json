@@ -1,0 +1,21 @@
+{
+ "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Cách ghi đúng một điều kiện Incoterms là gì?",
+   "back": "CIF Rotterdam, Netherlands – Incoterms® 2020",
+   "source": "Bee Academy P02 — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "CIF Rotterdam, Netherlands"
+   ],
+   "extra": "Một điều kiện Incoterms đầy đủ gồm tên điều kiện, địa điểm cụ thể, quốc gia và phiên bản. Ví dụ CIF Rotterdam, Netherlands – Incoterms® 2020."
+  }
+ ]
+}

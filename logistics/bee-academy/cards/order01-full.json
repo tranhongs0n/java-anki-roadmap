@@ -1,0 +1,111 @@
+{
+ "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Với điều kiện nhóm F, địa điểm trong Incoterms là nơi đi hay nơi đến?",
+   "back": "Nơi đi",
+   "extra": "FOB Cát Lái nghĩa là Cát Lái là nơi người bán giao hàng lên tàu. Ghi nhầm nơi đến sẽ sai điểm chuyển rủi ro.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "Nhóm F: địa điểm là nơi đi"
+   ]
+  },
+  {
+   "front": "Với điều kiện nhóm C hoặc D, địa điểm trong Incoterms là nơi đi hay nơi đến?",
+   "back": "Nơi đến",
+   "extra": "CIF Rotterdam hay DAP kho người mua đều dùng địa điểm đến. Điểm này cần cụ thể: tên cảng hoặc địa chỉ kho, không chỉ ghi tên quốc gia.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "Nhóm C, D: địa điểm là nơi đến"
+   ]
+  },
+  {
+   "front": "Vì sao không nên ghi điều kiện chỉ là “FOB”?",
+   "back": "<ul><li>Thiếu địa điểm</li><li>Thiếu phiên bản</li></ul>",
+   "extra": "Cách đúng là FOB Cát Lái, Việt Nam – Incoterms® 2020. Thiếu địa điểm thì không xác định được nơi giao hàng và nơi chuyển rủi ro.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "\"fob\" →thiếu địa điểm, phiên bản"
+   ]
+  },
+  {
+   "front": "Vì sao không nên ghi điều kiện chỉ là “CIF 2020”?",
+   "back": "Thiếu cảng đến",
+   "extra": "Cách đúng là CIF Rotterdam, Netherlands – Incoterms® 2020. CIF là nhóm C nên bắt buộc có tên cảng đến.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "\"cif 2020\" →thiếu cảng đến"
+   ]
+  },
+  {
+   "front": "Vì sao ghi “DAP Hà Lan” là quá rộng?",
+   "back": "Cần ghi địa chỉ kho người mua",
+   "extra": "DAP là nhóm D, địa điểm phải là nơi đến cụ thể. Ghi cả tên nước không đủ để xác định nơi giao hàng và nghĩa vụ dỡ hàng.",
+   "source": "Bee Academy — slide 7 (PDF tr.7)",
+   "section": "P02",
+   "tokens": [
+    "\"dap hà lan\" →địa điểm quá rộng"
+   ]
+  },
+  {
+   "front": "Nhóm E trong Incoterms giao hàng ở đâu?",
+   "back": "Tại cơ sở của người bán",
+   "extra": "EXW là điều kiện nhóm E. Hàng sẵn sàng tại kho hoặc nhà máy của người bán, chưa bốc lên xe; người mua lo gần như mọi chặng sau đó.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người bán giao tại cơ sở mình"
+   ]
+  },
+  {
+   "front": "Với nhóm F, ai thuê người chuyên chở và trả cước chính?",
+   "back": "Người mua",
+   "extra": "FCA, FAS và FOB đều có người bán giao hàng cho phương thức do người mua thuê. Người mua vì thế trả cước chính.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người mua trả cước chính"
+   ]
+  },
+  {
+   "front": "Với nhóm C, người bán trả cước đến đâu?",
+   "back": "Đến nơi đến",
+   "extra": "CFR, CIF, CPT và CIP đều có người bán trả cước chính đến địa điểm đã ghi, dù rủi ro đã chuyển ở nơi đi.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người bán trả cước đến nơi đến"
+   ]
+  },
+  {
+   "front": "Với nhóm C, rủi ro chuyển sang người mua ở đâu?",
+   "back": "Ở nơi đi",
+   "extra": "Đây là điểm dễ nhầm nhất: người bán trả cước đến nơi đến nhưng rủi ro không đi theo cước. Với CIF/CFR, rủi ro chuyển khi hàng lên tàu ở cảng đi.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "rủi ro đã chuyển ở nơi đi"
+   ]
+  },
+  {
+   "front": "Nhóm D khác nhóm C ở điểm nào về rủi ro?",
+   "back": "Nhóm D: người bán chịu rủi ro đến nơi đến",
+   "extra": "DAP, DPU và DDP đều bắt người bán chịu rủi ro và chi phí đến địa điểm đích. Nhóm C chỉ trả cước, còn rủi ro chuyển từ nơi đi.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "Người bán chịu rủi ro, chi phí đến nơi đến"
+   ]
+  }
+ ]
+}

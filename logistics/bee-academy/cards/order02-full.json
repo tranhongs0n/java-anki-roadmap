@@ -1,0 +1,82 @@
+{
+ "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "FAS dùng được cho phương thức vận tải nào?",
+   "back": "Đường biển hoặc thủy nội địa",
+   "extra": "FAS (Free Alongside Ship) yêu cầu đặt hàng dọc mạn tàu ở cảng đi, nên không dùng cho hàng máy bay.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "FAS, FOB, CFR, CIF"
+   ]
+  },
+  {
+   "front": "Hàng máy bay nên dùng điều kiện nào thay vì FOB?",
+   "back": "FCA (Free Carrier)",
+   "extra": "Người mua nước ngoài thường không thể tự làm thủ tục xuất khẩu tại Việt Nam. Sales nên gợi ý đổi sang FCA (Free Carrier), với người bán làm thủ tục xuất và giao hàng cho carrier do người mua thuê.",
+   "source": "Bee Academy — slide 14 (PDF tr.14)",
+   "section": "P02",
+   "tokens": [
+    "nên là FCA Tân Sơn Nhất"
+   ]
+  },
+  {
+   "front": "EXW có phù hợp với người mua nước ngoài không?",
+   "back": "Người mua khó tự làm thủ tục xuất tại nước bán",
+   "extra": "EXW (Ex Works) bắt người mua lo thủ tục xuất khẩu ở Việt Nam. Với người mua ở nước ngoài, nên hỏi lại xem FCA có phù hợp hơn không.",
+   "source": "Bee Academy — slide 14 (PDF tr.14)",
+   "section": "P02",
+   "tokens": [
+    "người mua nước ngoài khó tự làm ở Việt Nam"
+   ],
+   "hash": "cb13d2517cc3ffe718dd42bbd1a37209"
+  },
+  {
+   "front": "EXW: ai trả cước chính?",
+   "back": "Người mua",
+   "extra": "EXW (Ex Works) giao hàng tại cơ sở người bán. Mọi chặng sau điểm đó, kể cả cước chính, thuộc nghĩa vụ của người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "EXW Mua Mua"
+   ]
+  },
+  {
+   "front": "FCA: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi giao hàng cho người chuyên chở tại nơi chỉ định",
+   "extra": "FCA (Free Carrier) là điều kiện mọi phương thức. Người bán làm thủ tục xuất nhưng rủi ro chuyển ngay khi giao cho carrier do người mua thuê.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Giao cho người chuyên chở tại nơi chỉ định"
+   ]
+  },
+  {
+   "front": "FAS: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng đặt dọc mạn tàu ở cảng đi",
+   "extra": "FAS (Free Alongside Ship) không đưa hàng lên tàu. Người bán chỉ cần đặt hàng dọc mạn tàu; sau đó rủi ro thuộc người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đặt dọc mạn tàu ở cảng đi"
+   ]
+  },
+  {
+   "front": "FOB: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng đã xếp lên tàu ở cảng đi",
+   "extra": "FOB (Free On Board) là nhóm F: người bán làm thủ tục xuất và xếp hàng lên tàu. Từ thời điểm hàng lên tàu, rủi ro thuộc người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đã xếp lên tàu ở cảng đi"
+   ]
+  }
+ ]
+}

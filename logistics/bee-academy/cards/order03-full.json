@@ -1,0 +1,113 @@
+{
+ "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "CFR dùng được cho phương thức vận tải nào?",
+   "back": "Đường biển hoặc thủy nội địa",
+   "extra": "CFR (Cost and Freight) gắn với hàng xếp lên tàu ở cảng đi. Với hàng air phải dùng CPT hoặc CIP.",
+   "source": "Bee Academy — slide 9 (PDF tr.9)",
+   "section": "P02",
+   "tokens": [
+    "FAS, FOB, CFR, CIF"
+   ]
+  },
+  {
+   "front": "CFR: ai trả cước chính?",
+   "back": "Người bán",
+   "extra": "CFR (Cost and Freight) là nhóm C: người bán trả cước đến cảng đến nhưng rủi ro vẫn chuyển ở cảng đi khi hàng lên tàu.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "CFR Bán Bán"
+   ]
+  },
+  {
+   "front": "CPT: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi giao hàng cho người chuyên chở đầu tiên",
+   "extra": "CPT (Carriage Paid To) là nhóm C dùng cho mọi phương thức. Người bán trả cước đến nơi đến, nhưng rủi ro chuyển từ người chuyên chở đầu tiên.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Giao cho người chuyên chở đầu tiên"
+   ]
+  },
+  {
+   "front": "CIP bắt người bán mua bảo hiểm ở mức nào?",
+   "back": "ICC (A)",
+   "extra": "CIP (Carriage and Insurance Paid To) bắt người bán mua bảo hiểm ở mức ICC (A), cao hơn mức tối thiểu của CIF.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "CIP Bán Bán Bán · ICC (A)"
+   ],
+   "hash": "54ba87b1901dca31b2a75e2579a34959"
+  },
+  {
+   "front": "CIF bắt người bán mua bảo hiểm tối thiểu ở mức nào?",
+   "back": "ICC (C)",
+   "extra": "CIF (Cost, Insurance and Freight) bắt người bán mua bảo hiểm ở mức tối thiểu ICC (C). Người mua vẫn được quyền đòi bồi thường từ bảo hiểm đó.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "CIF Bán Bán Bán · tối thiểu ICC (C)"
+   ],
+   "hash": "01af35e17d6d033cbab869648acba2fc"
+  },
+  {
+   "front": "CFR: hàng hỏng giữa biển thì rủi ro thuộc ai?",
+   "back": "Người mua",
+   "extra": "CFR (Cost and Freight) chuyển rủi ro khi hàng lên tàu ở cảng đi. Người bán chỉ trả cước đến cảng đến, không chịu rủi ro giữa biển.",
+   "source": "Bee Academy — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "rủi ro của người mua"
+   ]
+  },
+  {
+   "front": "CIF: hàng hỏng giữa biển thì ai đòi bồi thường từ bảo hiểm?",
+   "back": "Người mua",
+   "extra": "Dù người bán đã mua bảo hiểm theo CIF (Cost, Insurance and Freight), rủi ro đã chuyển ở cảng đi. Người mua là bên đòi bồi thường.",
+   "source": "Bee Academy — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "người mua đòi bồi thường từ bảo hiểm người bán đã mua"
+   ]
+  },
+  {
+   "front": "CIF: người bán trả cước đến đâu?",
+   "back": "Cảng đến",
+   "extra": "CIF (Cost, Insurance and Freight) tách chi phí và rủi ro: người bán trả cước tàu đến Rotterdam nhưng rủi ro chuyển khi hàng lên tàu ở cảng đi.",
+   "source": "Bee Academy — slide 11 (PDF tr.11)",
+   "section": "P02",
+   "tokens": [
+    "Người bán trả đến nơi đến: cước tàu đến Rotterdam"
+   ]
+  },
+  {
+   "front": "CFR, CIF, CPT và CIP thường ghi điều kiện cước gì trên vận đơn?",
+   "back": "FREIGHT PREPAID",
+   "extra": "Nhóm C có người bán trả cước chính, nên vận đơn ghi prepaid. Đây là cơ hội để Bee bán cước cho người bán.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "CFR, CIF, CPT, CIP Người bán FREIGHT PREPAID"
+   ]
+  },
+  {
+   "front": "Khi Bee có cơ hội bán cước cho người bán?",
+   "back": "Khi điều kiện thuộc nhóm C",
+   "extra": "Với CFR, CIF, CPT, CIP, người bán chọn forwarder và trả cước chính. Với nhóm F, người mua là bên trả cước nên Bee thường bán dịch vụ xe, hải quan và phí đầu xuất.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "Người bán chọn forwarder: cơ hội bán cước của Bee"
+   ]
+  }
+ ]
+}

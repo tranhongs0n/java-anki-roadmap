@@ -1,0 +1,31 @@
+{
+ "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "CIP: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi giao hàng cho người chuyên chở đầu tiên",
+   "extra": "CIP (Carriage and Insurance Paid To) dùng cho mọi phương thức. Người bán trả cước và mua bảo hiểm đến nơi đến, nhưng rủi ro chuyển từ người chuyên chở đầu tiên.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Giao cho người chuyên chở đầu tiên"
+   ]
+  },
+  {
+   "front": "CIF Rotterdam: ai trả phí đầu nhập, thủ tục và thuế nhập khẩu?",
+   "back": "Người mua",
+   "extra": "CIF (Cost, Insurance and Freight) chỉ kéo nghĩa vụ của người bán đến cảng đến. Mọi chi phí sau đó ở đầu nhập thuộc người mua.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "Phí đầu nhập, thủ tục, thuế NK"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "DPU khác DAP ở nghĩa vụ dỡ hàng thế nào?",
+   "back": "<ul><li>DPU (Delivered at Place Unloaded): người bán dỡ hàng</li><li>DAP (Delivered at Place): người mua dỡ hàng</li></ul>",
+   "extra": "Với DAP (Delivered at Place), hàng đến nơi chỉ định và sẵn sàng dỡ, người mua dỡ. Với DPU (Delivered at Place Unloaded), người bán phải dỡ xuống.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đến nơi chỉ định, đã dỡ xuống"
+   ]
+  },
+  {
+   "front": "DDP: ai làm thủ tục và nộp thuế nhập khẩu?",
+   "back": "Người bán",
+   "extra": "DDP (Delivered Duty Paid) là nghĩa vụ lớn nhất của người bán: người bán làm cả thủ tục nhập và nộp thuế tại nước người mua.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "DDP Bán Bán – Bán"
+   ]
+  },
+  {
+   "front": "DAP, DPU và DDP thường ghi điều kiện cước gì trên vận đơn?",
+   "back": "FREIGHT PREPAID",
+   "extra": "Nhóm D có người bán lo đến nơi đến, nên cước chính được trả trước. Bee cần chuẩn bị đại lý đầu nhập cho chặng này.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "DAP, DPU, DDP Người bán FREIGHT PREPAID"
+   ]
+  },
+  {
+   "front": "Khi Bee cần chuẩn bị đại lý đầu nhập?",
+   "back": "Khi điều kiện thuộc nhóm D",
+   "extra": "DAP, DPU và DDP bắt người bán lo đến nơi đến. Bee cần có đại lý ở đầu nhập để xử lý thủ tục, giao hàng hoặc nghĩa vụ thuế theo điều kiện.",
+   "source": "Bee Academy — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "cần đại lý đầu nhập của Bee"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "DAP: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng đến nơi chỉ định, sẵn sàng dỡ",
+   "extra": "DAP (Delivered at Place) bắt người bán chịu rủi ro và chi phí đến nơi đến, nhưng người mua là bên dỡ hàng và làm thủ tục nhập.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng đến nơi chỉ định, sẵn sàng dỡ"
+   ]
+  },
+  {
+   "front": "DDP: ai trả xe từ cảng đến đến kho người mua?",
+   "back": "Người bán",
+   "extra": "DDP (Delivered Duty Paid) là nghĩa vụ lớn nhất: người bán lo cả cước biển, thủ tục, thuế nhập và xe giao đến kho người mua.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "Xe cảng đến →kho người mua"
+   ]
+  },
+  {
+   "front": "Với DDP, người mới nên làm gì khi khách hỏi nghĩa vụ thuế nhập khẩu?",
+   "back": "Chuyển cấp cho Sales senior và đại lý",
+   "extra": "DDP (Delivered Duty Paid) bắt người bán lo thủ tục và thuế nhập ở nước người mua. Đây là nghĩa vụ lớn nhất, không nên tự tư vấn khi chưa có bộ phận hải quan xác nhận.",
+   "source": "Bee Academy — slide 14 (PDF tr.14)",
+   "section": "P02",
+   "tokens": [
+    "Chuyển cấp cho Sales senior, đại lý"
+   ]
+  }
+ ]
+}

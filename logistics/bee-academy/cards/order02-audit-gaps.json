@@ -1,0 +1,31 @@
+{
+ "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "EXW: rủi ro chuyển sang người mua khi nào?",
+   "back": "Khi hàng sẵn sàng tại cơ sở người bán, chưa bốc lên xe",
+   "extra": "EXW (Ex Works) là nghĩa vụ nhỏ nhất của người bán. Người mua chịu rủi ro ngay tại kho hoặc nhà máy, trước cả khi hàng được bốc lên xe.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "Hàng sẵn sàng tại cơ sở người bán (chưa bốc lên xe)"
+   ]
+  },
+  {
+   "front": "Ngoài EXW, ai làm thủ tục xuất khẩu trong 11 điều kiện?",
+   "back": "Người bán",
+   "extra": "Bảng 11 điều kiện chỉ có EXW (Ex Works) bắt người mua làm thủ tục xuất. Từ FCA (Free Carrier) đến DDP (Delivered Duty Paid), người bán làm thủ tục xuất khẩu.",
+   "source": "Bee Academy — slide 10 (PDF tr.10)",
+   "section": "P02",
+   "tokens": [
+    "FCA Bán Mua"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Điều kiện nào thường ghi FREIGHT COLLECT trên vận đơn?",
+   "back": "<ul><li>EXW (Ex Works) — người mua trả cước</li><li>FCA (Free Carrier) — người mua trả cước</li><li>FAS (Free Alongside Ship) — người mua trả cước</li><li>FOB (Free On Board) — người mua trả cước</li></ul>",
+   "source": "Bee Academy P02 — slide 12 (PDF tr.12)",
+   "section": "P02",
+   "tokens": [
+    "FREIGHT COLLECT"
+   ],
+   "extra": "EXW (Ex Works), FCA (Free Carrier), FAS (Free Alongside Ship) và FOB (Free On Board) do người mua trả cước chính, nên vận đơn ghi FREIGHT COLLECT. Bee vẫn bán được xe, hải quan và phí đầu xuất."
+  }
+ ]
+}

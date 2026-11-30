@@ -1,0 +1,21 @@
+{
+ "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::incoterms"
+ ],
+ "cards": [
+  {
+   "front": "Bảo hiểm là nghĩa vụ bắt buộc của điều kiện nào?",
+   "back": "<ul><li>CIF (Cost, Insurance and Freight) — bảo hiểm ICC (C) tối thiểu</li><li>CIP (Carriage and Insurance Paid To) — bảo hiểm ICC (A)</li></ul>",
+   "source": "Bee Academy P02 — slide 6 (PDF tr.6)",
+   "section": "P02",
+   "tokens": [
+    "chỉ CIF, CIP"
+   ],
+   "extra": "Chỉ CIF (Cost, Insurance and Freight) và CIP (Carriage and Insurance Paid To) bắt người bán mua bảo hiểm. CIF dùng mức tối thiểu ICC (C); CIP dùng ICC (A)."
+  }
+ ]
+}

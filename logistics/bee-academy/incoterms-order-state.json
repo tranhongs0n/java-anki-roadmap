@@ -1,0 +1,412 @@
+{
+ "1796034646036": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 2,
+  "due": 1796046015
+ },
+ "1796033497303": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633333
+ },
+ "1796033497304": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633334
+ },
+ "1796033497305": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633335
+ },
+ "1796033497306": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633336
+ },
+ "1796033497307": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633337
+ },
+ "1796033497308": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633338
+ },
+ "1796033497309": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633339
+ },
+ "1796033497313": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633343
+ },
+ "1795071716244": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1628114
+ },
+ "1795071716245": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1628115
+ },
+ "1795071716263": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1628120
+ },
+ "1795071716268": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1628122
+ },
+ "1795071716269": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1628123
+ },
+ "1795071716270": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1628124
+ },
+ "1796014546769": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633113
+ },
+ "1796014546770": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633114
+ },
+ "1796014546771": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633115
+ },
+ "1796014546772": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633116
+ },
+ "1796032404825": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633246
+ },
+ "1796014546777": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633121
+ },
+ "1796032404826": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 2,
+  "due": 1796045823
+ },
+ "1796032404827": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633248
+ },
+ "1796032404828": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633249
+ },
+ "1796032404829": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633250
+ },
+ "1796032404830": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 2,
+  "due": 1796045976
+ },
+ "1796032404831": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633252
+ },
+ "1796032404832": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633253
+ },
+ "1796032404833": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633254
+ },
+ "1796032404834": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633255
+ },
+ "1796032404835": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633256
+ },
+ "1796032404836": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633257
+ },
+ "1796032404837": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633258
+ },
+ "1796032404838": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633259
+ },
+ "1796032404839": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633260
+ },
+ "1796032404840": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633261
+ },
+ "1796032404841": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633262
+ },
+ "1796032404842": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633263
+ },
+ "1796032404843": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633264
+ },
+ "1796032404844": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633265
+ },
+ "1796032404845": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633266
+ },
+ "1796032404846": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633267
+ },
+ "1796032404847": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 1,
+  "due": 1796034686
+ },
+ "1796032404848": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633269
+ },
+ "1796032404849": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633270
+ },
+ "1796032404850": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633271
+ },
+ "1796032404851": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633272
+ },
+ "1796032404852": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633273
+ },
+ "1796032404853": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 0,
+  "due": 1633274
+ },
+ "1796032404855": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 1,
+  "due": 1796036877
+ },
+ "1796032404856": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 1,
+  "due": 1796036896
+ },
+ "1796032404857": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633278
+ },
+ "1796032404858": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 1,
+  "due": 1796037270
+ },
+ "1796032404859": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633280
+ },
+ "1796032404860": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633281
+ },
+ "1796032404861": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633282
+ },
+ "1796032404862": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633283
+ },
+ "1796032404854": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633275
+ },
+ "1796032404864": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633285
+ },
+ "1796032404865": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633286
+ },
+ "1796032404866": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633287
+ },
+ "1796032404863": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633284
+ },
+ "1796045784465": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633350
+ },
+ "1796045784467": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633351
+ },
+ "1796045784468": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633352
+ },
+ "1796045784469": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633353
+ },
+ "1796045784470": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633354
+ },
+ "1796045784471": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633355
+ },
+ "1796045784472": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633356
+ },
+ "1796045784473": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633357
+ },
+ "1796045784474": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633358
+ },
+ "1796045784475": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633359
+ },
+ "1796045784476": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633360
+ },
+ "1796045784477": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633361
+ },
+ "1796045784478": {
+  "deck": "Logistics::Incoterms::05 CIF & DDP chuyên sâu",
+  "reps": 0,
+  "due": 1633362
+ },
+ "1796014546910": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633122
+ },
+ "1796014546911": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633123
+ },
+ "1796014546912": {
+  "deck": "Logistics::Incoterms::01 Cách đọc & phân nhóm",
+  "reps": 0,
+  "due": 1633124
+ },
+ "1796014546913": {
+  "deck": "Logistics::Incoterms::03 CFR CIF CPT CIP",
+  "reps": 0,
+  "due": 1633125
+ },
+ "1796014546914": {
+  "deck": "Logistics::Incoterms::00 Tổng quan",
+  "reps": 0,
+  "due": 1633126
+ },
+ "1796014546915": {
+  "deck": "Logistics::Incoterms::04 DAP DPU DDP",
+  "reps": 0,
+  "due": 1633127
+ },
+ "1796014546916": {
+  "deck": "Logistics::Incoterms::02 EXW FCA FAS FOB",
+  "reps": 2,
+  "due": 1796046170
+ }
+}
