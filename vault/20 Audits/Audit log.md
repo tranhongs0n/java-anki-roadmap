@@ -181,3 +181,8 @@ Giữ thẻ đọc bit `jv-70-375459ceed`. Thay thẻ gộp `jv-70-ba5df2c082` (
 ### 2026-11-30 — bulk xoá prefix "Effective Java Item N" khỏi Front
 
 108 thẻ EJ3E có prefix số item trong Front (nguồn đã có trong Source). 107 thẻ đổi Front in-place và đổi luôn CardKey để giữ nguyên note id/history; repo `cards/ej3e-*.json` cập nhật theo. Thẻ `jv-4003-cf9d564a09` (note 1795746563625, Item 11, reps 0) sau khi bỏ prefix trùng hẳn với `jv-3017-71d55eefd2` (note 1795745335423, Thinking in Java ch17, reps 0) trong Collections::Map; contract equals/hashCode cũng đã có `jv-3017-41de2f3f2e`. Đã xoá thẻ EJ trùng và entry repo, giữ thẻ TiJ.
+
+
+### 2026-11-30 — CE1 code card (xoa)
+
+Xoa note 1796023451848 / card 1796023451849 "Loi trong yeu CE1 la gi? -> Tu chot container hoac xe cho hang lanh, qua kho, nguy hiem thay vi chuyen cap". Fail atomic (Back la danh sach 3 loai hang) va fail relevance (hoc ma CE1 khong doi hanh vi). Cac su kien da co the atomic: note 1796023451819 "Người mới có được tự quyết..." (reps 4), 1796023451822 cold (nhiet do), 1796023451823 OT/FR (kich thuoc/trong luong), 1796023451824 hoa chat (MSDS), 1796023451833 duong bo (giay phep/khao sat tuyen). reps 0 nen xoa khong mat lich su.
