@@ -191,7 +191,7 @@
    ]
   },
   {
-   "front": "Sản phẩm chính của P01 là gì?",
+   "front": "Sản phẩm chính dùng để nhận diện phương án vận tải là gì?",
    "back": "Phiếu nhận diện phương án vận tải",
    "source": "Bee Academy P01 — slide 3 (PDF tr.3)",
    "section": "P01",
@@ -227,7 +227,7 @@
    ]
   },
   {
-   "front": "Đường biển có ưu điểm gì về chi phí theo bảng so sánh P01?",
+   "front": "Đường biển có ưu điểm gì về chi phí?",
    "back": "Thường thấp trên mỗi tấn",
    "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
    "section": "P01",
@@ -236,7 +236,7 @@
    ]
   },
   {
-   "front": "Đường sắt phù hợp cho tuyến nào theo P01?",
+   "front": "Đường sắt phù hợp cho tuyến nào?",
    "back": "Tuyến dài trên đất liền, Bắc – Nam, Trung Quốc",
    "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
    "section": "P01",
@@ -245,7 +245,7 @@
    ]
   },
   {
-   "front": "Hàng không phù hợp với nhóm hàng nào theo P01?",
+   "front": "Hàng không phù hợp với nhóm hàng nào?",
    "back": "Hàng gấp, giá trị cao, hàng mẫu",
    "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
    "section": "P01",
@@ -404,7 +404,7 @@
    ]
   },
   {
-   "front": "Cụm cảng biển phía Bắc được P01 nêu tên là gì?",
+   "front": "Cụm cảng biển phía Bắc là gì?",
    "back": "Hải Phòng, trong đó có Lạch Huyện",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
@@ -413,7 +413,7 @@
    ]
   },
   {
-   "front": "Hai cụm cảng phía Nam được P01 nêu tên là gì?",
+   "front": "Hai cụm cảng phía Nam là gì?",
    "back": "Cát Lái và Cái Mép – Thị Vải",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
@@ -422,9 +422,9 @@
    ]
   },
   {
-   "front": "Sân bay hàng hóa phía Nam được P01 nêu tên là gì?",
+   "front": "Sân bay hàng hóa phía Nam là gì?",
    "back": "Tân Sơn Nhất",
-   "extra": "P01 lists three cargo airports: Nội Bài (north), Tân Sơn Nhất (south), Đà Nẵng (central). For a shipment originating in the south, Tân Sơn Nhất is the named airport — choosing Nội Bài or Đà Nẵng would send the truck to the wrong city.",
+   "extra": "Nội Bài serves the north, Tân Sơn Nhất the south, Đà Nẵng the central region. For a shipment originating in the south, Tân Sơn Nhất is the cargo airport — choosing Nội Bài or Đà Nẵng sends the truck to the wrong city.",
    "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
    "section": "P01",
    "tokens": [
@@ -516,7 +516,7 @@
    ]
   },
   {
-   "front": "Sales dùng P01 để làm gì trước khi xin giá?",
+   "front": "Sales cần làm gì trước khi xin giá?",
    "back": "Hỏi đủ 5 câu nhận diện lô hàng",
    "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
    "section": "P01",
@@ -525,17 +525,17 @@
    ]
   },
   {
-   "front": "Docs dùng P01 để đối chiếu gì?",
+   "front": "Docs đối chiếu gì trong một lô hàng?",
    "back": "Docs (Documentation) — Đúng số container và số seal",
    "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
    "section": "P01",
    "tokens": [
     "Docs: đối chiếu đúng số cont, seal"
    ],
-   "hash": "01733d459fb645a27fdf411a3ea171c0"
+   "hash": "1d91e5d6a9956bfcc900e01e5233692e"
   },
   {
-   "front": "Trucking dùng P01 để kiểm tra gì?",
+   "front": "Trucking kiểm tra gì trước khi điều xe?",
    "back": "Chọn đúng xe và kiểm giờ cấm tải",
    "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
    "section": "P01",
@@ -544,7 +544,7 @@
    ]
   },
   {
-   "front": "Lỗi trọng yếu CE1 của P01 là gì?",
+   "front": "Lỗi trọng yếu CE1 là gì?",
    "back": "Tự chốt container hoặc xe cho hàng lạnh, quá khổ, nguy hiểm thay vì chuyển cấp",
    "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
    "section": "P01",
@@ -553,7 +553,7 @@
    ]
   },
   {
-   "front": "Lỗi trọng yếu CE2 của P01 là gì?",
+   "front": "Lỗi trọng yếu CE2 là gì?",
    "back": "Hứa giá hoặc thời gian theo xu hướng thay vì báo giá thực",
    "example": "<b>Sai (CE2):</b> Sales nói \"lô FCL đi Hamburg khoảng 1.200 USD, 25 ngày\" chỉ vì \"lần trước cũng thế\". Giá phải do Pricing báo, lịch do hãng xác nhận — khách lập kế hoạch trên con số hứa sai thì phát sinh tranh chấp và trễ.<br><b>Đúng:</b> \"Chi phí chỉ là xu hướng, tùy tuyến/lô hàng/phụ phí/mùa vụ; em để Pricing báo giá rồi báo lại.\"",
    "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
@@ -563,17 +563,17 @@
    ]
   },
   {
-   "front": "Điều kiện để đạt bài kiểm tra P01 là gì?",
+   "front": "Điều kiện để đạt bài kiểm tra là gì?",
    "back": "≥ 80/100 và không mắc lỗi CE (Critical Error) nào",
    "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
    "section": "P01",
    "tokens": [
     "≥ 80/100 và không mắc CE nào mới đạt"
    ],
-   "hash": "75da99e797443063b43d66fb242fec17"
+   "hash": "a14908418a1c8b50c36cadc2c61a3855"
   },
   {
-   "front": "Lỗi trọng yếu CE3 của P01 là gì?",
+   "front": "Lỗi trọng yếu CE3 là gì?",
    "back": "Không ghi thông tin còn thiếu và người xác minh mà vẫn chốt phương án",
    "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
    "section": "P01",
@@ -581,7 +581,7 @@
     "CE3 Bỏ trống thông tin thiếu"
    ],
    "example": "<b>Sai (CE3):</b> Sales nhận lô máy dệt cao 3,2 m nhưng không ghi \"cần kích thước, trọng tâm, giấy phép\" và không nêu ai xác minh, rồi vẫn chốt phương án.<br><b>Đúng:</b> điền đủ cột \"thông tin còn thiếu\" và \"người xác minh\" trên Phiếu nhận diện trước khi chốt.",
-   "extra": "CE3 là lỗi bỏ trống dữ liệu trên Phiếu nhận diện: khi thiếu \"thông tin còn thiếu\" hoặc \"người xác minh\", phương án được chốt trên phỏng đoán. Handout P01 tr.6 bắt điền đủ hai cột này; cùng CE1/CE2, mắc CE nào thì bài kiểm tra P01 không đạt dù điểm ≥80/100."
+   "extra": "CE3 là lỗi bỏ trống dữ liệu trên Phiếu nhận diện: khi thiếu \"thông tin còn thiếu\" hoặc \"người xác minh\", phương án được chốt trên phỏng đoán. Handout tr.6 bắt điền đủ hai cột này; cùng CE1/CE2, mắc CE nào thì bài kiểm tra không đạt dù điểm ≥80/100."
   }
  ]
 }
