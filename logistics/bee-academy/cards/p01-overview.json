@@ -79,13 +79,14 @@
    ]
   },
   {
-   "front": "Ví dụ nào trong P01 minh họa vận tải đa phương thức?",
-   "back": "Xe ra cảng → tàu biển → xe giao kho",
+   "front": "Chuỗi vận chuyển nào là ví dụ về vận tải đa phương thức?",
+   "back": "Xe ra cảng → tàu biển → xe giao kho — một hành trình dùng nhiều phương thức vận tải.",
    "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
    "section": "P01",
    "tokens": [
     "xe ra cảng, tàu biển, xe giao kho"
-   ]
+   ],
+   "hash": "879d03c6b147f902732db76da1bfae7e"
   },
   {
    "front": "Container 20'DC dùng cho loại hàng nào?",

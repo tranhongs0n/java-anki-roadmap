@@ -10,7 +10,7 @@ def main():
     cfg=anki("getDeckConfig",{"deck":"Logistics::VNM 00 Tổng quan"})["result"]["id"]
     live_ids=anki("findNotes",{"query":'deck:"Logistics"'})["result"]
     live=anki("notesInfo",{"notes":live_ids})["result"] if live_ids else []
-    seen={norm((n["fields"].get("Front") or n["fields"].get("Text"))["value"]) for n in live if n["fields"].get("Front") or n["fields"].get("Text")}
+    seen={n["fields"]["LogisticsHash"]["value"] for n in live if "LogisticsHash" in n["fields"]}
     decks=set(anki("deckNames")["result"])
     totals={"new":0,"skipped":0}
     ids=[]
@@ -23,11 +23,10 @@ def main():
             anki("setDeckConfigId",{"decks":[deck],"configId":cfg})
         notes=[]
         for cd in b["cards"]:
-            k=norm(cd["front"])
-            if k in seen:
+            h=cd.get("hash") or hashlib.md5(cd["front"].strip().encode()).hexdigest()
+            if h in seen:
                 totals["skipped"]+=1; continue
-            seen.add(k)
-            h=hashlib.md5(cd["front"].strip().encode()).hexdigest()
+            seen.add(h)
             notes.append({"deckName":deck,"modelName":"Logistics Basic",
                 "fields":{"Front":cd["front"],"Back":cd["back"],"Source":cd["source"],
                           "LogisticsHash":h,"Section":cd["section"]},
