@@ -579,7 +579,9 @@
    "section": "P01",
    "tokens": [
     "CE3 Bỏ trống thông tin thiếu"
-   ]
+   ],
+   "example": "<b>Sai (CE3):</b> Sales nhận lô máy dệt cao 3,2 m nhưng không ghi \"cần kích thước, trọng tâm, giấy phép\" và không nêu ai xác minh, rồi vẫn chốt phương án.<br><b>Đúng:</b> điền đủ cột \"thông tin còn thiếu\" và \"người xác minh\" trên Phiếu nhận diện trước khi chốt.",
+   "extra": "CE3 là lỗi bỏ trống dữ liệu trên Phiếu nhận diện: khi thiếu \"thông tin còn thiếu\" hoặc \"người xác minh\", phương án được chốt trên phỏng đoán. Handout P01 tr.6 bắt điền đủ hai cột này; cùng CE1/CE2, mắc CE nào thì bài kiểm tra P01 không đạt dù điểm ≥80/100."
   }
  ]
 }
