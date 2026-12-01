@@ -1,0 +1,92 @@
+{
+ "deck": "Logistics::Bee Academy::P03 Vận hành lô xuất::02 Bộ phận & bàn giao",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03",
+  "topic::van-hanh-lo-xuat"
+ ],
+ "cards": [
+  {
+   "front": "Cus và Docs khác nhau thế nào?",
+   "back": "Cus (Customer Service) giữ lịch và booking; Docs (Documentation) giữ chứng từ và vận đơn",
+   "extra": "Sự phân công này tách người giữ quan hệ khách hàng khỏi người giữ hồ sơ chứng từ, nên khi khách hỏi về lịch tàu thì gặp Cus còn khi cần bản gốc vận đơn thì gặp Docs. Cách tách này giảm rủi ro một người vừa hứa với khách vừa tự sửa chứng từ, nhưng cũng tạo ra điểm mù nếu hai bên không cập nhật cho nhau sau mỗi thay đổi.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "8247233dcdee14dd6e75821705b6e7c6"
+  },
+  {
+   "front": "Sales làm gì trong một lô xuất và làm việc nhiều với ai?",
+   "back": "Tìm khách, tư vấn, báo giá, giữ quan hệ — làm việc nhiều với khách, Pricing và Cus",
+   "extra": "Sales giữ quan hệ khách và chốt giá, nên đầu vào của Sales là giá từ Pricing và đầu ra là báo giá được khách chấp nhận. Sau khi khách đồng ý, Sales bàn giao cho Cus để đặt chỗ.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "35ea5e47459576bee4f658aab1f5a787"
+  },
+  {
+   "front": "Pricing làm gì và làm việc với ai?",
+   "back": "Lấy giá hãng tàu, hãng bay, đối tác — làm việc với Sales và nhà cung cấp",
+   "extra": "Pricing là bộ phận mua giá: nhận yêu cầu từ Sales, hỏi hãng tàu hoặc đối tác rồi trả con số cho Sales báo khách. Pricing không tiếp khách và không giữ booking, nên mọi thay đổi sau khi chào giá phải qua Sales.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "b7dc9082b73ab1ad6edfdd6b930e338d"
+  },
+  {
+   "front": "Cus làm gì trong lô xuất và làm việc nhiều với ai?",
+   "back": "Booking, theo dõi lô hàng, cập nhật khách — làm việc với khách, hãng tàu, Trucking và Docs",
+   "extra": "Cus (Customer Service) giữ lịch và booking: đặt chỗ, theo dõi các mốc, cập nhật khách, và điều phối Trucking cùng Docs. Đây là đầu mối khách thường trực của lô hàng, khác Docs là người giữ chứng từ.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "0cd6f294d9a7f9217778a9fba49af981"
+  },
+  {
+   "front": "Docs làm gì trong lô xuất và làm việc nhiều với ai?",
+   "back": "Nháp, phát hành vận đơn; gửi đại lý — làm việc với khách, hãng tàu, đại lý và Cus",
+   "extra": "Docs nhận SI, dựng nháp vận đơn cho khách duyệt, rồi phát hành và gửi thông tin trước cho đại lý đầu nhập. Vì vậy Docs là bộ phận quyết định vận đơn đúng hay sai, còn Cus quyết định lô hàng có đúng lịch hay không.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "652e853bc7ea5204f14cd3a7728901e9"
+  },
+  {
+   "front": "Bộ phận hải quan (HQ) làm gì và làm việc với ai?",
+   "back": "Khai báo, thông quan, tư vấn tuân thủ — làm việc với khách và cơ quan hải quan",
+   "extra": "HQ khai tờ khai xuất, xử lý thông quan và tư vấn các vấn đề tuân thủ như mã hàng hay thuế. Đây là bộ phận duy nhất làm việc trực tiếp với cơ quan hải quan, nên câu hỏi về thuế và HS phải chuyển về đây chứ không tự trả lời khách.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "24b873f3d23648d7726291c784c3e128"
+  },
+  {
+   "front": "Trucking làm gì và làm việc nhiều với ai?",
+   "back": "Kế hoạch xe, lấy rỗng, đóng hàng, hạ bãi — làm việc với Cus, nhà xe và khách",
+   "extra": "Trucking lo toàn bộ phần bánh xe: điều xe lấy vỏ rỗng ở depot, đóng hàng tại kho, niêm phong và hạ bãi trước giờ cắt. Vì thế mọi trễ ở mốc đóng hàng hay hạ bãi đều quy về giờ xe của Trucking.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "85436ab87c0bd4242206e32491ef5e34"
+  },
+  {
+   "front": "Kế toán làm gì trong lô xuất và làm việc với ai?",
+   "back": "Hóa đơn, công nợ, thanh toán nhà cung cấp — làm việc với Sales, Cus và Docs",
+   "extra": "Kế toán phát hành hóa đơn cho khách và thanh toán cho hãng tàu, nhà xe, đại lý. Vì hóa đơn phải khớp đúng giá đã báo và đúng điều khoản, Kế toán là điểm kiểm soát cuối của một lô hàng chứ không chỉ là bước thu tiền.",
+   "source": "Bee Academy P03 — slide 10 (PDF tr.10)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "c2e80eab679c188e43fe034a42dece2c"
+  },
+  {
+   "front": "Thông tin thất lạc nhiều nhất ở đâu trong lô hàng?",
+   "back": "Tại các chỗ bàn giao giữa các bộ phận",
+   "extra": "Mỗi lần chuyển giao là một lần thông tin phải được kể lại bằng lời hoặc bằng file, nên chi tiết dễ bị rơi hoặc hiểu khác đi. Ví dụ số chì do bộ phận hiện trường đọc miệng cho người làm chứng từ dễ sai một chữ số, và hậu quả là vận đơn lệch với thực tế, phải sửa và phát sinh phí đúng vào lúc tàu sắp chạy.",
+   "source": "Bee Academy P03 — slide 11 (PDF tr.11)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "690f7c091f47bb34dfa32ad393615462"
+  }
+ ]
+}

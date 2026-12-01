@@ -1,0 +1,128 @@
+{
+ "deck": "Logistics::Bee Academy::P03 Vận hành lô xuất::01 Mô hình & Bee",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03",
+  "topic::van-hanh-lo-xuat"
+ ],
+ "cards": [
+  {
+   "front": "Forwarder khác hãng tàu ở điểm cốt lõi nào?",
+   "back": "Forwarder tổ chức vận chuyển và thủ tục cho chủ hàng, nhưng thường không sở hữu tàu, máy bay hay xe",
+   "extra": "Forwarder thuê hãng tàu, hãng bay, nhà xe rồi bán lại thành một dịch vụ trọn gói cho chủ hàng, gồm cả thủ tục xuất nhập. Vì không có tài sản lớn, giá của forwarder phụ thuộc giá mua từ các hãng — khác mô hình hãng tàu, nơi tài sản là chính.",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "70f82b69b4fa37a5951a7858216386a3"
+  },
+  {
+   "front": "Đại lý hải quan làm gì cho chủ hàng?",
+   "back": "Thay chủ hàng làm thủ tục hải quan",
+   "extra": "Đại lý hải quan chỉ nhận phần khai báo và thông quan, không tổ chức vận tải và không có tài sản phương tiện. Vì vậy một lô hàng có thể qua cả forwarder và đại lý hải quan, mỗi bên một phần việc.",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "cd3a9d64cfe29384381142029d9fce39"
+  },
+  {
+   "front": "3PL khác forwarder ở phạm vi dịch vụ nào?",
+   "back": "3PL nhận trọn một phần chuỗi: vận tải, kho, phân phối — nên có thể có kho và xe",
+   "extra": "3PL (Third-Party Logistics) không chỉ lo chuyến hàng mà nhận cả một đoạn chuỗi như lưu kho và phân phối, nên thường đầu tư kho bãi và xe. Forwarder chỉ tổ chức vận chuyển từng lô, còn tài sản lớn như tàu, cảng thuộc nhóm hãng tàu, nhà xe, kho, cảng.",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "438a975c43ec9ca17fe31baf8f33baf6"
+  },
+  {
+   "front": "Loại hình nào sở hữu và khai thác phương tiện, kho, cảng?",
+   "back": "Hãng tàu, nhà xe, kho, cảng",
+   "extra": "Đây là nhóm có tài sản lớn trong bảng bốn mô hình: hãng tàu sở hữu tàu, nhà xe sở hữu đầu kéo, kho và cảng sở hữu bãi bến. Forwarder, NVOCC và đại lý hải quan đều không nằm trong nhóm này.",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "f3789d147981d2f5d6afff37463d0797"
+  },
+  {
+   "front": "Bee thuộc mô hình logistics nào?",
+   "back": "Kết hợp nhiều mô hình: forwarder, NVOCC phát hành House B/L, làm hải quan, vận tải nội địa và kho",
+   "extra": "Bee không chọn một mô hình duy nhất mà ghép nhiều vai trong cùng một lô: tổ chức vận chuyển như forwarder, phát hành vận đơn riêng như NVOCC, khai hải quan, chạy xe nội địa và giữ kho. Vì thế một lô áo của Sao Mai có ít nhất năm bộ phận Bee tham gia.",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "82658d07998bb3f8507d4de4e36d2aa0"
+  },
+  {
+   "front": "NVOCC khác forwarder thế nào?",
+   "back": "NVOCC (Non-Vessel Operating Common Carrier) phát hành House B/L (House Bill of Lading) của chính mình nhưng không sở hữu tàu",
+   "extra": "Điểm khác biệt nằm ở tư cách pháp lý chứ không ở việc có tàu: NVOCC tự đứng tên là người chuyên chở, phát hành vận đơn của chính mình cho khách, và chịu trách nhiệm với khách như một hãng tàu. Nhờ đó khách có một chứng từ vận tải độc lập dù hàng thực tế nằm trên tàu của hãng khác do NVOCC thuê chỗ.",
+   "source": "Bee Academy P03 — slide 6 (PDF tr.6)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "b427818027660543f1894b9c68f6943f"
+  },
+  {
+   "front": "Bee đóng vai trò gì ở đầu xuất của lô Sao Mai?",
+   "back": "Nhận hàng, thủ tục xuất, booking, phát hành House B/L (Bill of Lading) và gửi thông tin cho đại lý",
+   "extra": "Vai trò này gộp nhiều khâu mà nếu tách ra sẽ có nhiều đầu mối đùn đẩy: nhận hàng tại xưởng, làm thủ tục xuất, đặt chỗ trên tàu, rồi phát hành vận đơn của chính mình. Việc đảm nhận cả chuỗi giúp khách chỉ làm việc với một bên, đổi lại forwarder phải chịu trách nhiệm pháp lý với khách trong suốt hành trình.",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "383e6706c87a42fc432fdb73dc928e1c"
+  },
+  {
+   "front": "Đại lý đầu nhập ở nước người mua làm những việc gì?",
+   "back": "Thông báo hàng đến · thu phí đầu nhập · giao hàng cho người nhận",
+   "extra": "Đại lý nước người mua là bên thay Bee ở đầu kia: nhận pre-alert, thông báo hàng đến cho người nhận, thu các khoản phí đầu nhập và giao hàng. Đại lý không tự biết lô hàng đang đến, nên mọi thứ họ làm đều bắt đầu từ pre-alert của Bee.",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "8fdf8b19efae2854f284f0e3eb89a367"
+  },
+  {
+   "front": "Với một lô nhập vào Việt Nam, ai làm đầu xuất và ai làm đầu nhập?",
+   "back": "Đại lý nước ngoài làm đầu xuất; Bee làm đầu nhập tại Việt Nam",
+   "extra": "Vai trò đảo theo chiều hàng: ở lô xuất Bee giữ đầu xuất và đại lý giữ đầu nhập; ở lô nhập thì đại lý nước ngoài là bên gửi pre-alert, còn Bee thông báo hàng đến, thu phí đầu nhập và giao hàng cho người nhận tại Việt Nam.",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "1c47e5e17e0edccd39ee00edf404c4f5"
+  },
+  {
+   "front": "Ai phát hành Master B/L và House B/L?",
+   "back": "B/L (Bill of Lading) — Hãng tàu phát hành MBL (Master Bill of Lading) cho Bee; Bee phát hành HBL (House Bill of Lading) cho Sao Mai",
+   "extra": "MBL do hãng tàu phát hành cho người đặt chỗ, còn HBL do forwarder phát hành cho chủ hàng thật, nên hai vận đơn song song tồn tại ở hai cấp quan hệ khác nhau. Điều này cho phép forwarder gộp nhiều lô lẻ vào một container mà mỗi khách vẫn có vận đơn riêng, nhưng đòi hỏi hai bộ chứng từ phải khớp khi tranh chấp.",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "fc0c63ca19b7f6de06989a375f4ae0b7"
+  },
+  {
+   "front": "Thông tin gửi đại lý đầu nhập trễ hoặc sai gây ra chuyện gì?",
+   "back": "Hàng đến nơi mà người nhận chưa được báo — và đó là lỗi của đầu xuất",
+   "extra": "Đại lý đầu nhập chỉ thông báo hàng đến khi có pre-alert từ Bee, nên pre-alert trễ thì người nhận không chuẩn bị được giấy tờ và xe. Trách nhiệm thuộc đầu xuất chứ không phải đại lý, vì đại lý không tự biết lô hàng đang đến.",
+   "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "ba81705d4fcaa2975ef1f2ded4073b4e"
+  },
+  {
+   "front": "Sáu nhóm dịch vụ của Bee gồm những gì?",
+   "back": "<ul><li>Vận tải biển, hàng không: FCL (Full Container Load), LCL (Less than Container Load)</li><li>Hải quan, tư vấn</li><li>Vận tải nội địa</li><li>Xuyên biên giới Trung Quốc, Lào, Campuchia</li><li>Kho, hàng dự án</li><li>Giải pháp tích hợp door-to-door</li></ul>",
+   "extra": "Sáu nhóm này phủ từ cước đến thủ tục và kho, và nhóm thứ sáu là cách bán trọn gói: một đầu mối door-to-door thay vì khách phải ghép từng nhà cung cấp. Một lô áo thông thường chạm ít nhất ba nhóm: vận tải biển, hải quan và nội địa.",
+   "source": "Bee Academy P03 — slide 8 (PDF tr.8)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "31bf1b3fb4130d5f3122eb53daba592b"
+  },
+  {
+   "front": "Một lô áo xuất của Sao Mai huy động ít nhất những bộ phận nào của Bee?",
+   "back": "Sales, Cus, Trucking, HQ, Docs — và Kế toán thu tiền",
+   "extra": "Năm bộ phận vận hành cộng Kế toán, tức gần như toàn bộ chuỗi nội bộ của một lô FCL. Con số này giải thích vì sao thông tin thất lạc thường xảy ra: càng nhiều điểm bàn giao thì càng nhiều chỗ rơi.",
+   "source": "Bee Academy P03 — slide 8 (PDF tr.8)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "e4882eb304de88fc65174ec8d5caf10d"
+  }
+ ]
+}

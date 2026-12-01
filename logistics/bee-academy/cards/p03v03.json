@@ -1,0 +1,191 @@
+{
+ "deck": "Logistics::Bee Academy::P03 Vận hành lô xuất::03 Lô xuất FCL 8 bước",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03",
+  "topic::van-hanh-lo-xuat"
+ ],
+ "cards": [
+  {
+   "front": "Bước 1 của lô xuất FCL là gì, ai làm, đầu ra là gì?",
+   "back": "Nhận yêu cầu, báo giá, khách xác nhận — Sales và Pricing — đầu ra là báo giá được chấp nhận",
+   "extra": "Bước 1 khép lại bằng một văn bản: khách chấp nhận báo giá. Mốc minh họa là D−10, tức mười ngày trước ngày tàu chạy dự kiến; từ đây mọi bước sau mới được phép bắt đầu.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "b851e2d8e6253cc6376935256f9cd51f"
+  },
+  {
+   "front": "Bước 2 của lô xuất FCL là gì và ai làm?",
+   "back": "Đặt chỗ với hãng tàu và gửi xác nhận cho khách — Cus; đầu ra là booking xác nhận",
+   "extra": "Cus đặt chỗ theo đúng tàu, cảng, loại container và giờ cắt, rồi gửi booking xác nhận cho khách. Mốc minh họa là D−7; booking sai tàu hoặc sai loại container là lỗi phải sửa ngay vì mọi bước sau bám theo nó.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "22c9684d2da2921ba01265ee55b4e353"
+  },
+  {
+   "front": "Bước 3 của lô xuất FCL là gì và ai làm?",
+   "back": "Lấy rỗng, đóng hàng tại kho, niêm phong — Trucking; đầu ra là container đã đóng và có seal",
+   "extra": "Trucking điều xe vào depot lấy vỏ rỗng, đưa về kho đóng hàng rồi niêm phong. Đầu ra là container đã đóng có số seal, mốc minh họa D−4 — đây là bước quyết định có kịp giờ cắt hay không.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "9e22acad63b5d2e524c62325f637ffa8"
+  },
+  {
+   "front": "Bước 4 của lô xuất FCL là gì và ai làm?",
+   "back": "Khai hải quan xuất, thông quan — HQ; đầu ra là tờ khai thông quan",
+   "extra": "HQ khai tờ khai xuất và theo tới khi thông quan; đầu ra là tờ khai đã thông quan. Trong tài liệu học viên, bước này chiếm D−4 đến D−2 vì kiểm hóa hoặc sai mã hàng có thể kéo dài.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "0da59e2d8b1ef7bb3cdca0b87eb46b32"
+  },
+  {
+   "front": "Bước 5 của lô xuất FCL là gì và ai làm?",
+   "back": "Hạ bãi trước giờ cắt và khai VGM — Trucking và Cus; đầu ra là container ở cảng và VGM đã khai",
+   "extra": "Hai việc đi cùng nhau: container phải vào bãi trước giờ cắt, và VGM (Verified Gross Mass) phải được khai đúng hạn thì hãng tàu mới xếp hàng lên tàu. Mốc minh họa D−2.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "4e3d67c7e49224e6f2b79f28f4b67e09"
+  },
+  {
+   "front": "Bước 6 của lô xuất FCL là gì và ai làm?",
+   "back": "Nhận SI, làm nháp vận đơn, khách duyệt — Docs; đầu ra là nháp vận đơn được duyệt",
+   "extra": "SI (Shipping Instruction) là chỉ dẫn làm vận đơn do khách gửi; Docs dựng nháp từ SI và trình khách duyệt trước giờ cắt SI. Nháp phải khớp hóa đơn và phiếu đóng gói, nếu không sẽ phát sinh phí sửa vận đơn.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "ce2d8fe3632dae3d105dd51be6a521e5"
+  },
+  {
+   "front": "Bước 7 của lô xuất FCL là gì và ai làm?",
+   "back": "Tàu chạy: phát hành vận đơn và gửi thông tin cho đại lý — Docs và Cus; đầu ra là House B/L và pre-alert",
+   "extra": "Sau khi tàu chạy, Docs phát hành HBL (House Bill of Lading) cho chủ hàng, Cus gửi thông tin trước cho đại lý đầu nhập. Pre-alert trễ là lỗi của đầu xuất dù đại lý mới là bên báo hàng đến.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "03ad4068097bdac9c11bc4a3c6eca181"
+  },
+  {
+   "front": "Bước 8 của lô xuất FCL là gì và ai làm?",
+   "back": "Hóa đơn, thu tiền, theo dõi đến khi giao — Kế toán và Cus; đầu ra là hóa đơn và khách được cập nhật",
+   "extra": "Lô hàng không kết thúc khi tàu chạy: Kế toán xuất hóa đơn và thu tiền, Cus theo dõi tới khi hàng giao cho người nhận. Đây là bước dễ bị bỏ nhất vì không còn mốc giờ cắt để nhắc.",
+   "source": "Bee Academy P03 — slide 13 (PDF tr.13)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "bcb892fa35366b2b61bd810ecd495dc9"
+  },
+  {
+   "front": "Trong lô Sao Mai, mốc D−10 ứng với việc gì?",
+   "back": "Báo giá được chấp nhận và đặt booking",
+   "extra": "Chuỗi mốc minh họa là D−10 báo giá chấp nhận và đặt booking, D−7 booking xác nhận gửi khách, D−4 lấy rỗng đóng hàng khai hải quan, D−2 hạ bãi VGM và giờ cắt SI, D tàu chạy, D+1→3 phát hành vận đơn, hóa đơn, gửi đại lý. D là ngày tàu chạy dự kiến.",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "449aa6ec9c02e667de48e5e2dea80eb5"
+  },
+  {
+   "front": "Mốc D−7 của lô xuất ứng với việc gì?",
+   "back": "Booking xác nhận gửi khách",
+   "extra": "Sau khi khách chấp nhận báo giá ở D−10, Cus đặt chỗ với hãng tàu và đến D−7 thì gửi booking xác nhận cho khách. Khách nhận xác nhận sớm để kịp chuẩn bị hàng, đóng gói và giấy tờ trước mốc lấy rỗng.",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "bfc5c56fae047e7ce2bd50ca45ddcc8b"
+  },
+  {
+   "front": "Mốc D−4 của lô xuất gồm những việc gì?",
+   "back": "Lấy rỗng, đóng hàng, khai hải quan",
+   "extra": "D−4 là ngày Trucking lấy vỏ rỗng và đóng hàng, đồng thời HQ bắt đầu khai hải quan xuất. Trong tài liệu học viên, bước khai hải quan kéo từ D−4 đến D−2 vì có thể phải kiểm hóa.",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "f3f4d29cc465cfa9e28e818ab32aab35"
+  },
+  {
+   "front": "Mốc D−2 của lô xuất gồm những việc gì?",
+   "back": "Hạ bãi, khai VGM, giờ cắt SI",
+   "extra": "D−2 là mốc dồn ba việc có hạn cứng: container vào bãi, khai VGM và chốt SI. Đây là mốc dễ vỡ nhất trong chuỗi vì cả ba đều phụ thuộc bên ngoài — xe, hãng tàu và khách duyệt nháp.",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "f3441b43c69e2194ba04b08c59fffb35"
+  },
+  {
+   "front": "D+1 đến D+3 của lô xuất là khoảng thời gian làm gì?",
+   "back": "Phát hành vận đơn, hóa đơn, gửi đại lý",
+   "extra": "Sau ngày tàu chạy, Docs phát hành vận đơn và gửi pre-alert cho đại lý, Kế toán xuất hóa đơn. Mốc này không có hạn cứng như giờ cắt nhưng trễ sẽ làm đại lý không kịp báo hàng đến.",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "b08174a1a4a79ec12eb0d6266b493b3b"
+  },
+  {
+   "front": "Trễ mốc đóng hàng hoặc thông quan dẫn đến gì?",
+   "back": "Lỡ giờ cắt, hàng rớt chuyến, phát sinh phí và khách lỡ hạn giao",
+   "extra": "Các mốc của lô xuất là dây xích: trễ đóng hàng hoặc thông quan thì không kịp hạ bãi trước giờ cắt, hàng rớt chuyến và phát sinh phí lưu bãi. Hệ quả cuối là khách trễ hạn giao với người mua — khoản không bù được bằng tiền cước.",
+   "source": "Bee Academy P03 — slide 14 (PDF tr.14)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "30c8e716fddeca3b737efafb23ecadda"
+  },
+  {
+   "front": "Giờ cắt (cut-off) là gì?",
+   "back": "Hạn chót hạ hàng, nộp SI và khai VGM trước khi tàu chạy",
+   "extra": "Giờ cắt là mốc cứng do hãng tàu và cảng đặt, không thương lượng được: quá giờ thì container không lên tàu dù hàng đã sẵn. Vì vậy mọi mốc phía trước — đóng hàng, thông quan, duyệt nháp vận đơn — đều phải xong trước giờ cắt.",
+   "source": "Bee Academy P03 — Tài liệu học viên tr.4",
+   "section": "P03",
+   "tokens": [],
+   "hash": "b4adbe033f385de254b775b208f8cb2f"
+  },
+  {
+   "front": "Năm điểm kiểm soát hay sai ở lô xuất là gì?",
+   "back": "<ul><li>Booking — Cus</li><li>Đóng hàng, hạ bãi — Trucking</li><li>VGM (Verified Gross Mass) — Cus hoặc khách</li><li>Nháp vận đơn — Docs</li><li>Hóa đơn — Kế toán</li></ul>",
+   "extra": "Năm điểm này ứng với năm chỗ sai phổ biến: booking sai tàu hoặc loại container, trễ giờ cắt, khai VGM sai hạn, nháp lệch hóa đơn và phiếu đóng gói, hóa đơn sai giá đã báo. Lỗi ở điểm nào thì phí phát sinh ở điểm đó.",
+   "source": "Bee Academy P03 — slide 16 (PDF tr.16)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "ba9ee382f63557637073d288274b67d4"
+  },
+  {
+   "front": "Ở điểm kiểm soát booking, Cus phải kiểm những gì?",
+   "back": "Đúng tàu, cảng, loại container và giờ cắt",
+   "extra": "Booking sai một trong bốn thứ này là cả chuỗi phía sau lệch: sai tàu thì lỡ chuyến, sai cảng thì xe chạy nhầm bãi, sai loại container thì không đóng được hàng, sai giờ cắt thì mất chỗ. Vì vậy booking là điểm kiểm soát đầu tiên của Cus.",
+   "source": "Bee Academy P03 — slide 16 (PDF tr.16)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "3fcab3f09162ec25c4e594cd35564343"
+  },
+  {
+   "front": "Ở điểm kiểm soát VGM, ai khai và phải đảm bảo gì?",
+   "back": "Cus hoặc khách khai, phải đúng và đúng hạn",
+   "extra": "VGM (Verified Gross Mass) là tổng trọng lượng container có hàng, phải khai trước khi xếp tàu. Khai sai số thì hãng tàu từ chối xếp hoặc phải cân lại; khai trễ thì container không lên tàu dù đã hạ bãi đúng giờ.",
+   "source": "Bee Academy P03 — slide 16 (PDF tr.16)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "9ae4743ce0c34b861bb93d2484f70d57"
+  },
+  {
+   "front": "Ở điểm kiểm soát hóa đơn, Kế toán phải kiểm những gì?",
+   "back": "Đúng giá đã báo và đúng điều khoản",
+   "extra": "Hóa đơn là điểm kiểm soát cuối của lô: phải khớp con số Sales đã chào và khớp điều khoản thanh toán trong hợp đồng. Sai ở đây không làm rớt chuyến nhưng tạo tranh chấp công nợ — khoản khó đòi nhất vì hàng đã giao.",
+   "source": "Bee Academy P03 — slide 16 (PDF tr.16)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "33409aebe38855d558b697c9af0aa5b7"
+  },
+  {
+   "front": "Nháp vận đơn không khớp hóa đơn và packing list gây phí gì?",
+   "back": "Phí sửa vận đơn",
+   "extra": "Vận đơn là chứng từ dùng để thanh toán và để nhận hàng, nên nếu số kiện hay trọng lượng trên đó lệch với hóa đơn và packing list thì ngân hàng có quyền từ chối bộ chứng từ. Sửa lại phải xin hãng tàu phát hành bản mới và thu hồi bản cũ, phát sinh phí cố định mỗi lần, chưa kể thời gian chờ làm lỡ ngày giao hàng.",
+   "source": "Bee Academy P03 — slide 16 (PDF tr.16)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "2c886e3875ef3fb1e95290dd4016b7c9"
+  }
+ ]
+}

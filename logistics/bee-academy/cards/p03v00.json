@@ -1,0 +1,38 @@
+{
+ "deck": "Logistics::Bee Academy::P03 Vận hành lô xuất::00 Tổng quan",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03",
+  "topic::van-hanh-lo-xuat"
+ ],
+ "cards": [
+  {
+   "front": "Bốn câu hỏi giúp một người mới làm việc trơn tru ở Bee là gì?",
+   "back": "<ul><li>Bee làm gì cho khách</li><li>Bước của mình là bước nào</li><li>Nhận gì, giao gì, cho ai</li><li>Có sự cố thì báo ai</li></ul>",
+   "extra": "Bốn câu này chia đúng bốn phần của công việc: hiểu mô hình, định vị bước của mình trong quy trình, xác định điểm bàn giao, và biết đường escalation khi sự cố. Câu 2 và 3 gộp lại thành Sơ đồ bàn giao — sản phẩm chính của module.",
+   "source": "Bee Academy P03 — slide 2 (PDF tr.2)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "8f00ce2412a4b91deabbdb18c6eae669"
+  },
+  {
+   "front": "Sơ đồ bàn giao của một vị trí trả lời những câu hỏi nào?",
+   "back": "Bước mình làm · Nhận gì từ ai · Giao gì cho ai · Mốc nào",
+   "extra": "Sơ đồ là một dòng cho mỗi bước: việc mình làm, đầu vào nhận từ bộ phận nào, đầu ra giao cho ai, và mốc thời gian. Ví dụ dòng của Docs: làm nháp vận đơn, nhận SI và số cont/seal từ khách và Cus, giao nháp vận đơn cho khách, mốc trước giờ cắt SI.",
+   "source": "Bee Academy P03 — slide 3 (PDF tr.3)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "d2d04716e0759deef053f04bc048f6c4"
+  },
+  {
+   "front": "Sản phẩm thứ hai mà P03 yêu cầu mỗi người mang về bộ phận là gì?",
+   "back": "Mẫu tin nhắn báo sự cố đủ 5 ý",
+   "extra": "Ngoài Sơ đồ bàn giao, mỗi người phải viết được tin báo sự cố cho khách trong ngày, đủ năm ý. Đây là kỹ năng được chấm trong case tàu lùi lịch và cũng là một trong ba lỗi trọng yếu của module.",
+   "source": "Bee Academy P03 — slide 3 (PDF tr.3)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "3685cb8cd4043b0a2ae88e2ba70a2079"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "deck": "Logistics::Bee Academy::P03 Vận hành lô xuất::04 Phối hợp & sự cố",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03",
+  "topic::van-hanh-lo-xuat"
+ ],
+ "cards": [
+  {
+   "front": "Bốn nguyên tắc phối hợp khi làm một lô hàng là gì?",
+   "back": "<ul><li>Một đầu mối với khách</li><li>Thông tin ở một nơi</li><li>Bàn giao có xác nhận</li><li>Báo sớm, đủ 4 ý</li></ul>",
+   "extra": "Bốn nguyên tắc xử lý đúng bốn chỗ hay vỡ: khách bị nhiều người hỏi lại, thông tin chỉ nằm trong tin nhắn cá nhân, bên nhận không xác nhận đã nhận, và sự cố bị giữ lại tới khi khách tự phát hiện. Mỗi nguyên tắc tương ứng một lỗi trọng yếu của module này.",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "744730bd5bdc8a3eab10673e12b1f69b"
+  },
+  {
+   "front": "Nguyên tắc một đầu mối với khách để làm gì?",
+   "back": "Khách không phải kể lại câu chuyện cho nhiều người",
+   "extra": "Chỉ một người đại diện Bee trả lời khách, dù bên trong có nhiều bộ phận cùng làm. Nếu khách phải kể lại cho từng người thì thông tin phân mảnh, mỗi người trả lời một kiểu và trách nhiệm không thuộc về ai.",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "35bdf8d1db8b9fa34399567937f27de8"
+  },
+  {
+   "front": "Vì sao thông tin lô hàng phải nằm trên hệ thống chứ không chỉ trong tin nhắn cá nhân?",
+   "back": "Để người khác tra được khi bạn vắng mặt, và để chỉ có một bản đúng",
+   "extra": "Tin nhắn cá nhân chỉ người trong cuộc đọc được, nên khi người đó nghỉ hoặc đổi ca thì lô hàng mất thông tin. Cập nhật lên hệ thống giữ một bản ghi duy nhất, và đó cũng là chỗ đầu mối khách tra khi khách hỏi hàng đang ở đâu.",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "80a495b97be8cceedc4437cb0a637c04"
+  },
+  {
+   "front": "Bàn giao có xác nhận nghĩa là gì?",
+   "back": "Gửi đủ thông tin và bên nhận xác nhận đã nhận",
+   "extra": "Bàn giao không tính là xong khi người giao đã gửi, mà khi người nhận xác nhận đã nhận đủ. Đây là cách chặn đúng chỗ thông tin thất lạc nhiều nhất — các mũi tên giữa hai bộ phận — vì người giao không thể tự cho rằng bên kia đã hiểu.",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "2400c3f7d4493bc3b5f91663725ded99"
+  },
+  {
+   "front": "Khi báo sự cố nội bộ, bốn ý phải có là gì?",
+   "back": "Chuyện gì · Ảnh hưởng · Đã làm gì · Cần gì",
+   "extra": "Bốn ý này giúp người nhận quyết được ngay mà không phải hỏi lại: sự việc gì, ảnh hưởng tới mốc nào, mình đã xử lý đến đâu, và đang cần ai làm gì. Tin chỉ có \"có sự cố\" buộc người nhận quay lại hỏi ba lần.",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "1f9acf825431b24c358586fb6fc078a5"
+  },
+  {
+   "front": "Khách ghét điều gì hơn là sự cố?",
+   "back": "Bị bất ngờ — phải cập nhật chủ động ở mỗi mốc",
+   "extra": "Sự cố thì giải thích được và cùng xử lý, còn việc phát hiện muộn khiến khách mất quyền chủ động với khách hàng của họ. Vì vậy giá trị nằm ở việc báo trước ngay khi biết tin xấu, kèm phương án và mốc thời gian, chứ không phải ở việc chờ có kết quả rồi mới nói; một tin xấu sớm luôn rẻ hơn một tin xấu muộn.",
+   "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "f87e105f9962c33c3ae1a5ab229fb8b2"
+  },
+  {
+   "front": "Khách hỏi 'Hàng đâu rồi?' mà bạn không phải đầu mối thì làm gì?",
+   "back": "Ghi nhận, chuyển đầu mối, báo khách ai gọi lại và khi nào",
+   "extra": "Khách không cần biết cơ cấu nội bộ, chỉ cần biết ai đang nắm lô hàng và khi nào có câu trả lời. Việc chuyển đúng đầu mối kèm cam kết thời điểm phản hồi biến một câu hỏi mơ hồ thành một việc có người chịu trách nhiệm, tránh tình trạng khách gọi ba nơi và không ai nhận, vốn là nguyên nhân phổ biến làm mất niềm tin.",
+   "source": "Bee Academy P03 — slide 19 (PDF tr.19)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "34be28141b91bb32c3c06021e5617e76"
+  },
+  {
+   "front": "Khi khách hỏi \"Hàng đâu rồi?\" mà thông tin chưa có trên hệ thống, bạn làm gì?",
+   "back": "Hỏi bộ phận đang làm bước đó, cập nhật hệ thống rồi trả lời",
+   "extra": "Không đoán và không hứa: hỏi đúng bộ phận đang giữ bước đó, ghi thông tin lên hệ thống rồi mới trả lời khách. Bước cập nhật hệ thống không thừa — nó là bản ghi cho lần hỏi sau của khách hoặc của ca khác.",
+   "source": "Bee Academy P03 — slide 19 (PDF tr.19)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "9f8d84b0b898f284c3bc8d0d02a3e8f5"
+  },
+  {
+   "front": "Khi phát hiện lô hàng có vấn đề, bạn báo cho ai trước?",
+   "back": "Báo đầu mối ngay; đầu mối báo khách kèm phương án",
+   "extra": "Sự cố đi theo đường một đầu mối: người phát hiện báo đầu mối, đầu mối mới là người nói với khách. Giữ sự cố lại hoặc tự nhắn khách là hai lỗi trọng yếu CE1 và CE2 của module này.",
+   "source": "Bee Academy P03 — slide 19 (PDF tr.19)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "fef12e6cfa4737bdf5705099a20e5674"
+  },
+  {
+   "front": "Năm ý của tin nhắn báo sự cố cho khách là gì?",
+   "back": "<ul><li>Chuyện gì</li><li>Ảnh hưởng</li><li>Bee đã làm gì</li><li>Phương án</li><li>Khi nào cập nhật tiếp</li></ul>",
+   "extra": "Khác tin báo nội bộ bốn ý, tin cho khách thêm ý \"phương án\" và ý \"khi nào cập nhật tiếp\" — hai ý biến thông báo thành cam kết. Tin phải gửi trong ngày, qua đầu mối, không đổ lỗi và không hứa điều chưa xác nhận.",
+   "source": "Bee Academy P03 — slide 25 (PDF tr.25)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "9f241dced02c6e072a6a16acf54ba4eb"
+  },
+  {
+   "front": "Pre-alert là gì?",
+   "back": "Thông tin trước mà đầu xuất gửi cho đại lý đầu nhập",
+   "extra": "Pre-alert là gói thông tin Bee gửi đại lý ngay sau khi tàu chạy: số vận đơn, hàng, số container, ETA. Đại lý dựa vào đó để thông báo hàng đến cho người nhận, nên pre-alert trễ là lỗi của đầu xuất dù đại lý mới là người liên hệ người nhận.",
+   "source": "Bee Academy P03 — Tài liệu học viên tr.4",
+   "section": "P03",
+   "tokens": [],
+   "hash": "aa97f76e6c4c926b21f68199be39af01"
+  },
+  {
+   "front": "Escalation là gì?",
+   "back": "Báo lên cấp trên khi vượt quyền hạn hoặc có sự cố",
+   "extra": "Escalation là cơ chế đẩy việc lên người có quyền quyết, dùng khi vượt thẩm quyền hoặc khi sự cố vượt khả năng xử lý. Với người mới ở cấp J1, biết khi nào phải escalation là một phần của năng lực, không phải dấu hiệu làm việc kém.",
+   "source": "Bee Academy P03 — Tài liệu học viên tr.4",
+   "section": "P03",
+   "tokens": [],
+   "hash": "82ad6edc58c511df3ac1e198047a1760"
+  },
+  {
+   "front": "Có được chia sẻ giá và thông tin khách của Bee ra ngoài không?",
+   "back": "Không",
+   "extra": "Giá và dữ liệu khách là tài sản cạnh tranh, nên không được đưa ra ngoài dưới bất kỳ hình thức nào — kể cả kể miệng hay chụp màn hình gửi qua nhóm chat. Vi phạm khoản này là lỗi trọng yếu CE3 của module.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "77960d5c3f2cb38879079a01b05b06bc"
+  },
+  {
+   "front": "Được dùng email hoặc tài khoản cá nhân cho việc công ty không?",
+   "back": "Không",
+   "extra": "Dùng email hay tài khoản cá nhân cho việc công ty làm dữ liệu nằm ngoài tầm kiểm soát của Bee và không tra lại được khi có tranh chấp. Cùng nhóm quy định với việc không chia sẻ giá và thông tin khách ra ngoài.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "16755e5a8b5aa37e6c9e982d2fe3e057"
+  },
+  {
+   "front": "Được nhận tiền vào tài khoản cá nhân không?",
+   "back": "Không",
+   "extra": "Mọi khoản tiền phải vào tài khoản công ty để còn đối chiếu công nợ với khách và nhà cung cấp. Cùng nhóm với quy định không sửa chứng từ trái quy trình; vi phạm là lỗi trọng yếu CE3.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "74e934b8f61b05dd49f96423c1f2105e"
+  },
+  {
+   "front": "Có được sửa chứng từ trái quy định không?",
+   "back": "Không",
+   "extra": "Chứng từ chỉ được sửa theo đúng quy trình và đúng người có quyền, vì mỗi lần sửa phải truy được ai sửa và vì sao. Sửa tay ngoài quy trình làm hồ sơ mất giá trị đối chiếu với hải quan, hãng tàu và ngân hàng.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "f9a5147e900a235ebc223f572e1d6e2d"
+  },
+  {
+   "front": "Quy định đạo đức và quà tặng của Bee yêu cầu gì?",
+   "back": "Không nhận, không đưa lợi ích sai quy định; khai báo xung đột lợi ích",
+   "extra": "Quà tặng hay lợi ích từ nhà cung cấp có thể làm lệch quyết định mua giá và chọn hãng, nên mọi trường hợp phải khai báo để công ty biết. Đây là nhóm quy định đứng cạnh bảo mật và tiền trong danh sách phải biết ngay.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "7c9e24603f122ae1e351a528812dbb59"
+  },
+  {
+   "front": "Quy định an toàn của Bee áp dụng khi nào?",
+   "back": "Khi ra cảng, kho, bãi",
+   "extra": "Cảng, kho và bãi là môi trường có xe container, cần cẩu và hàng nặng, nên quy định an toàn của đơn vị chủ quản áp dụng cho cả người của Bee khi vào làm việc. Đây là nhóm quy định bắt buộc cùng với bảo mật, tiền và đạo đức.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "faa3ae1b9d47eaa49b2cb48fd22e1ca3"
+  },
+  {
+   "front": "Khi không chắc về một quyết định trong công việc, bạn nên làm gì?",
+   "back": "Không tự quyết ngoài quyền hạn; hỏi Mentor hoặc trưởng bộ phận",
+   "extra": "Nguyên tắc này nằm trong nhóm quy định cần biết ngay, cạnh bảo mật, tiền và an toàn. Với người mới ở cấp J1 — làm theo hướng dẫn — việc hỏi đúng lúc là một phần của năng lực, không phải dấu hiệu yếu.",
+   "source": "Bee Academy P03 — slide 20 (PDF tr.20)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "a63edc184610b68287a55dce429e8bba"
+  },
+  {
+   "front": "Trong case tàu lùi 3 ngày, Cus phải làm gì và trong bao lâu?",
+   "back": "Xác nhận ETD mới, giờ cắt mới; hỏi chỗ chuyến khác; báo Sales và Docs — trong 1 giờ",
+   "extra": "Cus là người nhận tin từ hãng tàu, nên phải chốt ngay hai thông số mới (ETD — Estimated Time of Departure và giờ cắt) rồi kiểm tra xem có chuyến sớm hơn không. Trong cùng một giờ đó, Sales và Docs phải được báo để tính hạn giao và sửa vận đơn.",
+   "source": "Bee Academy P03 — slide 24 (PDF tr.24)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "45eb633c5feea07da4fbddc666df6822"
+  },
+  {
+   "front": "Trong case tàu lùi 3 ngày, Docs phải làm gì và trước mốc nào?",
+   "back": "Cập nhật ngày tàu trên vận đơn và báo đại lý ETA mới — trước khi phát hành vận đơn",
+   "extra": "Vận đơn chưa phát hành nên sửa được miễn phí; sau khi phát hành thì phải làm phí sửa vận đơn. Vì vậy Docs phải chốt ngày tàu mới trước khi ký, và gửi ETA (Estimated Time of Arrival) mới cho đại lý để họ báo lại người nhận.",
+   "source": "Bee Academy P03 — slide 24 (PDF tr.24)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "68e3d147106aa0e407634cb92311a8ce"
+  },
+  {
+   "front": "Trong case tàu lùi 3 ngày, HQ và Trucking phải kiểm gì?",
+   "back": "Container lưu bãi có phát sinh phí không; tờ khai có cần cập nhật nếu đổi tàu",
+   "extra": "Hai rủi ro ứng với hai bộ phận: Trucking và HQ kiểm phí lưu bãi vì container đã nằm ở Cát Lái, và HQ kiểm xem đổi chuyến có phải khai lại tờ khai. Cả hai phải xong trong ngày để kịp báo khách con số chính xác.",
+   "source": "Bee Academy P03 — slide 24 (PDF tr.24)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "a6cbd5bda4255961b0f654d191d3d416"
+  },
+  {
+   "front": "Trong case tàu lùi 3 ngày, khi nào Sales phải vào cuộc?",
+   "back": "Khi khách cần quyết — trao đổi nếu ngày giao trễ hạn hợp đồng, xin giá chuyến thay thế",
+   "extra": "Hợp đồng chỉ còn 5 ngày giao mà tàu lùi 3 ngày, nên Sales phải chuẩn bị hai kịch bản: giữ chuyến và xin gia hạn, hoặc chuyển chuyến khác với giá mới. Đây là việc thương lượng, không phải việc vận hành, nên không giao cho Cus hay Docs.",
+   "source": "Bee Academy P03 — slide 24 (PDF tr.24)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "e0b3d82557d7e7e32ef86cf019fc3459"
+  },
+  {
+   "front": "Trong case tàu lùi 3 ngày, khách phải được báo trong bao lâu và báo gì?",
+   "back": "Trong ngày, qua đầu mối, kèm phương án và giờ cập nhật tiếp",
+   "extra": "Khách được báo trong ngày hãng tàu thông báo, không đợi đến khi có phương án cuối: tin gồm sự việc, ảnh hưởng, việc Bee đã làm, phương án và mốc cập nhật tiếp. Đây là điểm 30 trong thang chấm của case.",
+   "source": "Bee Academy P03 — slide 24 (PDF tr.24)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "c107a24c52087484f45faee6830186dd"
+  },
+  {
+   "front": "Ba lỗi trọng yếu (CE) của P03 là gì?",
+   "back": "<ul><li>CE1 — không chuyển đầu mối: \"không phải việc của tôi\"</li><li>CE2 — giữ sự cố, báo chậm</li><li>CE3 — vi phạm bảo mật, tiền</li></ul>",
+   "extra": "Mắc một lỗi là chưa đạt dù bài kiểm tra đủ điểm. Cả ba đều là lỗi phối hợp chứ không phải lỗi nghiệp vụ: không chuyển đúng người, không báo kịp, hoặc làm lộ giá và nhận tiền sai chỗ.",
+   "source": "Bee Academy P03 — slide 26 (PDF tr.26)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "7aa7bd82b27454f276c64d96d2067005"
+  },
+  {
+   "front": "Điều kiện đạt một module trong lộ trình Bee Fresher là gì?",
+   "back": "Bài kiểm tra ≥ 80/100, không mắc lỗi trọng yếu nào, và Mentor ký OJT",
+   "extra": "Ba điều kiện phải đủ cùng lúc: điểm, không CE, và xác nhận OJT của Mentor. Gate 2 cuối tuần 8 yêu cầu hoàn thành ≥ 90% nhiệm vụ OJT, và cấp J1 nghĩa là làm đúng việc được giao và biết khi nào phải hỏi.",
+   "source": "Bee Academy P03 — slide 21 (PDF tr.21)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "8f6ad8063cbb67bcf1074c81d9d5783b"
+  },
+  {
+   "front": "Lộ trình Bee Fresher sau phần nền tảng gồm những bước nào?",
+   "back": "Module theo vị trí trong tháng đầu, OJT mỗi chiều, Gate 2 cuối tuần 8",
+   "extra": "Sau P01-P03 cho mọi vị trí là module chuyên theo vị trí (Sales, Cus, Docs, HQ) trong tháng đầu, vẫn theo nhịp học - kiểm tra - OJT. Mỗi chiều có OJT với Mentor giao việc thật và ký Nhật ký; Gate 2 ở cuối tuần 8 đòi hoàn thành ≥ 90% nhiệm vụ OJT.",
+   "source": "Bee Academy P03 — slide 21 (PDF tr.21)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "dcae9e11950b5ab1af4d3b5757c94e4a"
+  }
+ ]
+}

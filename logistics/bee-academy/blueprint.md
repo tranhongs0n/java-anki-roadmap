@@ -116,3 +116,23 @@ positions to note-id order — none of them can sequence a deck. `chi_phi_order.
 asserts every leaf is contiguous (1..5, 6..20, 21..35, 36..39, 40..46).
 
 `python chi_phi_restore.py snapshot|status|restore` records and reverses each card's leaf.
+
+## P03 Vận hành lô xuất study order
+
+`Logistics::Bee Academy::P03 Vận hành lô xuất` holds 72 cards covering all of P03 (29 slides
++ the 6-page handout) in five leaves ordered easy → hard:
+00 Tổng quan (3) → 01 Mô hình & Bee (13) → 02 Bộ phận & bàn giao (9) →
+03 Lô xuất FCL 8 bước (20) → 04 Phối hợp & sự cố (27).
+Batch JSON `cards/p03vNN.json`; `p03-order.json` is the intended per-leaf sequence.
+Preset `P03 Van hanh Sequential` (cloned from the Chi phí tree), also in `push.py`'s skip tuple.
+
+The former flat `P03 Vận hành công ty` deck (15 cards) was merged in and deleted: 11 cards were
+moved with `changeDeck` (scheduling preserved), 4 "who does step N" cards were deleted as
+superseded by the 8-step cards only after confirming `reps == 0`, and their consequences were
+folded into the surviving step cards plus new cards for the 5 control points and the D-day marks.
+
+`scheduling.repositionNewCards` rejects suspended cards ("Repositioning requires active new
+cards"), so `p03_order.py apply` lifts suspension on the 11 suspended legacy cards, positions
+1..72, then re-suspends exactly those ids (`p03-suspended.json`). `p03_order.py verify` asserts
+contiguous ranges 1..3, 4..16, 17..25, 26..45, 46..72.
+`python p03_restore.py snapshot|status|restore` records and reverses each card's leaf.
