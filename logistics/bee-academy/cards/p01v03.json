@@ -1,0 +1,233 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::03 Container & thiết bị",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Container 20'DC dùng cho loại hàng nào?",
+   "back": "Hàng nặng, khối lượng vừa",
+   "extra": "Vỏ hai mươi feet có tải trọng cho phép gần bằng vỏ bốn mươi feet nhưng thể tích chỉ một nửa, nên hàng có tỷ trọng cao sẽ đầy cân trước khi đầy chỗ. Ví dụ thép cuộn hay xi măng đóng bao đi vỏ hai mươi feet vì xếp vào vỏ bốn mươi feet sẽ vượt giới hạn tải trọng cầu đường.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "c54751a9698354c87385d6ea523ff47c"
+  },
+  {
+   "front": "Container 40'DC dùng cho hàng gì?",
+   "back": "Hàng tổng hợp",
+   "extra": "Chiều dài gấp đôi cho phép chở nhiều kiện nhẹ và cồng kềnh mà vẫn lấp đầy thể tích, đồng thời chia cước trên mỗi mét khối xuống thấp hơn hẳn vỏ ngắn. Ví dụ hàng nội thất hay giày dép đóng pallet thường chọn vỏ bốn mươi feet vì cân nặng không chạm trần nhưng thể tích lại rất lớn.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "958ea8f9beceabbffdeb3f9fbca3fa08",
+   "back_image": "<img alt=\"Dry Container Types 20dc 40dc 40hc: Hình minh họa có sẵn 1982033546 |  Shutterstock\" src=\"dry-container-types-20dc-40dc-260nw-1982033546.jpg\">"
+  },
+  {
+   "front": "Container 40'HC khác 40'DC thế nào?",
+   "back": "<ul><li>40'HC (High Cube): cao ≈ 2,69 m, thể tích ≈ 76 m³ — hàng nhẹ, cồng kềnh</li><li>40'DC (Dry Container): cao ≈ 2,39 m, thể tích ≈ 67 m³ — hàng tổng hợp</li></ul>",
+   "extra": "40'HC (High Cube) cao hơn và thể tích lớn hơn 40'DC (Dry Container) khoảng 9 m³. Chọn HC khi hàng nhẹ nhưng chiếm nhiều chỗ; chọn DC cho hàng tổng hợp. Thể tích ghi trên vỏ chỉ là lý thuyết, xếp thực tế thấp hơn do bao bì, pallet và cách xếp.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "620aaab6f3a42c2063ce5deebd980482"
+  },
+  {
+   "front": "Thể tích tham khảo của container 20'DC, 40'DC và 40'HC là bao nhiêu?",
+   "back": "20'DC ≈ 33 m³ · 40'DC ≈ 67 m³ · 40'HC ≈ 76 m³",
+   "extra": "Con số này là thể tích lý thuyết đo bên trong vỏ: 20'DC khoảng 5,9 × 2,35 × 2,39 m, 40'DC khoảng 12,0 × 2,35 × 2,39 m, 40'HC cao 2,69 m. Xếp thực tế luôn thấp hơn vì bao bì, pallet và cách xếp, nên không được lấy đúng thể tích danh nghĩa để tính số container.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "471a6f11234759de0a4f82f52c49a6eb"
+  },
+  {
+   "front": "Lô 65 m³ hàng áo cần container 40'HC hay 40'DC?",
+   "back": "40'HC — 40'DC chỉ khoảng 67 m³, sát trần nên gần như không còn chỗ xếp",
+   "extra": "40'HC chứa khoảng 76 m³ còn 40'DC khoảng 67 m³; với 65 m³ hàng áo, 40'DC vừa khít về con số lý thuyết nhưng không còn chỗ cho pallet và khoảng hở. Đây là lý do đáp án của case chọn 1 × 40'HC.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "955e424a46f316e4ee1d3a7b8a43cfaa"
+  },
+  {
+   "front": "Thể tích ghi trên vỏ container có phải là thể tích xếp thực tế không?",
+   "back": "Không — xếp thực tế thường thấp hơn",
+   "extra": "Con số in trên vỏ là dung tích hình học đo từ mặt trong, nhưng nẹp gia cường, khối góc và việc hàng không lấp kín khoảng trống làm mất đi một phần lớn. Ví dụ thùng carton xếp vào container bốn mươi feet thường chỉ dùng được khoảng tám mươi lăm phần trăm dung tích danh nghĩa, nên tính cước theo thể tích phải trừ hao.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "497293645fe9157761873a39388ab7b7"
+  },
+  {
+   "front": "Tải trọng tối đa của container được xác định bởi gì?",
+   "back": "Theo từng vỏ và từng hãng tàu",
+   "extra": "Cùng một cỡ vỏ nhưng nhà chế tạo dùng thép dày mỏng khác nhau, nên khối lượng vỏ rỗng chênh lệch và trừ vào tải trọng cho phép; mỗi hãng còn siết thêm giới hạn theo tuyến. Ví dụ hai vỏ bốn mươi feet cùng tuổi có thể lệch gần một tấn tải trọng, nên con số in trên cửa được lấy làm chuẩn.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "ab3ee8afe7c6a6311637d382e8a990b4"
+  },
+  {
+   "front": "Container RF khác container thường thế nào?",
+   "back": "RF (Reefer Container) — Nhỏ hơn, có máy lạnh; dùng cho hàng cần nhiệt độ",
+   "extra": "Vỏ lạnh có lớp cách nhiệt dày nên mất chỗ xếp hàng, đổi lại máy lạnh gắn ở đầu vỏ giữ được dải nhiệt ổn định suốt hành trình dài. Ví dụ một container vỏ lạnh bốn mươi feet chỉ xếp được khoảng hai mươi lăm tấn hàng, ít hơn vỏ khô cùng cỡ, và phải chạy máy liên tục nên cước và phụ phí điện cao hơn.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "fec6131a8edeb8e81ea5ef9a51ccd440",
+   "back_image": "<img alt=\"REEFER CONTAINER - HZ CONTAINERS.com\" src=\"jaky-je-rozdil-mezi-chladicim-a-mrazicim-lodnim-kontejnerem.jpg\">"
+  },
+  {
+   "front": "Container OT (Open Top) và FR (Flat Rack) khác nhau thế nào về cấu trúc?",
+   "back": "OT (Open Top) — không nóc; FR (Flat Rack) — không vách",
+   "extra": "OT (Open Top) bỏ nóc, dùng khi hàng quá cao cần nâng từ trên xuống; vẫn còn vách và đáy. FR (Flat Rack) bỏ vách, dùng khi hàng quá khổ hoặc rộng cần xếp từ bên hông; vẫn còn khung và đáy. Cả hai đều là container chuyên dụng cho hàng không vừa cont thường, nên phải hỏi kích thước và chuyển chuyên gia.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "bf8aa57155c0215d1f0cfd8be7880520",
+   "back_image": "<img alt=\"Open Top or Flat Rack? Which is the ideal choice for ODC or OOG shipments?  Share your insights in the comments below! 👇 Unlock smarter shipping  solutions with the right container! 🛳️💡 #BudgetCFS\" src=\"images.jpg\">"
+  },
+  {
+   "front": "ISO tank container dùng cho loại hàng nào?",
+   "back": "ISO (International Organization for Standardization) — Chất lỏng",
+   "extra": "Bồn thép đặt trong khung kích thước chuẩn vừa chở được chất lỏng khối lượng lớn vừa xếp và cẩu bằng đúng thiết bị của container khô. Ví dụ hóa chất thực phẩm hay dầu ăn đi trong bồn hai mươi feet sẽ tiết kiệm hơn đóng phuy, vì mỗi bồn chứa được hơn hai mươi nghìn lít mà chỉ cần một lần xếp dỡ.",
+   "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "252076eb0d4e50e246dfea2edc872410",
+   "back_image": "<img alt=\"ISO Tank – Welcome to Cargo Sea Traders Official Website\" src=\"images-851b3c7c32ed526194dc6f70deb93c4a5fd81fb4.jpg\">"
+  },
+  {
+   "front": "Ba nhóm hàng người mới phải chuyển cấp là gì?",
+   "back": "Hàng lạnh · hàng quá khổ · hàng nguy hiểm",
+   "extra": "Ba nhóm này ứng với ba câu hỏi có/không của sơ đồ chuyển cấp: hàng cần nhiệt độ, hàng cao dài nặng quá container thường, và hóa chất, pin hay chất lỏng. Tự chốt container cho các nhóm này là lỗi trọng yếu CE1 của module.",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "80eba168edc4d070efb52a47332a0993"
+  },
+  {
+   "front": "Người mới có được tự quyết với hàng lạnh, quá khổ hoặc nguy hiểm không?",
+   "back": "Không — hỏi thêm thông tin rồi chuyển chuyên gia",
+   "extra": "Mỗi nhóm hàng này có ràng buộc pháp lý và kỹ thuật riêng: hàng lạnh cần dải nhiệt và thiết bị ghi, hàng quá khổ cần giấy phép tuyến, hàng nguy hiểm cần phân nhóm theo mã Liên Hợp Quốc. Ví dụ một thùng sơn dung môi bị xếp sai nhóm sẽ khiến hãng tàu từ chối cả container và phạt theo hợp đồng.",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "c1821a6ce28868bf377f7699f070df1f"
+  },
+  {
+   "front": "Người mới được tự quyết container cho ba nhóm hàng nào?",
+   "back": "Không nhóm nào — hàng lạnh, quá khổ và nguy hiểm đều phải chuyển chuyên gia",
+   "extra": "Quy tắc này áp cho cả ba nhóm, không chỉ hàng lạnh: người mới chỉ nhận diện được container thường 20', 40' và 40'HC. Với hàng cần nhiệt độ, hàng cao dài nặng quá khổ hoặc hóa chất, pin, chất lỏng, phải ghi thông tin còn thiếu rồi chuyển chuyên gia.",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "82095e2a387bfd91d3d65dc3b687bdfb"
+  },
+  {
+   "front": "Khi tư vấn hàng lạnh cần hỏi thêm thông tin gì?",
+   "back": "Nhiệt độ, rồi chuyển chuyên gia",
+   "extra": "Dải nhiệt là thông số kỹ thuật do khách quyết định chứ không do hãng suy đoán, vì lệch vài độ là hỏng cả lô; thêm vào đó còn phải biết nhiệt độ đặt trước khi xếp hàng. Ví dụ tôm sú cần âm mười tám độ và hàng dược phẩm chỉ cần hai đến tám độ, đặt nhầm dải là mất toàn bộ giá trị lô hàng.",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "3beef2a5d96c86fabcfba0399dc4acd1"
+  },
+  {
+   "front": "Với hàng OT hoặc FR cần hỏi thêm những gì?",
+   "back": "FR (Flat Rack) — OT (Open Top) — Kích thước và trọng lượng, rồi chuyển chuyên gia",
+   "extra": "Hai loại vỏ này không có thành hay nóc cố định, nên hàng vượt khổ chỉ chở được khi biết chính xác chiều cao, chiều rộng và trọng tâm để chọn vỏ cùng cách gia cố. Ví dụ một máy có chiều cao vượt nóc vỏ mở nắp sẽ bị hãng tàu từ chối xếp nếu không có bản vẽ và biện pháp chằng buộc được duyệt trước.",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "9b807899563ecb64519711a05d64c8a5"
+  },
+  {
+   "front": "Với hóa chất, pin hoặc chất lỏng cần hỏi tài liệu nào?",
+   "back": "MSDS (Material Safety Data Sheet), rồi chuyển chuyên gia",
+   "extra": "Tờ dữ liệu an toàn cho biết thành phần, nhóm nguy hiểm, nhiệt độ chớp cháy và cách ứng cứu, tức chính là căn cứ để hãng tàu quyết định có nhận chở hay không. Ví dụ một lô dung môi không có tờ dữ liệu sẽ bị từ chối xếp, còn có tờ khai đúng nhóm thì phải đóng bao bì đạt chuẩn và dán nhãn theo quy định.",
+   "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a1c8f4a271a53d56157a89259e82c3a4",
+   "back_image": "<img alt=\"What are Safety Data Sheets &amp; Why Are They Important?\" src=\"images.png\">"
+  },
+  {
+   "front": "Số container theo ISO 6346 gồm mấy phần và là những phần nào?",
+   "back": "3 chữ mã chủ sở hữu · 1 chữ loại thiết bị · 6 số sê-ri · 1 số kiểm tra",
+   "extra": "Bốn phần này cộng lại thành mười một ký tự, trong đó số kiểm tra tính từ mười ký tự đầu. Chữ loại thiết bị U nghĩa là container chở hàng, còn mã ba chữ do hãng tàu hoặc công ty cho thuê đăng ký.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "0ddc7055f226c702b73ad1db1de39272"
+  },
+  {
+   "front": "Chữ U trong số container ISO 6346 nghĩa là gì?",
+   "back": "ISO (International Organization for Standardization) — Container chở hàng",
+   "extra": "Bộ ký tự nhận dạng gồm ba chữ cái cộng một chữ số phân loại thiết bị, trong đó chữ cái đánh dấu loại công-ten-nơ đang dùng chứ không phải hãng hay nước. Ví dụ tra cứu trên hệ thống hãng tàu, nếu tiền tố chỉ loại thiết bị khác thì kết quả trả về là một vỏ bồn hoặc sàn phẳng, không phải vỏ khô.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a6f901d2a43ad68611905974cf3c8c60"
+  },
+  {
+   "front": "Trong số container ABCU 123456 0, ba chữ ABC là gì?",
+   "back": "Mã chủ sở hữu, do hãng tàu hoặc công ty cho thuê đăng ký",
+   "extra": "Ba chữ cái này do tổ chức cấp mã quốc tế phân cho chủ sở hữu và phải đăng ký duy nhất, nên nó cho biết vỏ thuộc hãng tàu hay công ty cho thuê. Ví dụ khi truy vết một vỏ bị mất tích, chỉ cần ba chữ tiền tố là biết gọi cho bên nào để đòi bồi thường hoặc xin cấp vỏ thay thế.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "08cd068e43976964b641d0f98cef4aeb"
+  },
+  {
+   "front": "Tính chữ số kiểm tra của số container ABCU 123456 theo ISO 6346 như thế nào?",
+   "back": "Đổi chữ thành số (A=10, bỏ các bội của 11), nhân lần lượt với 1, 2, 4, …, 512, cộng rồi chia 11 lấy dư",
+   "extra": "<b>Cách tính:</b> ABCU123456 → 10, 12, 13, 32, 1, 2, 3, 4, 5, 6; × 1, 2, 4, 8, 16, 32, 64, 128, 256, 512 → 10+24+52+256+16+64+192+512+1280+3072 = 5478; 5478 chia 11 dư 0 → chữ số kiểm tra là 0. Nếu phần dư là 10 thì ghi 0 (tiêu chuẩn khuyến nghị tránh mã cho ra 10).",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15); ISO 6346: https://en.wikipedia.org/wiki/ISO_6346#Check_digit",
+   "section": "P01",
+   "tokens": [],
+   "hash": "d4e7e45d2db6d1471410424390f86732"
+  },
+  {
+   "front": "Seal được niêm phong khi nào?",
+   "back": "Sau khi đóng hàng",
+   "extra": "Chì đánh dấu thời điểm hàng đã đóng kín và số lượng đã chốt, từ đó mọi thay đổi bên trong đều để lại dấu vết; muốn mở ra phải cắt chì và lập biên bản với các bên. Ví dụ chì còn nguyên số khi dỡ tại kho người mua là căn cứ để từ chối khiếu nại thiếu hàng về sau.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "c9f1a0a795d9324e9136878c2bafefe1"
+  },
+  {
+   "front": "VGM viết tắt của cụm nào?",
+   "back": "<b>Verified Gross Mass</b> — tổng trọng lượng đã xác minh của container",
+   "extra": "VGM có nghĩa Verified Gross Mass — khối lượng toàn bộ container đã đóng hàng, cân và xác minh theo quy định SOLAS. Từ 2016 hãng tàu không được xếp container lên tàu nếu chưa có VGM, vì cân nặng khai sai là nguyên nhân trực tiếp của tai nạn lật tàu và sập cần cẩu. Số VGM do người đóng hàng chịu trách nhiệm, không phải hãng tàu.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15); IMO SOLAS VI/2 (verified gross mass)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5dd13d9eb420fd8fc1bf94989e9b7860",
+   "back_image": "<img alt=\"A Guide To Verified Gross Mass (VGM) For Shipping\" src=\"VGM-METHOD-1024x731.png\">"
+  },
+  {
+   "front": "VGM phải được khai khi nào?",
+   "back": "Trước khi xếp container lên tàu",
+   "extra": "VGM phải khai trước khi xếp container lên tàu, vì hãng tàu dùng số này để lập sơ đồ xếp hàng và tính ổn định của tàu. Khai muộn hoặc sai khiến container bị từ chối xếp, phải dỡ lại và lùi chuyến — chi phí phát sinh thường lớn hơn nhiều so với việc cân đúng ngay từ đầu tại kho hoặc tại cảng.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15); IMO SOLAS VI/2 (verified gross mass)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "923c4783be61da85d68fdfbed93673d6"
+  },
+  {
+   "front": "Sai một ký tự trong số container hoặc số seal dẫn đến gì?",
+   "back": "Sai chứng từ",
+   "extra": "Những con số này được in lại trên vận đơn, tờ khai, phiếu giao nhận và bản lược khai hàng hóa, nên một ký tự lệch làm cả bộ hồ sơ không còn khớp nhau giữa các bên. Ví dụ tàu cập cảng mà bản lược khai ghi số khác thì hải quan không đối chiếu được, hàng bị giữ chờ sửa đổi và phát sinh phí lưu.",
+   "source": "Bee Academy P01 — slide 15 (PDF tr.15)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "44fb225f76527e0e16b144e1e21330d6"
+  }
+ ]
+}

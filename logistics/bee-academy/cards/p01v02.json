@@ -1,0 +1,128 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::02 Năm phương thức vận tải",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Năm câu hỏi để chọn phương thức vận tải là gì?",
+   "back": "Gấp không · Nặng, nhiều không · Đi đâu · Hàng đặc biệt không · Kết hợp được không",
+   "extra": "Bốn câu hỏi đầu lọc theo thời gian, khối lượng, chặng và tính chất hàng; câu thứ năm mở đường cho vận tải đa phương thức. Ví dụ xe ra cảng, tàu biển rồi xe giao kho là một lô ghép ba phương thức chứ không phải ba lô riêng.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "7ff6ac639062ec226552d5751bdaea1d"
+  },
+  {
+   "front": "\"Hàng đặc biệt\" trong câu hỏi chọn phương thức gồm những nhóm nào?",
+   "back": "Hàng lạnh, quá khổ, nguy hiểm, giá trị cao",
+   "extra": "Bốn nhóm này đều làm thay đổi lựa chọn phương thức và thiết bị: hàng lạnh cần container lạnh hoặc xe lạnh, quá khổ cần OT/FR hoặc moóc sàn thấp, nguy hiểm cần MSDS và hãng tàu chấp nhận, giá trị cao thường phải đi hàng không kèm bảo hiểm.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "4991b0d0dba000651332925a0d0adc83"
+  },
+  {
+   "front": "Vì sao không khẳng định giá với khách khi chưa có báo giá?",
+   "back": "Chi phí chỉ là xu hướng, tùy tuyến, lô hàng, phụ phí và mùa vụ",
+   "extra": "Một con số cước được ghép từ giá vận chuyển gốc cộng nhiều khoản biến động như phụ phí nhiên liệu, phí xếp dỡ và phụ phí mùa cao điểm, mà các khoản này chỉ chốt khi biết tuyến và loại hàng. Ví dụ cùng tuyến Hải Phòng đi Los Angeles, hai tuần khác nhau có thể chênh vài trăm đô la một container.",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a1534488f0ec205d9f9c5a91100de717"
+  },
+  {
+   "front": "Đường biển có ưu điểm gì về chi phí?",
+   "back": "Thường thấp trên mỗi tấn",
+   "extra": "Một tàu chở hàng chục nghìn tấn với thủy thủ đoàn vài chục người nên chi phí nhiên liệu và nhân công chia rất mỏng cho từng tấn hàng. Ví dụ cước biển một container hai mươi feet từ Sài Gòn đi Singapore tính ra chỉ vài trăm nghìn đồng một tấn, mức mà đường bộ không thể chạm tới.",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "869670036eee06d8e2bb982446db2cd3"
+  },
+  {
+   "front": "Hàng không phù hợp với nhóm hàng nào?",
+   "back": "Hàng gấp, giá trị cao, hàng mẫu",
+   "extra": "Cước bay tính theo trọng lượng quy đổi nên chỉ hợp khi giá trị hàng đủ lớn để bù chênh lệch, hoặc khi thời gian tiết kiệm tạo ra lợi ích rõ ràng cho người mua. Ví dụ lô mẫu thời trang mười lăm ký đi trong bốn mươi tám giờ có thể chốt được đơn hàng lớn, còn mười lăm tấn gạo thì không thể bù nổi cước.",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "f7ed9d04f680b7ea2f6fc84e6b59041a"
+  },
+  {
+   "front": "Đường sắt phù hợp cho tuyến nào?",
+   "back": "Tuyến dài trên đất liền, Bắc – Nam, Trung Quốc",
+   "extra": "Tàu chạy trên ray cố định nên không chịu tắc đường, và tuyến càng dài thì ưu thế chia chi phí đầu kéo cho nhiều toa càng rõ rệt. Ví dụ hàng từ ga Sóng Thần đi Hà Nội mất khoảng ba ngày, trong khi xe tải phải mất bốn đến năm ngày và chịu thêm rủi ro đường đèo.",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "4ec12932aea849541b401bcf8b8ef15f"
+  },
+  {
+   "front": "Phương thức nào nối cảng với kho hoặc nhà máy ven sông bằng sà lan?",
+   "back": "Thủy nội địa",
+   "extra": "Sà lan chở được khối lượng lớn với chi phí mỗi tấn thấp hơn xe tải và né được ùn tắc quanh cảng, nên tuyến sông trở thành van xả cho hàng container. Ví dụ container từ Cát Lái về Long An đi sà lan trên sông Soài Rạp giúp cắt hẳn một chặng xe tải nặng qua nội thành.",
+   "source": "Bee Academy P01 — slide 9 (PDF tr.9)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "98d29e68bd36c8638719fd881c6704ed"
+  },
+  {
+   "front": "Hàng gấp và nhẹ đi bằng gì?",
+   "back": "Hàng không",
+   "extra": "Máy bay tính cước theo trọng lượng quy đổi từ thể tích nên lô nhẹ chiếm chỗ mà vẫn bị tính cước khiêm tốn, trong khi phần giá trị được cứu nhờ về sớm lại lớn hơn nhiều. Ví dụ 200 kg linh kiện điện tử đi Đức mất hai ngày, nếu đi biển ba mươi ngày thì dòng tiền và cam kết giao hàng cho khách cuối bị phá vỡ.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "68507c9445e4731fe3ba588f3a8f2e16"
+  },
+  {
+   "front": "Hàng lớn nhưng không gấp thì chọn phương thức nào?",
+   "back": "Đường biển",
+   "extra": "Tàu chở hàng chục nghìn tấn với thủy thủ đoàn nhỏ nên chi phí nhiên liệu và nhân công chia rất mỏng cho từng tấn, và hàng khối lượng lớn thường không có hạn dùng gấp. Ví dụ bốn mươi tấn gạo đóng bao từ Sài Gòn sang Philippines chỉ tốn vài chục đô la một tấn, rẻ hơn nhiều lần so với đường bay.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "b3dd0b852df1ea96fb363f8ae3eb9a82"
+  },
+  {
+   "front": "Hàng gần và nhiều điểm giao nhận thì chọn phương thức nào?",
+   "back": "Đường bộ",
+   "extra": "Xe tải dừng được nhiều điểm và giao từng kiện mà không phải trung chuyển qua bến bãi, nên mỗi lần chuyển tải vốn là một lần thêm chi phí bốc xếp và rủi ro thất lạc. Ví dụ tuyến Bình Dương về TP.HCM giao cho mười hai đại lý trong một ngày chỉ hợp với xe nhỏ chạy vòng, tàu hay máy bay đều không làm được.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "1e33c4964e014734e0c67a404b1fbec2"
+  },
+  {
+   "front": "Hàng đi tuyến dài trên đất liền chọn phương thức nào?",
+   "back": "Đường sắt",
+   "extra": "Một đầu máy kéo được hàng chục toa nên chi phí đầu kéo chia đều cho khối lượng rất lớn, đồng thời tàu chạy trên ray cố định nên không chịu tắc đường hay thời tiết xấu như xe tải. Ví dụ tuyến Hà Nội đi Đà Nẵng gần chín trăm cây số, một đoàn tàu chở lượng hàng mà hàng chục xe container mới tải hết.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "aabb213a60de4d17ad5ea9774884477b"
+  },
+  {
+   "front": "Một lô hàng đi xe ra cảng, rồi tàu biển, rồi xe giao kho — đó là loại vận tải nào?",
+   "back": "Vận tải đa phương thức — một hành trình kết hợp nhiều phương thức vận tải.",
+   "extra": "Khi cả chặng chỉ do một người chịu trách nhiệm và phát hành một chứng từ duy nhất, trách nhiệm không bị đùn đẩy tại các điểm chuyển tải, dù hàng đổi phương tiện nhiều lần. Ví dụ container móp góc lúc sang tàu ở cảng trung chuyển, người gửi chỉ làm việc với một đầu mối thay vì tranh cãi với ba hãng khác nhau.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "879d03c6b147f902732db76da1bfae7e"
+  },
+  {
+   "front": "Một lô hàng được gọi là vận tải đa phương thức khi nào?",
+   "back": "Khi một hành trình dùng từ hai phương thức trở lên, ví dụ xe ra cảng, tàu biển, rồi xe giao kho",
+   "extra": "Đa phương thức không phải ghép nhiều lô riêng mà là một hành trình có người chịu trách nhiệm chung, thường phát hành một chứng từ vận tải cho cả chặng. Đây là mô hình Bee bán: khách không phải tự nối nhà xe, hãng tàu và đại lý với nhau.",
+   "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "05b11c64e66e2474913b318b22baa2e2"
+  }
+ ]
+}

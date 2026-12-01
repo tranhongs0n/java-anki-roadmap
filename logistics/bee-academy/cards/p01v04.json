@@ -1,0 +1,163 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::04 Loại xe vận chuyển",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Đầu kéo + sơ-mi rơ-moóc chở loại hàng gì?",
+   "back": "Container 20 hoặc 40 feet, moóc theo loại cont",
+   "extra": "Đầu kéo chỉ lo kéo, còn toàn bộ khối lượng hàng dồn xuống sơ-mi rơ-moóc có khung chịu lực và chốt khóa khớp đúng bốn góc vỏ. Ví dụ một đầu kéo có thể thay ba loại moóc khác nhau trong ngày, nên cùng một xe đầu kéo vẫn nhận được cả vỏ hai mươi feet lẫn vỏ bốn mươi feet tùy nhu cầu.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a807ab2ec5b5275219a0237b2fa6a1bd",
+   "back_image": "<img alt=\"XE ĐẦU KÉO UD QUESTER 6×4 GWE330 - VU LINH AUTO\" src=\"images-f7ea515d954e82f784dbf049069b9b5cd655c0f7.jpg\"><img alt=\"PHÂN BIỆT RƠ-MOOC VÀ SƠ-MI RƠ-MOOC\" src=\"40-feet-gooseneck-container-chassis-1-scaled-1.jpg\">"
+  },
+  {
+   "front": "Lô 1 container 40'HC áo ra cảng dùng xe nào?",
+   "back": "Đầu kéo + moóc 40 feet",
+   "extra": "Moóc phải khớp chiều dài container, nên container 40 feet đi với moóc 40 feet chứ không dùng moóc 20. Trước khi điều xe phải xác định loại container, điểm lấy rỗng, điểm đóng hàng và điểm hạ bãi.",
+   "source": "Bee Academy P01 — slide 19 (PDF tr.19)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "e471744f7093526df316e8844ec3c418"
+  },
+  {
+   "front": "Xe tải thùng kín phù hợp cho hàng gì?",
+   "back": "Hàng lẻ, kiện, pallet; giao nội thành",
+   "extra": "Thùng kín che mưa nắng và chống mất cắp, lại đóng mở bằng cửa hậu nên phù hợp khi hàng đã đóng kiện và giao thẳng tới cửa hàng trong phố. Ví dụ tuyến giao hàng cho chuỗi siêu thị nội thành thường dùng xe từ một tấn rưỡi đến năm tấn vì xe lớn không vào được hẻm và bị cấm giờ.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "1826d87d2996564b61cff5a9ae7a5f6d"
+  },
+  {
+   "front": "Cần hỏi gì trước khi điều xe tải thùng kín giao nội thành?",
+   "back": "Trọng lượng, số pallet và giờ cấm tải",
+   "extra": "Trọng lượng quyết định tải trọng và số chuyến, số pallet quyết định thể tích thùng, còn giờ cấm tải quyết định khung thời gian được phép chạy trong nội đô. Ví dụ một lô hai mươi pallet nặng tám tấn đặt xe năm tấn sẽ phải chạy hai chuyến, và nếu giao trong khung cấm thì xe bị phạt ngay tại chốt.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5303746f9e6e2babf80d0a5974251b1f"
+  },
+  {
+   "front": "Lô 8 pallet giao siêu thị nội thành dùng xe nào và cần kiểm gì?",
+   "back": "Xe tải thùng kín, kiểm giờ cấm tải",
+   "extra": "Hàng lẻ, kiện, pallet giao nội thành đi xe thùng kín để che mưa nắng và chống mất cắp. Giờ cấm tải là thứ phải kiểm trước khi hẹn khách, vì xe đến sai giờ là mất cả chuyến giao chứ không chỉ chậm vài tiếng.",
+   "source": "Bee Academy P01 — slide 19 (PDF tr.19)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "7c6a3d48b13702e0a5b1bc8d3f451e8a"
+  },
+  {
+   "front": "Xe tải mui bạt khác xe thùng kín ở chỗ nào?",
+   "back": "Chở hàng cồng kềnh, bốc dỡ bên hông",
+   "extra": "Mui bạt cuốn hoặc tháo được nên có thể bốc dỡ bằng cẩu từ bên hông, điều mà thùng kín gần như không làm được khi hàng dài hơn cửa hậu. Ví dụ ống thép dài sáu mét hay máy cồng kềnh thường đi xe mui bạt để cẩu hông, còn nếu đóng thùng kín thì phải tháo nóc và chi phí tăng.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "1de3694ddf3038cde9b65df202a8ed12",
+   "back_image": "<img alt=\"So sánh xe tải thùng kín và thùng mui bạt: Ưu điểm, giá, cách chọn\" src=\"so-sanh-xe-tai-thung-kin-va-thung-mui-bat-mo-bai-1784545760769.jpg\">"
+  },
+  {
+   "front": "Xe lạnh cần hỏi thêm gì trước khi điều xe?",
+   "back": "Nhiệt độ và thời gian giữ lạnh",
+   "extra": "Máy lạnh chỉ giữ được dải nhiệt trong giới hạn thời gian chạy và công suất, nên nếu biết trước tổng thời gian hành trình mới chọn được xe đủ công suất và tính đủ nhiên liệu. Ví dụ tuyến Hà Nội đi Đà Nẵng mất mười tám tiếng thì xe giữ lạnh phải chạy liên tục, khác hẳn một chuyến giao hai tiếng trong nội thành.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "e73634bdb3a163f3d84048218c28d50d"
+  },
+  {
+   "front": "Lô thủy sản đông lạnh ra sân bay dùng xe nào?",
+   "back": "Xe lạnh",
+   "extra": "Xe lạnh giữ nhiệt độ trong dải cài đặt nhờ máy nén chạy liên tục, nên phải hỏi cả nhiệt độ và thời gian giữ lạnh trước khi điều xe. Với hàng −18°C, thời gian giữ lạnh quyết định có kịp ra sân bay mà không tăng nhiệt hay không.",
+   "source": "Bee Academy P01 — slide 19 (PDF tr.19)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "cf81993162033650332833e791dd4090"
+  },
+  {
+   "front": "Hàng quá khổ hoặc quá tải đường bộ cần gì trước khi chở?",
+   "back": "Giấy phép lưu hành và khảo sát tuyến; người mới chuyển chuyên gia",
+   "extra": "Xe vượt khổ hoặc vượt tải phải có giấy phép cho từng tuyến cụ thể, và tuyến đó phải khảo sát trước vì cầu, đường dây điện hay biển hạn chế tải đều có thể chặn xe giữa đường. Ví dụ một máy nặng ba mươi tấn đi qua cầu chỉ cho mười lăm tấn sẽ buộc phải đổi tuyến hoặc xin gia cố, không thể tự quyết tại chỗ.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "6d4ea031eab93be5a726d0a03a30adb0"
+  },
+  {
+   "front": "Lô máy dệt cao 3,2 m nặng 18 tấn dùng xe gì?",
+   "back": "Moóc sàn thấp — và phải chuyển chuyên gia",
+   "extra": "Moóc sàn thấp hạ mặt sàn sát đất nên chở được máy cao mà xe thường không nhận. Đây là hàng quá khổ, quá tải nên cần khảo sát tuyến và giấy phép lưu hành; người mới ghi \"chuyển chuyên gia\" thay vì tự chốt.",
+   "source": "Bee Academy P01 — slide 19 (PDF tr.19)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "211ec7404d69b19a35196c1524e0a102"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Đầu kéo + sơ-mi rơ-moóc",
+   "extra": "Đầu kéo kéo sơ-mi rơ-moóc là tổ hợp linh hoạt nhất trong vận tải đường bộ: đầu kéo tách khỏi rơ-moóc được, nên một đầu kéo có thể luân chuyển nhiều rơ-moóc đang đóng hoặc dỡ hàng. Nhờ vậy chi phí đầu tư dàn trải trên nhiều chuyến, phù hợp container và hàng tuyến dài, nhưng không tự xếp dỡ được vì rơ-moóc không có cửa sau nâng hạ.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "36c1b804f3ed52d63f80944665345480",
+   "front_image": "<div><img alt=\"Xe kéo rơ moóc là gì? Phân biệt xe rơ mooc và sơ mi rơ mooc\" src=\"xe-keo-ro-mooc-4.jpg\"></div>"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Xe tải thùng kín",
+   "extra": "Xe tải thùng kín bảo vệ hàng khỏi mưa nắng và mất cắp suốt chặng đường, thùng cố định gắn liền khung xe. Đây là loại phổ biến nhất cho hàng tiêu dùng đóng thùng carton trong nội địa, nhưng phải bốc dỡ bằng sức người hoặc xe nâng qua cửa sau, nên chậm hơn xe có cẩu hoặc xe ben khi hàng nặng.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5e027b8ca42cce10319971b9b77e5756",
+   "front_image": "<img alt=\"Xe Tải TMT Cửu Long DF41CL 1 Tấn Thùng Kín Giá Cực Kì Cạnh Tranh\" src=\"xe-tai-tmt-cuu-long-df41cl-thung-kin-2.jpg\">"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Xe tải mui bạt",
+   "extra": "Xe tải mui bạt che hàng bằng bạt phủ trên khung sắt thay vì thùng kín, nên hạ bạt là bốc dỡ được từ ba phía và bằng cẩu. Nhờ vậy phù hợp hàng cồng kềnh, hàng cần cẩu từ trên xuống hoặc hàng thép, gỗ; đổi lại khả năng chống mưa và chống mất cắp kém hơn thùng kín rõ rệt.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "2e1b5632ff8419641764a93eeac9af60",
+   "front_image": "<img alt=\"Xe Tải Vĩnh Phát FT160S 10 Tấn Thùng Mui Bạt Giá Rẻ Bất Ngờ\" src=\"xe-tai-vinh-phat-ft160s-10-tan-thung-mui-bat.jpg\">"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Xe lạnh",
+   "extra": "Xe lạnh giữ nhiệt độ thùng hàng trong dải cài đặt nhờ máy nén chạy liên tục, không chỉ làm mát một lần. Vì thế chi phí vận hành cao hơn nhiều so với xe thường — máy lạnh tiêu thụ nhiên liệu và phải chạy cả khi xe dừng chờ. Loại xe này bắt buộc với thực phẩm tươi sống, dược phẩm và vaccine, nơi dao động nhiệt độ làm hỏng cả lô.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "05a2883d7fa63c08e5142473e057e10e",
+   "front_image": "<img alt=\"Bảng Giá Xe Tải Đông Lạnh Cập Nhật Tháng 11/2026 Tốt Nhất Thị Trường\" src=\"xe-dong-lanh-isuzu-2t2-qkr77fe4.jpg\">"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Moóc sàn thấp",
+   "extra": "Moóc sàn thấp có mặt sàn hạ xuống sát đất nên hạ được máy móc cao, nặng mà xe thường không chở được vì vướng chiều cao cầu hoặc cửa kho. Nhược điểm là tải trọng thấp hơn và không kín, nên chỉ dùng cho thiết bị, máy công trình, hàng quá khổ — những lô mà khó bốc xếp quan trọng hơn khối lượng tối đa.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "72bb431d31552c3ce89588357954b798",
+   "front_image": "<img alt=\"Top 10+] Giá mooc sàn thấp chở máy chuyên dùng - Phooc lùn chở máy công  trình 3 trục CIMC\" src=\"mooc-san-thap-cho-may-chuyen-dung-phooc-lun-3-truc-cimc.jpg\">"
+  },
+  {
+   "front": "Đây là xe gì?",
+   "back": "Xe bồn",
+   "extra": "Xe bồn chở hàng lỏng hoặc khí trong thùng hình trụ gắn liền khung xe, có vách ngăn chống sóng khi phanh gấp. Đây là phương tiện chuyên dụng duy nhất chở được xăng dầu, hóa chất lỏng và LNG với khối lượng lớn, nhưng phải rửa bồn giữa các chuyến khác loại hàng và chịu quy định phòng cháy nghiêm ngặt.",
+   "source": "Bee Academy P01 — slide 18 (PDF tr.18)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "bda58de5bd63e720da7c9eac34ef7470",
+   "front_image": "<img alt=\"Xe Bồn Chở Xăng Dầu Hino 18m3 - FM8JNSA\" src=\"xe-bon-cho-xang-dau-20-khoi-hino-fl.jpg\">"
+  }
+ ]
+}

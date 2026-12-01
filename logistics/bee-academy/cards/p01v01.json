@@ -1,0 +1,155 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::01 Bốn dòng chảy & các bên",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Bốn dòng chảy nào phải khớp nhau trong một lô hàng XNK?",
+   "back": "<ul><li>Hàng hóa</li><li>Tiền</li><li>Chứng từ</li><li>Thông tin</li></ul>",
+   "extra": "Hàng, tiền, giấy tờ và thông tin chạy với tốc độ và số bên tham gia khác nhau, nên chỉ cần một dòng chậm là các dòng còn lại bị chặn lại theo. Ví dụ ngân hàng chưa nhận đủ bộ chứng từ thì chưa giải ngân dù hàng đã tới cảng, vì vậy tiến độ lô hàng thực chất được đo bằng dòng chậm nhất.",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "18ca2be2cb4ccca13f7e444ddda9a5de"
+  },
+  {
+   "front": "Dòng chảy hàng hóa của một lô hàng đi qua những đâu?",
+   "back": "Kho người bán → phương tiện → cảng → kho người mua",
+   "extra": "Đây là dòng chảy vật lý, và mỗi mũi tên ứng với một chặng có chi phí và người chịu trách nhiệm riêng. Bốn dòng chảy còn lại — tiền, chứng từ, thông tin — phải chạy song song với dòng này, nếu lệch là sinh sự cố.",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "d13db25711486720782f2b853d79bdd5"
+  },
+  {
+   "front": "Dòng chảy tiền trong một lô hàng gồm những khoản nào?",
+   "back": "Người mua trả người bán; các bên trả cước, phí, thuế",
+   "extra": "Dòng tiền có hai tầng: tầng thương mại giữa người mua và người bán theo hợp đồng, và tầng dịch vụ giữa các bên vận tải với nhau. Incoterms quyết định ai trả tầng dịch vụ nào, nên dòng tiền và điều kiện Incoterms phải khớp nhau.",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "70de7503a1d3669361528096d4e88ef3"
+  },
+  {
+   "front": "Dòng chảy chứng từ của một lô hàng gồm những chứng từ nào?",
+   "back": "Hợp đồng, hóa đơn, phiếu đóng gói, vận đơn, tờ khai, C/O",
+   "extra": "Đây là bộ chứng từ tối thiểu đi cùng lô hàng, và mỗi loại do một bên lập ở một thời điểm. Chứng từ đi chậm hơn hàng là nguyên nhân phổ biến của việc hàng đến mà chưa thông quan được.",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a5391526080979a621db78f9ff9a91d6"
+  },
+  {
+   "front": "Dòng chảy thông tin của một lô hàng gồm những gì?",
+   "back": "Lịch tàu, booking, cập nhật hành trình, thông báo hàng đến",
+   "extra": "Dòng thông tin là dòng duy nhất không có chứng từ đi kèm, nên dễ bị bỏ nhất: lịch tàu đổi, booking xác nhận, cập nhật hành trình và thông báo hàng đến đều phải tới đúng người. Thông tin không đến người cần biết là một trong hai kiểu lệch gây sự cố.",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "26a25d02653ffc9935ed58913d08591b"
+  },
+  {
+   "front": "Khi hàng đã đi nhưng chứng từ chưa xong, lỗi nằm ở đâu?",
+   "back": "Sự lệch giữa dòng chảy hàng hóa và dòng chảy chứng từ",
+   "extra": "Hàng di chuyển theo lịch tàu còn giấy tờ đi qua tay nhiều bên ký duyệt, nên hai bên chạy trên hai nhịp khác nhau và bên chậm nhất quyết định tiến độ. Ví dụ bộ vận đơn gốc gửi qua ngân hàng mất năm ngày trong khi tàu chỉ chạy ba ngày, hàng tới cảng đích phải nằm chờ và phát sinh phí lưu bãi mỗi ngày.",
+   "source": "Bee Academy P01 — slide 6 (PDF tr.6)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a9ab8de385280e366315ed492fbe0dfc"
+  },
+  {
+   "front": "Sáu chặng của một hành trình door-to-door là gì?",
+   "back": "<ul><li>Đóng hàng tại kho người bán</li><li>Vận chuyển nội địa ra cảng</li><li>Thông quan xuất khẩu</li><li>Vận chuyển quốc tế</li><li>Thông quan nhập khẩu</li><li>Giao đến kho người mua</li></ul>",
+   "extra": "Sáu chặng này là bản đồ để biết ai làm gì ở mỗi đoạn: chủ hàng đóng hàng, nhà xe chạy nội địa, hải quan hoặc đại lý làm thủ tục, hãng tàu chạy quốc tế, đại lý nước ngoài làm thủ tục nhập và giao kho. Bee đứng giữa điều phối cả sáu.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.2",
+   "section": "P01",
+   "tokens": [],
+   "hash": "928e1e3c5826b91fdd820330b92345cd"
+  },
+  {
+   "front": "Forwarder là gì trong một hành trình vận tải hàng hóa?",
+   "back": "Công ty logistics tổ chức toàn bộ hành trình cho khách, nhưng không sở hữu tàu",
+   "extra": "Forwarder là đầu mối duy nhất của khách: thu xếp xe kéo ra cảng, thông quan, chặng quốc tế và giao hàng, dù không phải hãng tàu hay hãng bay. Bee ở slide 7 là ví dụ: Bee điều phối hành trình door-to-door thông qua hãng tàu, đại lý hải quan và đại lý nước ngoài. Khác với hãng tàu, forwarder không sở hữu tàu.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "94bef4485c0bbf939a925ca904c19d37"
+  },
+  {
+   "front": "Bee giữ vai trò gì trong hành trình door-to-door?",
+   "back": "Forwarder: không sở hữu tàu nhưng tổ chức cả hành trình và là một đầu mối cho khách",
+   "extra": "Bee mua cước của hãng tàu, thuê nhà xe, làm việc với đại lý và hải quan, rồi chịu trách nhiệm với khách cho toàn bộ chuỗi. Không có tàu không phải điểm yếu: giá trị Bee bán là điều phối và một đầu mối, không phải tài sản.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "10d0fb27d9a0337c1a7c97daceed75b2"
+  },
+  {
+   "front": "Ai là đầu mối tổ chức hành trình door-to-door cho khách?",
+   "back": "Bee, với vai trò forwarder — không sở hữu tàu",
+   "extra": "Forwarder không sở hữu tàu hay máy bay mà mua chỗ của hãng vận tải rồi bán lại cho chủ hàng, kèm trách nhiệm tổ chức toàn hành trình door-to-door: đặt booking, làm chứng từ, thông quan, nối các chặng xe - tàu - xe. Vì không có tài sản cố định, lợi thế của forwarder nằm ở quan hệ hãng tàu và giá cước gom lô, nên chủ hàng nhỏ thường đi qua forwarder thay vì ký trực tiếp.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5219d67fa9c8c1d63c78a3962b0dc55a"
+  },
+  {
+   "front": "Trong hành trình door-to-door, ai làm thủ tục thông quan xuất?",
+   "back": "Hải quan hoặc đại lý hải quan.",
+   "extra": "Doanh nghiệp không tự quyết định việc hàng được thông qua hay không; tờ khai phải được nhập vào hệ thống của cơ quan quản lý và đại lý hải quan là bên được ủy quyền đứng tên khai thay. Ví dụ một lô gỗ xuất khẩu cần mã HS và giấy phép CITES, nếu khai sai mã tờ khai bị phân luồng đỏ và hàng phải chờ kiểm hóa.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a03c2c0cf6d18c3d36c870a8e6fa9484"
+  },
+  {
+   "front": "Ai là bên thực hiện thông quan nhập trong hành trình door-to-door?",
+   "back": "Đại lý nước ngoài",
+   "extra": "Ở đầu nhập, người đặt tại nước người mua mới nắm được thủ tục, biểu thuế và đầu mối hải quan địa phương, nên họ đứng tên khai thay cho cả lô hàng. Ví dụ lô hàng vào Nhật do đại lý tại Tokyo lo thủ tục sẽ thông quan trong vài giờ, trong khi người gửi ở Việt Nam tự tìm đối tác khai thường mất thêm vài ngày.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "9c81e83d2c5211f522400c8505c31f2f"
+  },
+  {
+   "front": "Chặng quốc tế của hành trình door-to-door do ai đảm nhận?",
+   "back": "Hãng tàu hoặc hãng bay",
+   "extra": "Chặng biển hoặc bay đòi hỏi tài sản rất lớn, lịch trình cố định và trách nhiệm theo công ước quốc tế, nên chỉ hãng vận tải mới đủ tư cách đứng tên vận đơn chặng chính. Ví dụ khi tàu trễ vì bão, việc miễn trừ trách nhiệm được xét theo quy tắc quốc tế chứ không theo hợp đồng thuê xe nội địa.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "187342931aab20c4bb5621200f72b765"
+  },
+  {
+   "front": "Điểm cuối của hành trình door-to-door là đâu?",
+   "back": "Kho người mua",
+   "extra": "Cả chuỗi được thiết kế để hàng dừng đúng nơi tiêu thụ thay vì dừng ở cảng, vì mỗi lần dỡ xuống trung chuyển là thêm một lần bốc xếp và một lần rủi ro hư hỏng. Ví dụ hợp đồng giao tại bãi kho Bình Dương thì cước cuối phải tính luôn chặng xe tải từ cảng Cát Lái về đó, không dừng ở cảng.",
+   "source": "Bee Academy P01 — slide 7 (PDF tr.7)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "73ba7eb1011319d4a04b075daf2b4679"
+  },
+  {
+   "front": "Sáu nhóm bên tham gia một lô hàng XNK là gì?",
+   "back": "<ul><li>Chủ hàng</li><li>Hãng tàu, hãng bay</li><li>Forwarder, công ty logistics</li><li>Đại lý nước ngoài</li><li>Nhà xe, kho, cảng, depot</li><li>Hải quan, kiểm tra chuyên ngành, cảng vụ</li></ul>",
+   "extra": "Sáu nhóm chia theo chức năng: có hàng, khai thác phương tiện, tổ chức vận chuyển, làm việc ở nước kia, cung cấp hạ tầng vật lý, và quản lý nhà nước. Với Bee, bốn nhóm giữa là nhà cung cấp hoặc đối tác, còn nhóm cuối là cơ quan quản lý.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "7c34d0f0440cfc2e041b1c9f8bb83d70"
+  },
+  {
+   "front": "Bee thuộc nhóm bên nào trong ngành logistics?",
+   "back": "Forwarder, công ty logistics — tổ chức vận chuyển và thủ tục",
+   "extra": "Trong bảng các bên của tài liệu, dòng forwarder ghi rõ \"Bee thuộc nhóm này\". Vì vậy Bee là bên mua dịch vụ từ hãng tàu, nhà xe, kho bãi và thuê đại lý nước ngoài, chứ không phải bên sở hữu phương tiện.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.4",
+   "section": "P01",
+   "tokens": [],
+   "hash": "bc3afc09d852639a35366eeceaba7943"
+  }
+ ]
+}

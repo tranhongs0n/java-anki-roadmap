@@ -1,0 +1,157 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::05 Hạ tầng logistics",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Cụm cảng biển phía Bắc nào được dùng?",
+   "back": "Hải Phòng, trong đó có Lạch Huyện",
+   "extra": "Cảng Hải Phòng là cửa ngõ gần các khu công nghiệp phía Bắc nhất, và bến Lạch Huyện được xây để tiếp nhận tàu lớn vào thẳng thay vì phải trung chuyển. Ví dụ hàng từ Hải Dương hay Bắc Ninh đi châu Âu thường xuất qua Lạch Huyện để giảm một chặng feeder sang cảng khác.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5f4f9ab5667c4395335a2baf39619b6d"
+  },
+  {
+   "front": "Hai cụm cảng phía Nam nào được dùng?",
+   "back": "Cát Lái và Cái Mép – Thị Vải",
+   "extra": "Cát Lái nằm sát trung tâm nên thuận cho hàng nội địa và tàu feeder, còn Cái Mép – Thị Vải có độ sâu lớn để đón tàu mẹ đi thẳng châu Âu, châu Mỹ. Ví dụ hàng xuất sang Mỹ chọn Cái Mép để tránh trung chuyển qua Singapore, rút ngắn hành trình khoảng một tuần.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "c1fed178f0e8ba682ba5f90e68e46935"
+  },
+  {
+   "front": "Cái Mép – Thị Vải có ưu thế gì so với Cát Lái?",
+   "back": "Cảng nước sâu, đón tàu lớn đi Mỹ và châu Âu",
+   "extra": "Cát Lái nằm trong sông nên chỉ nhận tàu cỡ nhỏ, còn Cái Mép – Thị Vải là cảng nước sâu đón được tàu lớn chạy tuyến xa. Vì thế lô hàng đi Mỹ hoặc châu Âu thường xếp ở Cái Mép, còn hàng nội vùng và tuyến gần dùng Cát Lái.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5ccb739c662aab1d06f286c8f6652d52"
+  },
+  {
+   "front": "Cảng biển miền Trung nào thường được dùng?",
+   "back": "Đà Nẵng, Quy Nhơn, Vũng Áng, Nghi Sơn",
+   "extra": "Bốn cảng này nằm trong bảng tra hạ tầng của tài liệu học viên, dùng khi lô hàng phát sinh hoặc đến miền Trung thay vì phải chạy bộ ra Bắc hay vào Nam. Tình trạng khai thác thay đổi theo thời gian nên phải kiểm lại trước khi tư vấn khách.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "27606795748eb440b2f08d1f617f6469"
+  },
+  {
+   "front": "Sân bay hàng hóa phía Nam nào được dùng?",
+   "back": "Tân Sơn Nhất",
+   "extra": "Nội Bài serves the north, Tân Sơn Nhất the south, Đà Nẵng the central region. For a shipment originating in the south, Tân Sơn Nhất is the cargo airport — choosing Nội Bài or Đà Nẵng sends the truck to the wrong city.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a289a793e4e3127096665c66f6518511"
+  },
+  {
+   "front": "Hai sân bay hàng hóa phía Bắc và miền Trung là sân bay nào?",
+   "back": "Nội Bài (Hà Nội) và Đà Nẵng",
+   "extra": "Cùng với Tân Sơn Nhất ở phía Nam, đây là ba sân bay hàng hóa chính trong bảng tra hạ tầng. Long Thành được ghi kèm ghi chú kiểm tra tình trạng khai thác, vì một sân bay mới có thể chưa nhận hàng thương mại.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "9873c1397831ff36705db21f12b96ca4"
+  },
+  {
+   "front": "Cửa khẩu đường bộ sang Trung Quốc gồm những cửa nào?",
+   "back": "Hữu Nghị, Lào Cai, Móng Cái",
+   "extra": "Ba cửa khẩu này là các điểm thông quan chính cho hàng đi Trung Quốc bằng đường bộ, tương ứng các tuyến Lạng Sơn, Lào Cai và Quảng Ninh. Chọn cửa nào là bài toán tuyến đường và thời gian, không chỉ là cửa gần nhất.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "75df8ed55f0d6866bdc86ed03c3e93ac"
+  },
+  {
+   "front": "Ba cửa khẩu đường bộ đi Lào là những cửa nào?",
+   "back": "Cầu Treo, Cha Lo, Lao Bảo",
+   "extra": "Ba cửa khẩu này nằm trên trục Hà Tĩnh – Quảng Bình – Quảng Trị, phục vụ hàng đi Lào và vùng Đông Bắc Thái Lan. Cùng nhóm với Mộc Bài đi Campuchia và các cửa đi Trung Quốc, chúng tạo thành bảng cửa khẩu của tài liệu học viên.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "0261f05fc6f3d003397657be3745acb1"
+  },
+  {
+   "front": "Cửa khẩu đường bộ sang Campuchia dùng cửa nào?",
+   "back": "Mộc Bài",
+   "extra": "Mộc Bài là cửa khẩu đường bộ chính đi Campuchia trong bảng tra hạ tầng, nằm trên tuyến TP.HCM đi Phnom Penh. Hàng đi Campuchia bằng đường bộ vì thế thường xuất phát từ khu vực phía Nam chứ không qua miền Bắc.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "b60036deaa45052e5b417bf589f11eab"
+  },
+  {
+   "front": "Ga liên vận nào được dùng cho hàng xuất bằng đường sắt?",
+   "back": "Đồng Đăng và Lào Cai",
+   "extra": "Hai ga này nối tuyến sắt Việt Nam với Trung Quốc, dùng cho hàng đi bằng đường sắt thay vì đường bộ. Chúng nằm trong bảng tra hạ tầng cùng nhóm với cửa khẩu đường bộ, nên khi chọn tuyến phải xét cả ga lẫn cửa khẩu.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.3",
+   "section": "P01",
+   "tokens": [],
+   "hash": "c5e5a868ee1207febff3822be59b71af"
+  },
+  {
+   "front": "ICD là gì?",
+   "back": "ICD (Inland Container Depot) — Cảng cạn trong đất liền",
+   "extra": "Cảng cạn đặt sâu trong nội địa nhưng làm đủ việc của một cảng biển: tiếp nhận, khai hải quan và gom hàng, để container không phải chạy rỗng quãng đường dài. Ví dụ hàng từ Bắc Ninh có thể làm thủ tục xuất tại ICD Tân Cảng rồi mới chạy thẳng ra Lạch Huyện, giảm chi phí và thời gian chờ tại cảng biển.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "0140dc749e7425b85257c6d232bd4def",
+   "back_image": "<img alt=\"Vietnam approves $1.7bn plan for new inland container depots – Windlogs  Co.,Ltd\" src=\"option-2-1.png\">"
+  },
+  {
+   "front": "Kho CFS làm gì?",
+   "back": "CFS (Container Freight Station) — Gom, tách hàng lẻ",
+   "extra": "Hàng lẻ của nhiều chủ khác nhau được gom tại đây để đóng chung vào một container, và chiều ngược lại thì tách ra khi container đến đích. Ví dụ ba mươi kiện hàng của hai mươi chủ khác nhau gom tại kho này thành một vỏ bốn mươi feet, nhờ vậy chủ nhỏ vẫn đi được giá container thay vì giá hàng lẻ.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "2a08da3450ad857f7872d3ed254803de",
+   "back_image": "<img alt=\"Kho CFS là gì và thủ tục và quy trình đưa hàng vào kho CFS như thế nào?\" src=\"kho-cfs-la-gi-3317.jpg\">"
+  },
+  {
+   "front": "Depot dùng để làm gì?",
+   "back": "Container depot — Bãi chứa container rỗng",
+   "extra": "Vỏ rỗng sau khi dỡ hàng phải được tập trung, kiểm tra và sửa chữa trước khi cấp lại cho chủ hàng khác, nên cần bãi riêng thay vì chiếm chỗ bến tàu. Ví dụ mỗi ngày hàng nghìn vỏ rỗng chờ cấp tại một bãi quanh Cát Lái, nếu không có bãi này thì xe lấy vỏ phải chạy vòng nhiều nơi.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "d1be518d968ee660da285442550fb201"
+  },
+  {
+   "front": "Kho ngoại quan giữ hàng gì?",
+   "back": "Hàng chưa làm thủ tục nhập",
+   "extra": "Hàng vào kho này chưa được coi là đã nhập khẩu nên chưa phải nộp thuế, và chỉ khi nào có người mua thì mới làm thủ tục để đưa ra thị trường nội địa. Ví dụ một lô rượu chờ tìm khách nằm trong kho ngoại quan nhiều tháng mà chưa phát sinh thuế tiêu thụ đặc biệt.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "b5f3a03111df825df2b6f48bdcc8e9cf"
+  },
+  {
+   "front": "Khu công nghiệp có vai trò gì trong bức tranh logistics?",
+   "back": "Là nơi đặt nhà máy, kho của phần lớn khách hàng",
+   "extra": "Phần lớn lô hàng bắt đầu và kết thúc trong khu công nghiệp, nên đây là điểm đầu của chặng nội địa và cũng là nơi hay phát sinh phí chờ xe. Biết khu công nghiệp nằm ở đâu quyết định chọn cảng, depot và tuyến xe nào.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "bde20c3ee29af2d357ec5f858d255819"
+  },
+  {
+   "front": "Vì sao phải kiểm tra lại tình trạng khai thác của cảng hoặc sân bay?",
+   "back": "Vì thay đổi theo thời gian, ví dụ Long Thành",
+   "extra": "Năng lực cảng và sân bay thay đổi liên tục theo tiến độ xây dựng, luồng lạch và hãng khai thác, nên thông tin của năm trước có thể đã lỗi thời hoàn toàn. Ví dụ một sân bay mới đang xây thì chưa khai thác được, còn cảng nạo vét luồng xong mới nhận được tàu lớn hơn, dẫn tới giá và lịch trình khác hẳn.",
+   "source": "Bee Academy P01 — slide 21 (PDF tr.21)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "b95bab067300e9a65bde5afc15ef7e1f"
+  }
+ ]
+}

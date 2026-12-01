@@ -136,3 +136,26 @@ cards"), so `p03_order.py apply` lifts suspension on the 11 suspended legacy car
 1..72, then re-suspends exactly those ids (`p03-suspended.json`). `p03_order.py verify` asserts
 contiguous ranges 1..3, 4..16, 17..25, 26..45, 46..72.
 `python p03_restore.py snapshot|status|restore` records and reverses each card's leaf.
+
+## P01 Nền tảng lô hàng study order
+
+`Logistics::Bee Academy::P01 Nền tảng lô hàng` holds 110 cards covering all of P01 (29 slides
++ the 6-page handout) in seven leaves ordered easy → hard:
+00 Tổng quan (9) → 01 Bốn dòng chảy & các bên (16) → 02 Năm phương thức vận tải (13) →
+03 Container & thiết bị (24) → 04 Loại xe vận chuyển (16, 6 with images) →
+05 Hạ tầng logistics (16) → 06 Case & vai trò (16).
+Batch JSON `cards/p01vNN.json`; `p01-order.json` is the intended per-leaf sequence.
+Preset `P01 Nen tang Sequential`, also in `push.py`'s skip tuple.
+
+The former flat `P01 Nền tảng` deck (69 cards) was retired: 59 cards were moved to their leaf
+by the slide each card cites (`BYSLIDE` map in the move script), 10 duplicates of new cards were
+deleted first, and `p01-overview.json` / `p01-vehicle-types.json` were folded into the leaf
+batches. Only reviewed cards carry `type != 0` — 44 new cards got positions 1..44, so
+`p01_order.py verify` asserts the new-card ladder rather than a full leaf sequence. Reviewed
+cards (up to 13 reps on some) keep their due and interleave behind the new ones.
+
+Two identity lessons from this tree: image cards share one Front ("Đây là xe gì?") and must keep
+their **explicit** legacy hashes in the batch, or a re-push treats them as new; and any card whose
+`LogisticsHash` was hand-edited in the collection must be re-keyed from its Front before pushing,
+or `addNotes` reports a duplicate the repo cannot see.
+`python p01_restore.py snapshot|status|restore` records and reverses each card's leaf.

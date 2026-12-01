@@ -1,0 +1,92 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::00 Tổng quan",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Năm câu hỏi phải trả lời khi nhận một lô hàng là gì?",
+   "back": "<ul><li>Hàng gì, bao nhiêu</li><li>Đi từ đâu đến đâu</li><li>Gấp đến mức nào</li><li>Dùng thiết bị gì</li><li>Còn thiếu gì, hỏi ai</li></ul>",
+   "extra": "Năm câu này là khung của Phiếu nhận diện phương án vận tải: bốn câu đầu xác định hàng, chặng, thời hạn và thiết bị, câu thứ năm buộc ghi lại phần chưa biết kèm người xác minh. Bỏ câu năm là mắc CE3 — chốt phương án khi vẫn còn thông tin trống.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "682832cb6b459cd898ed337d0aa2f378"
+  },
+  {
+   "front": "Câu hỏi \"hàng gì, bao nhiêu?\" cần xác định những gì?",
+   "back": "Loại hàng, khối lượng, kích thước, hàng đặc biệt",
+   "extra": "Bốn thứ này quyết định container và xe: khối lượng chọn 20' hay 40', kích thước loại hàng quá khổ, và hàng đặc biệt như lạnh hay nguy hiểm đẩy lô sang nhóm phải chuyển chuyên gia. Thiếu một thông số là phải hỏi lại khách trước khi báo giá.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "fa5530aa4ed212fa7caeed0c6acf544c"
+  },
+  {
+   "front": "Câu hỏi \"đi từ đâu đến đâu?\" cần xác định những gì?",
+   "back": "Điểm nhận, điểm giao, trong nước hay quốc tế",
+   "extra": "Ba thông tin này quyết định phương thức: nội địa thì đường bộ, sang nước láng giềng thì đường bộ hoặc đường sắt, xuyên lục địa thì biển hoặc hàng không. Điểm nhận và điểm giao cũng là hai đầu của hành trình door-to-door mà Bee nhận làm một đầu mối.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "b6eb3b7a36ad6f5dbe62447ee7debc14"
+  },
+  {
+   "front": "Câu hỏi \"gấp đến mức nào?\" cần xác định những gì?",
+   "back": "Ngày cần hàng đến, và đây là hàng mẫu hay hàng thương mại",
+   "extra": "Ngày cần hàng đến so với thời gian vận chuyển là thứ quyết định có phải dùng hàng không hay không. Hàng mẫu và hàng thương mại cũng khác nhau về thủ tục và cách đóng gói, nên phải hỏi rõ ngay từ đầu thay vì đoán theo giá trị lô.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "681cbcb76294da4c00dd02ee55851966"
+  },
+  {
+   "front": "Câu hỏi \"dùng thiết bị gì?\" cần xác định những gì?",
+   "back": "Container, xe và hạ tầng mà lô hàng sẽ đi qua",
+   "extra": "Đây là câu nối phần sau của module: chọn container theo hàng, chọn xe theo chặng đường bộ, và xác định cảng, sân bay hay cửa khẩu mà lô sẽ đi qua. Ba thứ này là ba cột giữa của Phiếu nhận diện.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "c0c2d5bdf03322e92f4340555fa63a47"
+  },
+  {
+   "front": "Phiếu nhận diện phương án vận tải gồm những cột nào?",
+   "back": "Phương thức · Container/xe · Hạ tầng · Thông tin còn thiếu · Người xác minh · Chuyển chuyên gia",
+   "extra": "Sáu cột này là sản phẩm chính của P01 và được dùng lại ở module Sales, Cus, Docs và Trucking. Cột cuối tách riêng để một lô hàng lạnh, quá khổ hay nghi nguy hiểm không bị chốt như hàng thường.",
+   "source": "Bee Academy P01 — Tài liệu học viên tr.5",
+   "section": "P01",
+   "tokens": [],
+   "hash": "9f237d6e0f4c52fd8bf9c45c0a0c68f5"
+  },
+  {
+   "front": "Sản phẩm chính dùng để nhận diện phương án vận tải là gì?",
+   "back": "Phiếu nhận diện phương án vận tải",
+   "extra": "Việc nhận diện phải để lại dấu vết kiểm tra được, vì cùng một lô hàng qua nhiều bộ phận sẽ bị hiểu khác nhau nếu chỉ truyền miệng qua điện thoại. Ví dụ khi khách đổi điểm giao, tờ giấy ghi rõ tuyến, loại xe và nhiệt độ giúp bộ phận điều vận không phải hỏi lại và tránh điều nhầm xe.",
+   "source": "Bee Academy P01 — slide 3 (PDF tr.3)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "9bf9e7593cf824c9530e503f5bae9ffc"
+  },
+  {
+   "front": "Khi nhận lô hàng, câu hỏi nào xác định thông tin cần xác minh?",
+   "back": "Còn thiếu gì?",
+   "extra": "Nửa \"Còn thiếu gì\" buộc liệt kê rõ khoảng trống dữ liệu của lô hàng: thiếu cân nặng, thiếu số kiện, thiếu cảng đích, thiếu thời hạn giao. Ghi thành danh sách kiểm tra giúp phát hiện chỗ trống trước khi báo giá, vì bỏ qua bước này thì mọi con số trong phương án chỉ là giả định và sai lệch lộ ra khi đã cam kết với khách.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "d25485c4e106cb344d436636faf8ad33"
+  },
+  {
+   "front": "Khi nhận lô hàng, câu hỏi nào buộc phải xác định người xác minh?",
+   "back": "Hỏi ai?",
+   "extra": "Nửa \"Hỏi ai\" chỉ định đúng người có thẩm quyền xác minh thông tin còn thiếu: hãng tàu cho lịch và giá cước, hải quan cho mã HS và thuế, khách hàng cho quy cách đóng gói. Không chỉ rõ người trả lời thì câu hỏi treo vô thời hạn, và phương án vận tải bị chốt trên phỏng đoán thay vì dữ liệu đã kiểm chứng.",
+   "source": "Bee Academy P01 — slide 2 (PDF tr.2)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "ddc6551228583bfc0f6c314fffa1c0e2"
+  }
+ ]
+}

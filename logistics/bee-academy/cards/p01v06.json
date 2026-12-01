@@ -1,0 +1,156 @@
+{
+ "deck": "Logistics::Bee Academy::P01 Nền tảng lô hàng::06 Case & vai trò",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P01",
+  "topic::nen-tang-lo-hang"
+ ],
+ "cards": [
+  {
+   "front": "Lô áo may sẵn 65 m³, 9 tấn đi Rotterdam trong 6 tuần dùng container nào?",
+   "back": "1 × 40'HC",
+   "extra": "Áo may sẵn là hàng nhẹ nhưng cồng kềnh: khối 65 m³ sát với thể tích ≈76 m³ của 40'HC, cao ≈2,69 m, nên chứa được nhiều hơn 40'DC (≈67 m³); 9 tấn vẫn nằm trong tải trọng cho phép. Lô không gấp (6 tuần) nên đi biển, dùng 1 × 40'HC với đầu kéo + moóc 40. Thể tích trên vỏ chỉ là lý thuyết — xếp thực tế thấp hơn do bao bì, pallet và cách xếp.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "22716079bd76b80e52e11ba03339fb54"
+  },
+  {
+   "front": "Lô áo 65 m³ đi Rotterdam cần hạ tầng nào?",
+   "back": "Depot lấy rỗng, cảng Cát Lái hoặc Cái Mép, và đại lý ở Rotterdam",
+   "extra": "Ba đầu mối này ứng với ba chặng: depot là nơi lấy vỏ container, cảng là nơi xếp hàng lên tàu, đại lý Rotterdam là bên thông báo hàng đến và giao cho người nhận. Thiếu đại lý đầu nhập thì lô hàng đến nơi mà không ai làm thủ tục.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "cf2a69a18bd733a15195504900245ad2"
+  },
+  {
+   "front": "Lô vải mẫu 20 kg đi Paris trong 3 ngày chọn phương thức nào?",
+   "back": "Hàng không hoặc chuyển phát",
+   "extra": "Hai mươi ký là lô rất nhẹ, nên chi phí thực chất nằm ở tốc độ chứ không ở khối lượng, và mẫu vải cần có mặt trước khi mùa đặt hàng chốt. Ví dụ gửi chuyển phát nhanh đến tận văn phòng người mua trong bốn mươi tám giờ giúp chốt đơn trước khi đối thủ gửi mẫu.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "efcf7083d922587828182b9bf99842e2"
+  },
+  {
+   "front": "Lô vải mẫu 20 kg đi Paris cần hạ tầng nào và hỏi ai?",
+   "back": "Sân bay Tân Sơn Nhất; hỏi bộ phận Air về kích thước kiện, giá trị và thủ tục",
+   "extra": "Hàng mẫu 20 kg đi trong ba ngày chỉ đi được hàng không, nên hạ tầng là sân bay chứ không phải cảng. Phần còn thiếu phải hỏi bộ phận Air vì hàng không có quy định riêng về kích thước kiện, giá trị khai báo và thủ tục xuất.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "9134987994ad9e8a7c89af9c3331fedf"
+  },
+  {
+   "front": "Lô 2 container thủy sản −18°C đi Tokyo cần hạ tầng nào?",
+   "back": "Cảng Cát Lái, có điểm cắm điện cho container lạnh",
+   "extra": "Container lạnh phải được cắm điện suốt thời gian nằm bãi, nên chọn cảng có điểm cắm điện chứ không chỉ chọn cảng gần. Phần còn thiếu phải hỏi chuyên gia: dải nhiệt độ, thời gian giữ lạnh và chứng từ kiểm dịch.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "119400f4f7229475d800257c9ef87aae"
+  },
+  {
+   "front": "Lô cá đông lạnh −18°C đi Tokyo cần hỏi thêm chứng từ gì trước khi chốt phương án?",
+   "back": "Chứng từ kiểm dịch",
+   "extra": "Hàng động vật thủy sản đông lạnh vào Nhật phải có giấy chứng nhận kiểm dịch và cơ sở chế biến được công nhận, thiếu một tờ là cả lô bị giữ tại cảng đến. Ví dụ cá ngừ không có chứng nhận kiểm dịch sẽ bị lưu kho lạnh chờ xử lý, mỗi ngày phát sinh phí và rủi ro rã đông.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "5484719d303f2bee94d0aa5e11fac681"
+  },
+  {
+   "front": "Máy dệt cao 3,2 m, nặng 18 tấn cần hỏi thêm gì trước khi chọn phương án chở?",
+   "back": "Kích thước đủ, trọng tâm và giấy phép; chuyển chuyên gia",
+   "extra": "Chiều cao vượt khổ làm hàng không lọt qua cầu, đường dây điện hay cửa kho, còn mười tám tấn dồn trên diện tích nhỏ thì trọng tâm lệch dễ gây lật xe khi vào cua. Ví dụ máy cao ba mét hai phải xin giấy phép từng tuyến và khảo sát cầu trên đường, nên người mới luôn chuyển hồ sơ cho chuyên gia hàng quá khổ.",
+   "source": "Bee Academy P01 — slide 24 (PDF tr.24)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "2f19cfc316d52eef648fb04325d09ea0"
+  },
+  {
+   "front": "Sales cần làm gì trước khi xin giá?",
+   "back": "Hỏi đủ 5 câu nhận diện lô hàng",
+   "extra": "Người xin giá phải chuyển cho bộ phận báo giá đủ dữ kiện về hàng, tuyến, khối lượng và thời gian, vì thiếu một yếu tố là bảng giá phải làm lại từ đầu. Ví dụ một yêu cầu chỉ ghi hàng đi châu Âu mà không nêu cân nặng hay cảng đến sẽ bị trả lại, làm chậm phản hồi cho khách vài ngày.",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "10cb0accb833666f28ee92c99ab04def"
+  },
+  {
+   "front": "Cus dùng những gì từ P01 khi booking?",
+   "back": "Chọn đúng loại container và nhận ra hàng đặc biệt để chuyển cấp sớm",
+   "extra": "Cus là người đặt chỗ với hãng tàu, nên phải chuyển thông tin hàng thành loại container đúng và phát hiện sớm nếu lô thuộc nhóm lạnh, quá khổ hay nguy hiểm. Chuyển cấp muộn ở bước booking là nguyên nhân phổ biến của việc phải đổi container sau khi đã đóng hàng.",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "bab898565b8ea3e00d01603a22df94b4"
+  },
+  {
+   "front": "Docs đối chiếu gì trong một lô hàng?",
+   "back": "Docs (Documentation) — Đúng số container và số seal",
+   "extra": "Docs (Documentation) là đầu mối chứng từ trong hành trình: đối chiếu số container và số seal giữa Phiếu nhận diện, booking và vận đơn. Sai dù chỉ một ký tự thì chứng từ bị sai, còn số seal không khớp niêm phong thực tế thì lô hàng có thể bị giữ lại khi làm thủ tục — vì vậy Docs phải kiểm tra hai số này trước khi phát hành chứng từ.",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "1d91e5d6a9956bfcc900e01e5233692e",
+   "back_image": "<img alt=\"Container Seal 8mm Heavy-Duty | Raibex Seal for Truck Sealing Bolt Seal for  Shipping Container Sealing Logistics Safety Tamper Evidence Bolt Seal/RX-B105-HD-8mm  / Yellow Color - 50 Pcs / : Amazon.in: Industrial\" src=\"61lm9r135gl.jpg\">"
+  },
+  {
+   "front": "Trucking kiểm tra gì trước khi điều xe?",
+   "back": "Chọn đúng xe và kiểm giờ cấm tải",
+   "extra": "Cùng một khối lượng hàng nhưng chọn sai cỡ xe thì phải chạy hai chuyến, và chạy sai khung giờ thì xe bị chặn tại chốt kiểm soát giữa hành trình. Ví dụ lô hàng cần giao trước tám giờ sáng mà điều xe tải lớn bị cấm từ sáu giờ thì cả chuyến phải dời sang đêm.",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "b57bd16cd31d4ed668a16aed1ab17859"
+  },
+  {
+   "front": "HQ dùng P01 thế nào trong công việc khai báo?",
+   "back": "Biết hàng đi qua cảng, cửa khẩu nào",
+   "extra": "Cảng và cửa khẩu quyết định mã địa điểm khai báo và cơ quan hải quan nào xử lý tờ khai, nên HQ phải biết lô hàng đi qua đâu ngay từ đầu. Sai địa điểm khai là phải sửa tờ khai, kéo dài thời gian thông quan.",
+   "source": "Bee Academy P01 — slide 25 (PDF tr.25)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "885baac2f5ddf439b8d22ed7c00b23f0"
+  },
+  {
+   "front": "Lỗi trọng yếu CE1 của P01 là gì?",
+   "back": "Không chuyển cấp: tự chốt container hoặc xe cho hàng lạnh, quá khổ, nguy hiểm",
+   "extra": "Người mới chỉ được nhận diện container 20', 40', 40'HC; ba nhóm hàng còn lại phải ghi thông tin cần hỏi và chuyển chuyên gia. Đây là lỗi trọng yếu vì một container lạnh chọn sai không sửa được sau khi đã đóng hàng.",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "ade9c6f0c4c798bfd2d1dd4b48e2a5ac"
+  },
+  {
+   "front": "Lỗi trọng yếu CE2 là gì?",
+   "back": "Hứa giá hoặc thời gian theo xu hướng thay vì báo giá thực",
+   "extra": "Con số cước cuối cùng phụ thuộc tuyến, loại hàng, phụ phí và mùa vụ, nên một con số ước lượng đưa ra vội sẽ trở thành cam kết mà doanh nghiệp phải gánh. Ví dụ báo giá thiếu phụ phí mùa cao điểm khiến mỗi container lỗ vài trăm đô la, và khách vẫn giữ tin nhắn cũ làm căn cứ tranh chấp.",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "fdd8dc91b9f2e866193f9a3dcf42e4ce"
+  },
+  {
+   "front": "Lỗi trọng yếu CE3 là gì?",
+   "back": "Không ghi thông tin còn thiếu và người xác minh mà vẫn chốt phương án",
+   "extra": "CE3 là lỗi bỏ trống dữ liệu trên Phiếu nhận diện: khi thiếu \"thông tin còn thiếu\" hoặc \"người xác minh\", phương án được chốt trên phỏng đoán. Handout tr.6 bắt điền đủ hai cột này; cùng CE1/CE2, mắc CE nào thì bài kiểm tra không đạt dù điểm ≥80/100.",
+   "source": "Bee Academy P01 — slide 26 (PDF tr.26)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "560d6f371938a396f8c0e45db7baa4f2"
+  },
+  {
+   "front": "Quy tắc nào áp dụng cho mọi thông tin chưa xác minh trong một phương án vận tải?",
+   "back": "Ghi rõ thiếu gì và hỏi ai — không đoán",
+   "extra": "Đây là câu thứ năm của Phiếu nhận diện và cũng là lỗi trọng yếu CE3: bỏ trống cột thông tin còn thiếu mà vẫn chốt phương án. Người mới không bị đánh giá vì chưa biết, chỉ bị đánh giá khi giả vờ đã biết — nên mọi điểm trống phải có tên người xác minh.",
+   "source": "Bee Academy P01 — slide 27 (PDF tr.27)",
+   "section": "P01",
+   "tokens": [],
+   "hash": "a52bd7b3f5187f7c165aa533c94af2df"
+  }
+ ]
+}
