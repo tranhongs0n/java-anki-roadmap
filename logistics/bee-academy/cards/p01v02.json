@@ -9,7 +9,7 @@
  "cards": [
   {
    "front": "Năm câu hỏi để chọn phương thức vận tải là gì?",
-   "back": "Gấp không · Nặng, nhiều không · Đi đâu · Hàng đặc biệt không · Kết hợp được không",
+   "back": "<ul><li>Gấp không</li><li>Nặng, nhiều không</li><li>Đi đâu</li><li>Hàng đặc biệt không</li><li>Kết hợp được không</li></ul>",
    "extra": "Bốn câu hỏi đầu lọc theo thời gian, khối lượng, chặng và tính chất hàng; câu thứ năm mở đường cho vận tải đa phương thức. Ví dụ xe ra cảng, tàu biển rồi xe giao kho là một lô ghép ba phương thức chứ không phải ba lô riêng.",
    "source": "Bee Academy P01 — slide 10 (PDF tr.10)",
    "section": "P01",

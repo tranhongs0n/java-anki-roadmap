@@ -37,7 +37,7 @@
   },
   {
    "front": "Thể tích tham khảo của container 20'DC, 40'DC và 40'HC là bao nhiêu?",
-   "back": "20'DC ≈ 33 m³ · 40'DC ≈ 67 m³ · 40'HC ≈ 76 m³",
+   "back": "<ul><li>20'DC ≈ 33 m³</li><li>40'DC ≈ 67 m³</li><li>40'HC ≈ 76 m³</li></ul>",
    "extra": "Con số này là thể tích lý thuyết đo bên trong vỏ: 20'DC khoảng 5,9 × 2,35 × 2,39 m, 40'DC khoảng 12,0 × 2,35 × 2,39 m, 40'HC cao 2,69 m. Xếp thực tế luôn thấp hơn vì bao bì, pallet và cách xếp, nên không được lấy đúng thể tích danh nghĩa để tính số container.",
    "source": "Bee Academy P01 — slide 13 (PDF tr.13)",
    "section": "P01",
@@ -103,7 +103,7 @@
   },
   {
    "front": "Ba nhóm hàng người mới phải chuyển cấp là gì?",
-   "back": "Hàng lạnh · hàng quá khổ · hàng nguy hiểm",
+   "back": "<ul><li>Hàng lạnh</li><li>Hàng quá khổ</li><li>Hàng nguy hiểm</li></ul>",
    "extra": "Ba nhóm này ứng với ba câu hỏi có/không của sơ đồ chuyển cấp: hàng cần nhiệt độ, hàng cao dài nặng quá container thường, và hóa chất, pin hay chất lỏng. Tự chốt container cho các nhóm này là lỗi trọng yếu CE1 của module.",
    "source": "Bee Academy P01 — slide 14 (PDF tr.14)",
    "section": "P01",
@@ -158,7 +158,7 @@
   },
   {
    "front": "Số container theo ISO 6346 gồm mấy phần và là những phần nào?",
-   "back": "3 chữ mã chủ sở hữu · 1 chữ loại thiết bị · 6 số sê-ri · 1 số kiểm tra",
+   "back": "<ul><li>3 chữ mã chủ sở hữu</li><li>1 chữ loại thiết bị</li><li>6 số sê-ri</li><li>1 số kiểm tra</li></ul>",
    "extra": "Bốn phần này cộng lại thành mười một ký tự, trong đó số kiểm tra tính từ mười ký tự đầu. Chữ loại thiết bị U nghĩa là container chở hàng, còn mã ba chữ do hãng tàu hoặc công ty cho thuê đăng ký.",
    "source": "Bee Academy P01 — Tài liệu học viên tr.3",
    "section": "P01",

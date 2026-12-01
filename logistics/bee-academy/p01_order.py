@@ -18,6 +18,7 @@ Repositioning rejects suspended cards ("Repositioning requires active new cards"
 `apply` lifts suspension first and re-suspends the same ids afterwards.
 """
 import os, json, sys, re, html, unicodedata, urllib.request, urllib.error
+from collections import defaultdict, deque
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ORDER = os.path.join(HERE, "p01-order.json")
@@ -57,6 +58,14 @@ def leaf_cards(leaf):
     return ac("cardsInfo", {"cards": ac("findCards", {"query": 'deck:"%s" -deck:"%s::*"' % (deck, deck)})})
 
 
+def queues(cards):
+    """Key cards by normalised Front, keeping every card: six image cards share one Front."""
+    q = defaultdict(deque)
+    for c in cards:
+        q[key(c["fields"]["Front"]["value"])].append(c)
+    return q
+
+
 def suspended_ids():
     return [c["cardId"] for c in ac("cardsInfo", {"cards": ac("findCards", {"query": 'deck:"%s"' % ROOT})})
             if c["queue"] == -1]
@@ -70,15 +79,15 @@ def apply():
         ac("unsuspend", {"cards": susp})
     pos = 1
     for leaf, fronts in order.items():
-        byk = {key(c["fields"]["Front"]["value"]): c for c in leaf_cards(leaf)}
-        missing = [f for f in fronts if key(f) not in byk]
+        q = queues(leaf_cards(leaf))
+        missing = [f for f in fronts if not q[key(f)]]
         assert not missing, "not in deck %s: %s" % (leaf, missing)
-        assert len(fronts) == len(byk), "order lists %d, deck has %d (%s)" % (len(fronts), len(byk), leaf)
-        print("%-26s %2d new of %d" % (leaf, len([f for f in fronts if byk[key(f)]["type"] == 0]), len(fronts)))
-        seq = [str(byk[key(f)]["cardId"]) for f in fronts
-               if byk[key(f)]["type"] == 0 and byk[key(f)]["queue"] == 0]
+        picked = [q[key(f)].popleft() for f in fronts]
+        assert not any(q.values()), "unlisted cards in %s: %s" % (leaf, [c["fields"]["Front"]["value"] for d in q.values() for c in d])
+        print("%-26s %2d new of %d" % (leaf, sum(1 for c in picked if c["type"] == 0), len(fronts)))
+        seq = [str(c["cardId"]) for c in picked if c["type"] == 0 and c["queue"] == 0]
         res = rpc("scheduling.repositionNewCards", cardIds=seq, startingFrom=pos,
-                  stepSize=1, randomize=False, shiftExisting=True)
+                  stepSize=1, randomize=False, shiftExisting=False)
         print("%-26s %2d at %d..%d  %s" % (LEAVES[leaf], len(seq), pos, pos + len(seq) - 1,
                                            res.get("result") or res.get("error", {}).get("message")))
         pos += len(seq)

@@ -10,7 +10,7 @@
   {
    "front": "Ai có thể ngăn phí phát sinh như DEM, DET hoặc sửa chứng từ?",
    "back": "Mọi bộ phận trong hành trình",
-   "extra": "DEM (Demurrage), DET (Detention) và phí sửa chứng từ thường đến từ chậm trễ hoặc sai sót. Sales, Cus, Docs, HQ và Trucking đều có điểm kiểm soát để tránh các khoản này.",
+   "extra": "Mỗi bộ phận giữ một mốc có thể sinh phí: Sales chốt điều kiện và giá, Cus giữ booking và giờ cắt, Docs soát vận đơn, HQ canh thông quan, Trucking canh giờ hạ bãi và trả vỏ. Phí chỉ phát sinh khi một mốc bị trượt, nên kiểm soát phân tán theo chuỗi chứ không dồn về một người.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -21,7 +21,7 @@
   {
    "front": "B/L fee phát sinh khi nào?",
    "back": "Khi phát hành vận đơn",
-   "extra": "B/L (Bill of Lading) fee là phí chứng từ do hãng tàu hoặc Bee thu khi phát hành vận đơn. Sửa vận đơn sau đó có thể phát sinh thêm phí sửa.",
+   "extra": "Phí này thu khi hãng tàu hoặc forwarder in và phát hành vận đơn, tính theo bộ chứng từ chứ không theo container. Sửa vận đơn sau khi phát hành, ví dụ đổi người nhận hoặc số kiện, thường bị thu thêm phí sửa và có thể phải hủy bộ cũ. Số bản gốc phát hành thường là ba, đúng theo yêu cầu của thư tín dụng.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -32,7 +32,7 @@
   {
    "front": "BAF/LSS là phụ phí gì?",
    "back": "BAF (Bunker Adjustment Factor) — Phụ phí nhiên liệu, trong đó LSS (Low Sulphur Surcharge) là nhiên liệu ít lưu huỳnh",
-   "extra": "BAF (Bunker Adjustment Factor) bù biến động giá nhiên liệu; LSS (Low Sulphur Surcharge) là phụ phí nhiên liệu ít lưu huỳnh. Đây là phụ phí cước biển, không phải phí cảng.",
+   "extra": "BAF bù phần chênh giá dầu so với mức đã tính trong giá cước, nên nó lên xuống theo thị trường nhiên liệu. LSS ra đời khi có quy định giới hạn lưu huỳnh trong nhiên liệu tàu, buộc hãng tàu dùng dầu đắt hơn và thu thêm. Cả hai nằm trên chặng biển, không phải phí cảng.",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -43,7 +43,7 @@
   {
    "front": "Cước biển thường đi kèm những phụ phí nào?",
    "back": "<ul><li>BAF (Bunker Adjustment Factor)</li><li>LSS (Low Sulphur Surcharge)</li><li>PSS (Peak Season Surcharge)</li><li>GRI (General Rate Increase)</li></ul>",
-   "extra": "Cước quốc tế không chỉ là giá cước biển. Các phụ phí nhiên liệu và mùa cao điểm có thể làm tổng chi phí lô hàng thay đổi theo tuyến và thời điểm.",
+   "extra": "Cước biển cơ bản chỉ là giá vận chuyển, còn BAF và LSS bù chênh lệch nhiên liệu, PSS và GRI tăng theo mùa cao điểm hoặc đợt điều chỉnh của hãng tàu. Vì các phụ phí này thay đổi hàng tháng, báo giá cước phải ghi rõ thời điểm áp dụng và thời hạn hiệu lực.",
    "source": "Bee Academy — slide 16 (PDF tr.16)",
    "section": "P02",
    "tokens": [
@@ -54,7 +54,7 @@
   {
    "front": "DEM (Demurrage) phát sinh khi nào?",
    "back": "Khi container nằm ở cảng quá thời gian miễn phí",
-   "extra": "DEM (Demurrage) là phí lưu container tại cảng đi hoặc cảng đến sau khi hết thời gian miễn phí. Chậm trả container do kẹt xe, chậm thông quan hoặc sai giờ cắt đều có thể phát sinh khoản này.",
+   "extra": "Đồng hồ bắt đầu khi container được hạ xuống bãi và hết hạn miễn phí, thường ba đến bảy ngày. Nguyên nhân thường gặp là chậm thông quan, thiếu chứng từ hoặc hãng tàu lùi lịch. Mức phí tăng dần theo ngày nên một lô kẹt một tuần có thể phát sinh khoản lớn hơn cả cước biển.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -65,7 +65,7 @@
   {
    "front": "DEM khác DET thế nào?",
    "back": "<ul><li>DEM (Demurrage): lưu container quá hạn tại cảng</li><li>DET (Detention): giữ vỏ quá hạn ngoài cảng</li></ul>",
-   "extra": "DEM (Demurrage) tính khi container nằm quá hạn miễn phí tại cảng; DET (Detention) tính khi vỏ container ở ngoài cảng quá hạn. Cả hai thường đến từ chậm trễ trả container.",
+   "extra": "Hai khoản bắt đầu tính từ lúc hết hạn miễn phí, thường ba đến bảy ngày kể từ khi hạ bãi hoặc rút vỏ. DEM bám vào container nằm trong cảng, DET bám vào vỏ container nằm ở kho khách. Chậm thông quan gây DEM, chậm trả vỏ sau khi dỡ hàng gây DET. Một số hãng cho cộng dồn hai thời gian miễn phí, số khác tính tách rời.",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -76,7 +76,7 @@
   {
    "front": "DET (Detention) phát sinh khi nào?",
    "back": "Khi container ở ngoài cảng quá thời gian miễn phí",
-   "extra": "DET (Detention) là phí giữ vỏ container ở kho khách hoặc ngoài cảng sau khi hết thời gian miễn phí. Trả vỏ trễ sau khi dỡ hàng là nguyên nhân thường gặp.",
+   "extra": "Đồng hồ chạy từ lúc rút container khỏi cảng đến khi trả vỏ về depot, gồm cả thời gian nằm ở kho khách để đóng hoặc dỡ hàng. Dỡ hàng chậm, thiếu xe trả vỏ hoặc trả sai depot đều làm khoản này tăng. Vì vậy kế hoạch đóng hàng phải tính cả ngày trả vỏ, không chỉ ngày lấy hàng.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -87,7 +87,7 @@
   {
    "front": "GRI là phí gì?",
    "back": "GRI (General Rate Increase) — tăng giá chung",
-   "extra": "GRI là thông báo tăng cước chung của hãng tàu, thường áp dụng theo tuyến và thời điểm. Nó khác phụ phí nhiên liệu vì đến từ điều chỉnh giá, không phải giá dầu.",
+   "extra": "GRI là đợt điều chỉnh tăng mức cước cơ bản, thường công bố trước vài tuần và áp cho cả tuyến chứ không riêng một lô. Vì nó sửa giá gốc nên mọi phụ phí tính theo phần trăm cước cũng tăng theo. Khác BAF ở chỗ BAF bám giá dầu, còn GRI bám chính sách giá của hãng.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -98,7 +98,7 @@
   {
    "front": "Muốn con số phí chính xác cho một lô cụ thể thì hỏi bộ phận nào?",
    "back": "Pricing và Docs",
-   "extra": "Bảng phí trong tài liệu chỉ để tham khảo vì tên và mức phí thay đổi theo hãng tàu, cảng, tuyến. Sales lấy con số báo khách từ Pricing; khi cần đối chiếu cước ghi trên vận đơn và chứng từ thì hỏi Docs.",
+   "extra": "Bảng phí chỉ để tham khảo vì tên và mức phí đổi theo hãng tàu, cảng và tuyến, nên không có con số nào dùng được lâu. Sales lấy số báo khách từ Pricing, còn Docs là bên đối chiếu cước ghi trên vận đơn với hóa đơn thực tế. Hỏi sai bộ phận thì vừa mất thời gian vừa dễ báo giá bằng số của kỳ trước.",
    "source": "Bee Academy P02 — Tài liệu học viên tr.3, 3",
    "section": "P02",
    "tokens": [
@@ -109,7 +109,7 @@
   {
    "front": "PSS là phí gì?",
    "back": "PSS (Peak Season Surcharge) — phụ phí mùa cao điểm",
-   "extra": "PSS (Peak Season Surcharge) là phụ phí mùa cao điểm do hãng tàu áp dụng theo mùa và tuyến. Khi báo giá, cần hỏi rõ khoản này đã được tính vào cước hay chưa.",
+   "extra": "PSS bù phần cầu vượt cung trong mùa cao điểm, khi hãng tàu thiếu chỗ và giá thị trường tăng. Khoản này áp theo tuyến và theo mùa, có khi bằng cả chục phần trăm cước gốc. Khi báo giá phải hỏi rõ PSS đã nằm trong cước hay còn cộng thêm, và ghi mốc thời gian áp dụng.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -120,7 +120,7 @@
   {
    "front": "PSS và GRI do ai thông báo, theo căn cứ nào?",
    "back": "Hãng tàu thông báo, theo mùa và theo tuyến",
-   "extra": "PSS (Peak Season Surcharge) và GRI (General Rate Increase) không tính theo lô mà theo chính sách giá của hãng tàu. Cùng một tuyến, mùa cao điểm có PSS còn mùa thấp điểm thì không, nên báo giá phải ghi rõ thời điểm áp dụng.",
+   "extra": "PSS và GRI do hãng tàu công bố theo mùa và theo tuyến, không tính riêng cho từng lô. Cùng một tuyến, mùa cao điểm có PSS còn mùa thấp điểm thì không, nên báo giá phải ghi rõ mốc thời gian áp dụng. Khách so sánh giá giữa hai thời điểm khác nhau sẽ thấy chênh lệch không giải thích được nếu thiếu mốc đó.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -131,7 +131,7 @@
   {
    "front": "Phí chờ xe thường đến từ đâu?",
    "back": "Chậm trễ trong khai thác",
-   "extra": "Chờ xe nằm trong nhóm phí đầu xuất. Kế hoạch xe, giờ cắt và thời gian đóng hàng không khớp nhau là nguyên nhân thường gặp.",
+   "extra": "Xe đến kho khi hàng chưa đóng xong, hoặc hàng sẵn sàng khi xe chưa được điều, đều tạo thời gian chờ tính theo giờ. Giờ cắt máng của hãng tàu không khớp kế hoạch đóng hàng là nguyên nhân phổ biến nhất, và khoản này thường bị bỏ khỏi báo giá vì không có trong bảng phí cảng.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -142,7 +142,7 @@
   {
    "front": "Sửa vận đơn sau khi phát hành có thể phát sinh khoản phí gì?",
    "back": "Phí sửa vận đơn",
-   "extra": "B/L fee là phí phát hành vận đơn; sửa nội dung sau đó có thể bị tính thêm phí sửa. Vì vậy Docs phải đối chiếu hóa đơn, phiếu đóng gói và nháp vận đơn trước khi phát hành thay vì sửa sau.",
+   "extra": "Phí vận đơn trả cho lần phát hành đầu tiên; mọi lần sửa nội dung sau đó bị tính thêm phí sửa, có khi bằng cả lần phát hành. Vì thế Docs phải đối chiếu hóa đơn, phiếu đóng gói và nháp vận đơn trước khi ký. Sửa sau khi tàu chạy còn phải phát hành lại và gửi đại lý lần nữa.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -153,7 +153,7 @@
   {
    "front": "THC là phí gì?",
    "back": "THC (Terminal Handling Charge) — Phí xếp dỡ container tại cảng",
-   "extra": "THC (Terminal Handling Charge) là phí xếp dỡ container tại cảng đi hoặc cảng đến. Khoản này nằm trong nhóm phí cảng và thay đổi theo hãng tàu, cảng, tuyến.",
+   "extra": "Khoản này trả cho cảng hoặc bến bãi cho việc nâng hạ container giữa xe và bãi, không phụ thuộc tàu chạy xa hay gần. Vì vậy THC tính riêng ở đầu xuất và đầu nhập, xuất hiện hai lần trong một bảng chi phí. Cùng một cỡ container, hai cảng khác nhau đã khác giá.",
    "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
@@ -164,13 +164,114 @@
   {
    "front": "THC phát sinh ở những chặng nào?",
    "back": "Cả cảng đi và cảng đến",
-   "extra": "THC (Terminal Handling Charge) là phí xếp dỡ container tại cảng, tính riêng ở đầu xuất và đầu nhập. Trong một bảng chi phí đúng, THC xuất hiện hai lần: một ở chặng phí cảng đi, một ở chặng đầu nhập.",
+   "extra": "THC tính cho việc nâng hạ container giữa xe và bãi, xảy ra ở cả hai đầu nên xuất hiện hai lần trong một bảng chi phí. Một dòng nằm ở chặng phí cảng đi, một dòng ở chặng đầu nhập, do hai bên thu khác nhau. Bỏ một dòng là báo giá thiếu và lỗ ngay ở khoản cố định.",
    "source": "Bee Academy — slide 17 (PDF tr.17)",
    "section": "P02",
    "tokens": [
     "bốc dỡ container ở cảng đi, cảng đến"
    ],
    "hash": "279f1d68a87a27af9600194ba5620087"
+  },
+  {
+   "front": "Phí phát sinh như DEM, DET hay sửa chứng từ thường đến từ đâu?",
+   "back": "<ul><li>DEM (Demurrage) và DET (Detention)</li><li>Sửa chứng từ, chờ xe</li><li>Nguồn gốc: chậm trễ và sai sót</li></ul>",
+   "extra": "Container lưu bãi quá số ngày miễn phí thì hãng tàu thu DEM theo ngày; kéo container về kho quá hạn trả rỗng thì phát sinh DET. Một lô may mặc xuất Cát Lái trễ closing một ngày có thể mất vài trăm nghìn mỗi container, cộng phí sửa vận đơn nếu phải đổi số seal.",
+   "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "thường đến từ chậm trễ và sai sót"
+   ],
+   "hash": "22a08bab606ac62ae3a5bf2cf020f920"
+  },
+  {
+   "front": "Chi phí chờ xe (neo xe) là gì?",
+   "back": "Tiền đền bù cho nhà xe khi tài xế phải chờ quá thời gian quy định tại kho hoặc bãi cảng",
+   "extra": "Chi phí chờ xe (neo xe) là tiền đền bù cho nhà xe khi tài xế phải chờ quá thời gian quy định tại kho người bán hoặc bãi cảng. Trong giá thuê xe đã có một khoảng chờ miễn phí; vượt mức đó thì tính theo giờ hoặc theo ngày, tùy mức quá giờ. Đây là khoản dễ bị bỏ sót khi báo giá vì chỉ phát sinh khi khâu đóng hàng hoặc hạ bãi bị chậm.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "179cda7bd3d60fe234e6a63e34904d05"
+  },
+  {
+   "front": "Thuê xe đầu kéo chở container gồm những gì?",
+   "back": "Di chuyển từ điểm A đến điểm B, kèm một khoảng thời gian miễn phí ngắn để bốc/dỡ hàng",
+   "extra": "Giá thuê xe đầu kéo chở container gồm hai phần: cước di chuyển từ điểm A đến điểm B, và một khoảng thời gian miễn phí ngắn để bốc hoặc dỡ hàng tại hai đầu. Chờ trong khoảng miễn phí thì không tính thêm tiền; vượt ra ngoài mới phát sinh phí chờ. Vì vậy khi so sánh báo giá giữa các nhà xe, phải so cả mức miễn phí chứ không chỉ so cước/km.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "319485179960bc11cb009d7f1b8888d7"
+  },
+  {
+   "front": "Vì sao nhà xe tính phí chờ xe?",
+   "back": "Tài xế nằm chờ làm nhà xe mất thời gian chạy chuyến khác",
+   "extra": "Nhà xe tính phí chờ vì thời gian tài xế nằm chờ là thời gian chiếc xe đó không chạy được chuyến khác, trong khi chi phí khấu hao, lương tài xế và nhiên liệu vẫn phát sinh. Một xe chờ bốn tiếng tại kho có thể mất trọn một chuyến trong ngày. Vì vậy phí chờ không phải phụ phí tùy ý mà là cách phân bổ lại chi phí cơ hội cho bên gây ra việc chờ.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "a06965a0dbfdff4f9fd117090403dd7e"
+  },
+  {
+   "front": "Thời gian chờ miễn phí tại kho người bán thường là bao lâu?",
+   "back": "Khoảng 2–4 tiếng để kho đóng hàng lên container",
+   "extra": "Thời gian chờ miễn phí tại kho người bán thường khoảng 2-4 tiếng, đủ cho một lần đóng hàng lên container. Mức này do nhà xe và bên thuê thỏa thuận, không có quy định chung. Kho đóng hàng thủ công, nhiều mặt hàng hoặc phải xếp thủ công từng kiện thường vượt mức này, và đó là lý do phần lớn phí chờ phát sinh ngay tại kho người bán chứ không phải tại cảng.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "f145188c71e1b1d53492bdd5fe048b7d"
+  },
+  {
+   "front": "Nguyên nhân xe chờ đóng hàng tại kho người bán?",
+   "back": "Kho chưa sản xuất kịp, thiếu nhân công bốc xếp hoặc mất điện",
+   "extra": "Xe chờ đóng hàng tại kho người bán chủ yếu do ba nguyên nhân: kho chưa sản xuất kịp nên hàng chưa đủ số, thiếu nhân công bốc xếp nên đóng chậm, hoặc mất điện làm máy móc và đèn ngừng hoạt động. Cả ba đều nằm ngoài tầm kiểm soát của tài xế nhưng lại do chủ hàng gây ra, nên phí chờ trong trường hợp này thuộc về chủ hàng, không phải nhà xe chịu.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "bbfeb5ad2f449380f5a5bf7759516d9b"
+  },
+  {
+   "front": "Khi nào xe chưa thể rời kho do chứng từ hải quan?",
+   "back": "Tờ khai chưa truyền xong, hoặc tờ khai luồng đỏ chờ hải quan kiểm hóa thực tế",
+   "extra": "Xe chưa thể rời kho khi tờ khai chưa truyền xong hoặc tờ khai bị phân luồng đỏ và đang chờ hải quan kiểm hóa thực tế tại kho. Trong trường hợp luồng đỏ, xe phải đứng chờ cán bộ hải quan đến kiểm tra, có khi mất cả ngày. Đây là loại chờ khó lường nhất vì phụ thuộc lịch làm việc của cơ quan hải quan chứ không phụ thuộc tốc độ đóng hàng.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "c0c8a446432c0d56b6ef006e5fdf4f6a"
+  },
+  {
+   "front": "Nguyên nhân xe chờ hạ bãi tại cảng?",
+   "back": "Chưa mở sổ tàu, cảng ùn tắc cục bộ hoặc phần mềm cảng lỗi",
+   "extra": "Xe chờ hạ bãi tại cảng vì ba lý do thường gặp: cảng chưa mở sổ tàu nên chưa nhận container cho chuyến đó, ùn tắc cục bộ làm hàng xe xếp dài trước cổng, hoặc phần mềm quản lý cảng lỗi khiến không cấp được số vào bãi. Cả ba đều ngoài tầm kiểm soát của chủ hàng, nhưng phí chờ vẫn tính cho chủ hàng vì họ là bên thuê xe.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "ef26c25190eef452de9238aa14f3bb03"
+  },
+  {
+   "front": "Xe xếp hàng ngoài cổng cảng qua đêm thì phí chờ tính thế nào?",
+   "back": "Tính theo ngày (neo xe theo ngày)",
+   "extra": "Khi xe phải xếp hàng ngoài cổng cảng qua đêm, phí chờ được tính theo ngày chứ không theo giờ, vì tài xế mất trọn cả chuyến làm việc hôm sau. Mức phí theo ngày thường cao hơn nhiều lần so với cộng dồn phí theo giờ, do bao gồm cả chi phí cơ hội của một ngày xe không chạy. Đây là kịch bản đắt nhất trong các loại chờ và hay xảy ra vào cao điểm trước Tết.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "c4d70130ca639c3d3a7ff201b592fe92"
+  },
+  {
+   "front": "Phí chờ xe khác DET ở điểm nào?",
+   "back": "Phí chờ xe trả cho nhà xe đền bù thời gian tài xế chờ; DET trả cho hãng tàu khi giữ vỏ quá hạn ngoài cảng",
+   "extra": "Phí chờ xe và DET khác nhau ở người nhận tiền và lý do: phí chờ trả cho nhà xe để đền bù thời gian tài xế phải đứng chờ, còn DET trả cho hãng tàu vì giữ vỏ container quá hạn miễn phí ngoài cảng. Hai khoản có thể phát sinh cùng lúc trên một lô — xe chờ ở kho làm trễ hạ bãi, kéo theo vỏ bị giữ quá hạn và phát sinh DET. Vì vậy chậm ở khâu đóng hàng có thể gây phí ở hai nơi.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "e7a99f116846f2fd595b00cda034bdff"
+  },
+  {
+   "front": "Phí chờ xe bắt đầu tính khi nào?",
+   "back": "Khi thời gian chờ vượt quá mức miễn phí",
+   "extra": "Phí chờ xe bắt đầu tính từ thời điểm thời gian chờ vượt quá mức miễn phí đã thỏa thuận trong hợp đồng thuê xe, thường là 2-4 tiếng. Trước mốc đó không tính tiền dù xe đã đứng chờ. Mốc bắt đầu được ghi nhận theo giờ xe đến và giờ rời kho hoặc bãi, nên tranh chấp thường xoay quanh việc xác nhận đúng hai mốc này trên phiếu giao nhận.",
+   "source": "Bee Academy P02 — Chi phí chờ xe (neo xe) đầu xuất",
+   "section": "P02",
+   "tokens": [],
+   "hash": "52d1e5c077bd2a5404d38550e2ac5734"
   }
  ]
 }

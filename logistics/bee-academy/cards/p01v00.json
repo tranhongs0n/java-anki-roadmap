@@ -54,7 +54,7 @@
   },
   {
    "front": "Phiếu nhận diện phương án vận tải gồm những cột nào?",
-   "back": "Phương thức · Container/xe · Hạ tầng · Thông tin còn thiếu · Người xác minh · Chuyển chuyên gia",
+   "back": "<ul><li>Phương thức</li><li>Container/xe</li><li>Hạ tầng</li><li>Thông tin còn thiếu</li><li>Người xác minh</li><li>Chuyển chuyên gia</li></ul>",
    "extra": "Sáu cột này là sản phẩm chính của P01 và được dùng lại ở module Sales, Cus, Docs và Trucking. Cột cuối tách riêng để một lô hàng lạnh, quá khổ hay nghi nguy hiểm không bị chốt như hàng thường.",
    "source": "Bee Academy P01 — Tài liệu học viên tr.5",
    "section": "P01",

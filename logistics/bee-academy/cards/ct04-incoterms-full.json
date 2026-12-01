@@ -14,7 +14,8 @@
    "section": "P02",
    "tokens": [
     "Cus: booking đúng bên trả cước, đúng điều kiện"
-   ]
+   ],
+   "hash": "3de4411dd67f3f0ac9bf7e7c33f83adc"
   },
   {
    "front": "Docs đối chiếu gì trước khi phát hành vận đơn?",
@@ -24,7 +25,8 @@
    "section": "P02",
    "tokens": [
     "Docs: đối chiếu 5 thông tin, đúng Prepaid/Collect"
-   ]
+   ],
+   "hash": "e41feb6be2e505e221e4a13e3f22af70"
   },
   {
    "front": "Bỏ sót sai lệch về người nhận, số kiện, cước hoặc số container có được không?",
@@ -34,7 +36,19 @@
    "section": "P02",
    "tokens": [
     "Không phát hiện lỗi người nhận, số kiện, cước, số cont"
-   ]
+   ],
+   "hash": "9b774e1a3c5f4eff542efdaec63d499e"
+  },
+  {
+   "front": "Nhân viên được tự tư vấn thuế, mã HS hoặc C/O cho khách không?",
+   "back": "Không — chuyển cho bộ phận hải quan",
+   "extra": "Thuế, mã HS và C/O (Certificate of Origin) là nội dung chuyên môn của HQ. Tự trả lời dễ gây sai khai báo và trách nhiệm cho công ty.",
+   "source": "Bee Academy — slide 27 (PDF tr.27)",
+   "section": "P02",
+   "tokens": [
+    "Trả lời khách thay bộ phận hải quan"
+   ],
+   "hash": "529728a48fbed184e58f1e2d21f58ea0"
   }
  ]
 }

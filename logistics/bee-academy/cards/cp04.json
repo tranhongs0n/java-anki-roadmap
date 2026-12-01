@@ -83,6 +83,28 @@
     "bảo hiểm"
    ],
    "hash": "e05a14cf78bcf11065097ead9bee987c"
+  },
+  {
+   "front": "Sales phải hỏi thông tin gì trước khi báo giá một lô xuất?",
+   "back": "Incoterms",
+   "extra": "Sales cần biết điều kiện, địa điểm và phiên bản để lập bảng chi phí đúng phạm vi Bee làm, đồng thời biết ai chọn forwarder.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Sales: hỏi Incoterms trước khi báo giá"
+   ],
+   "hash": "350bd1d2f68313bebccfd2639bca313e"
+  },
+  {
+   "front": "Trucking cần biết điều gì từ bảng phân chia chi phí?",
+   "back": "Chặng xe do bên nào trả",
+   "extra": "Dù xe ra cảng hay xe giao kho, Trucking cần biết bên trả để điều xe và lập chứng từ phù hợp, tránh thu nhầm cước.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Trucking: biết chặng xe do bên nào trả"
+   ],
+   "hash": "dc770cd1b56c42638def335a38bb071e"
   }
  ]
 }

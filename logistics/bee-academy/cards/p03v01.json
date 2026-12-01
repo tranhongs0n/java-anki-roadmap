@@ -72,7 +72,7 @@
   },
   {
    "front": "Đại lý đầu nhập ở nước người mua làm những việc gì?",
-   "back": "Thông báo hàng đến · thu phí đầu nhập · giao hàng cho người nhận",
+   "back": "<ul><li>Thông báo hàng đến</li><li>Thu phí đầu nhập</li><li>Giao hàng cho người nhận</li></ul>",
    "extra": "Đại lý nước người mua là bên thay Bee ở đầu kia: nhận pre-alert, thông báo hàng đến cho người nhận, thu các khoản phí đầu nhập và giao hàng. Đại lý không tự biết lô hàng đang đến, nên mọi thứ họ làm đều bắt đầu từ pre-alert của Bee.",
    "source": "Bee Academy P03 — slide 7 (PDF tr.7)",
    "section": "P03",

@@ -18,7 +18,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ORDER = os.path.join(HERE, "p03-order.json")
 ROOT = "Logistics::Bee Academy::P03 Vận hành lô xuất"
 LEAVES = {"00": "00 Tổng quan", "01": "01 Mô hình & Bee", "02": "02 Bộ phận & bàn giao",
-          "03": "03 Lô xuất FCL 8 bước", "04": "04 Phối hợp & sự cố"}
+          "03": "03 Lô xuất FCL 8 bước", "04": "04 Phối hợp & sự cố",
+          "05": "05 Lấy rỗng nội địa đầu xuất"}
 URL = "http://127.0.0.1:8765"
 
 
@@ -69,7 +70,7 @@ def apply():
         assert len(fronts) == len(byk), "order lists %d, deck has %d (%s)" % (len(fronts), len(byk), leaf)
         seq = [str(byk[key(f)]["cardId"]) for f in fronts]
         res = rpc("scheduling.repositionNewCards", cardIds=seq, startingFrom=pos,
-                  stepSize=1, randomize=False, shiftExisting=True)
+                  stepSize=1, randomize=False, shiftExisting=False)
         print("%-26s %2d at %d..%d  %s" % (LEAVES[leaf], len(seq), pos, pos + len(seq) - 1,
                                            res.get("result") or res.get("error", {}).get("message")))
         pos += len(seq)

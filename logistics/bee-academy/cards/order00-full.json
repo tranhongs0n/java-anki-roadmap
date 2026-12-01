@@ -15,7 +15,8 @@
    "section": "P02",
    "tokens": [
     "Bảng phân chia chi phí theo Incoterms"
-   ]
+   ],
+   "hash": "b86dffdbd5fa15c7b437ce9548d19d97"
   },
   {
    "front": "Để tìm sai lệch và ghi hậu quả trong bộ chứng từ, Bee dùng sản phẩm nào?",
@@ -25,7 +26,8 @@
    "section": "P02",
    "tokens": [
     "Phiếu đối chiếu chứng từ"
-   ]
+   ],
+   "hash": "ae62b909c10be601965322853f241a86"
   },
   {
    "front": "Incoterms xác định rủi ro chuyển sang người mua ở điểm nào?",
@@ -35,7 +37,8 @@
    "section": "P02",
    "tokens": [
     "Rủi ro chuyển sang người mua ở điểm nào"
-   ]
+   ],
+   "hash": "9dd1f7d587bbc9abdd80dcd5d0170103"
   },
   {
    "front": "Incoterms có quy định ai trả chi phí từng chặng không?",
@@ -45,7 +48,8 @@
    "section": "P02",
    "tokens": [
     "Ai trả chi phí chặng nào"
-   ]
+   ],
+   "hash": "528f5431f2e7deb7c673678c97080a6b"
   },
   {
    "front": "Incoterms có quy định ai làm thủ tục xuất khẩu, nhập khẩu không?",
@@ -55,7 +59,8 @@
    "section": "P02",
    "tokens": [
     "Ai làm thủ tục xuất khẩu, nhập khẩu"
-   ]
+   ],
+   "hash": "bb0711521763dabb0ff3507c71d6d2a8"
   },
   {
    "front": "Incoterms có quy định giá bán và phương thức thanh toán không?",
@@ -65,7 +70,8 @@
    "section": "P02",
    "tokens": [
     "Giá bán, phương thức thanh toán"
-   ]
+   ],
+   "hash": "f5c1d73d5329ae10a61faed527ae2edf"
   },
   {
    "front": "Incoterms có quy định luật áp dụng và xử lý vi phạm hợp đồng không?",
@@ -75,7 +81,8 @@
    "section": "P02",
    "tokens": [
     "Xử lý vi phạm, luật áp dụng"
-   ]
+   ],
+   "hash": "ba7dcde2e4f5a908665769a236cc2e4e"
   },
   {
    "front": "Incoterms có quy định bắt buộc chọn hãng tàu hoặc forwarder nào không?",
@@ -85,7 +92,8 @@
    "section": "P02",
    "tokens": [
     "Chọn hãng tàu, forwarder nào"
-   ]
+   ],
+   "hash": "18030b860bcfdca45296a79dfddd5627"
   },
   {
    "front": "Ai ban hành bộ quy tắc Incoterms?",
@@ -95,7 +103,8 @@
    "section": "P02",
    "tokens": [
     "Incoterms do ICC ban hành"
-   ]
+   ],
+   "hash": "5f0d8f82d28cfc28c5109a2d379616bd"
   },
   {
    "front": "Phiên bản Incoterms nên ghi trong hợp đồng hiện nay là gì?",
@@ -105,7 +114,8 @@
    "section": "P02",
    "tokens": [
     "Incoterms® 2020"
-   ]
+   ],
+   "hash": "c6d368da39b9e975da6ffbf419291252"
   },
   {
    "front": "Incoterms nào dùng được cho mọi phương thức vận tải?",
@@ -115,7 +125,28 @@
    "section": "P02",
    "tokens": [
     "Chỉ đường biển, thủy nội địa: FAS, FOB, CFR, CIF"
-   ]
+   ],
+   "hash": "b927e61e8e2f47a6d10a815e381f35dc"
+  },
+  {
+   "front": "Incoterms ảnh hưởng thế nào đến trị giá khai báo?",
+   "back": "Incoterms là một căn cứ xác định trị giá khai báo",
+   "extra": "HQ cần đọc điều kiện và địa điểm trong hợp đồng. Câu hỏi về thuế, mã HS và C/O phải chuyển đúng bộ phận hải quan, không tự trả lời.",
+   "source": "Bee Academy — slide 26 (PDF tr.26)",
+   "section": "P02",
+   "tokens": [
+    "Incoterms ảnh hưởng trị giá khai báo"
+   ],
+   "hash": "0014a78b306883cb9d2cbec9858a2943"
+  },
+  {
+   "front": "Việc Incoterms 2020 ra đời có thay thế Incoterms 2010 hay các bản trước đó không?",
+   "back": "Không — việc <b>Incoterms 2020</b> ra đời không có nghĩa là thay thế Incoterms 2010 hay các phiên bản Incoterms trước đó, nên doanh nghiệp nên lựa chọn điều kiện phù hợp với hợp đồng mua bán.",
+   "extra": "Các bản Incoterms là bộ quy tắc mẫu để các bên dẫn chiếu, không phải luật tự động thay thế bản cũ, nên hợp đồng ghi bản nào thì bản đó áp dụng. Vì vậy doanh nghiệp phải ghi rõ năm bản. Một hợp đồng ký năm 2023 vẫn có thể viện dẫn Incoterms 2010 nếu hai bên thỏa thuận như vậy.",
+   "source": "Ch.9 §9.4.3 · tr.179-183",
+   "section": "9.4.3",
+   "tokens": [],
+   "hash": "1b7ea00af1fc9ec820f846a2d838409c"
   }
  ]
 }

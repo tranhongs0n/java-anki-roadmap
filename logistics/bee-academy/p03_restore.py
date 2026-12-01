@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "p03-deck-state.json")
 ROOT = "Logistics::Bee Academy::P03 Vận hành lô xuất"
 LEAVES = ["00 Tổng quan", "01 Mô hình & Bee", "02 Bộ phận & bàn giao",
-          "03 Lô xuất FCL 8 bước", "04 Phối hợp & sự cố"]
+          "03 Lô xuất FCL 8 bước", "04 Phối hợp & sự cố", "05 Lấy rỗng nội địa đầu xuất"]
 
 
 def anki(a, p=None):

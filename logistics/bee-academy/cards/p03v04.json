@@ -45,7 +45,7 @@
   },
   {
    "front": "Khi báo sự cố nội bộ, bốn ý phải có là gì?",
-   "back": "Chuyện gì · Ảnh hưởng · Đã làm gì · Cần gì",
+   "back": "<ul><li>Chuyện gì</li><li>Ảnh hưởng</li><li>Đã làm gì</li><li>Cần gì</li></ul>",
    "extra": "Bốn ý này giúp người nhận quyết được ngay mà không phải hỏi lại: sự việc gì, ảnh hưởng tới mốc nào, mình đã xử lý đến đâu, và đang cần ai làm gì. Tin chỉ có \"có sự cố\" buộc người nhận quay lại hỏi ba lần.",
    "source": "Bee Academy P03 — slide 18 (PDF tr.18)",
    "section": "P03",

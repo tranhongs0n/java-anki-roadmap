@@ -18,7 +18,7 @@
   },
   {
    "front": "Sơ đồ bàn giao của một vị trí trả lời những câu hỏi nào?",
-   "back": "Bước mình làm · Nhận gì từ ai · Giao gì cho ai · Mốc nào",
+   "back": "<ul><li>Bước mình làm</li><li>Nhận gì từ ai</li><li>Giao gì cho ai</li><li>Mốc nào</li></ul>",
    "extra": "Sơ đồ là một dòng cho mỗi bước: việc mình làm, đầu vào nhận từ bộ phận nào, đầu ra giao cho ai, và mốc thời gian. Ví dụ dòng của Docs: làm nháp vận đơn, nhận SI và số cont/seal từ khách và Cus, giao nháp vận đơn cho khách, mốc trước giờ cắt SI.",
    "source": "Bee Academy P03 — slide 3 (PDF tr.3)",
    "section": "P03",

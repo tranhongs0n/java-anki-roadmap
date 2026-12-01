@@ -9,7 +9,7 @@
  "cards": [
   {
    "front": "Bảng phân chia chi phí ghi những cột nào cho mỗi khoản phí?",
-   "back": "Khoản phí · Chặng · Ai trả · Bee có làm không",
+   "back": "<ul><li>Khoản phí</li><li>Chặng</li><li>Ai trả</li><li>Bee có làm không</li></ul>",
    "extra": "Cột chặng cho biết phí phát sinh ở đâu trong năm chặng; cột ai trả lấy từ điều kiện Incoterms; cột Bee có làm không quyết định Bee báo giá khoản nào. Hai cột sau không trùng nhau: một khoản do người mua trả mà Bee vẫn có thể làm và thu hộ.",
    "source": "Bee Academy — slide 3 (PDF tr.3)",
    "section": "P02",
@@ -57,7 +57,7 @@
   },
   {
    "front": "Tên và mức phí của một lô xuất thay đổi theo ba yếu tố nào?",
-   "back": "Hãng tàu · Cảng · Tuyến",
+   "back": "<ul><li>Hãng tàu</li><li>Cảng</li><li>Tuyến</li></ul>",
    "extra": "Vì ba yếu tố này thay đổi, người mới học nhóm phí và chặng phát sinh chứ không học thuộc con số. Cùng một khoản THC ở hai cảng khác nhau đã khác giá, nên bảng chi phí luôn lấy báo giá tại thời điểm chào khách.",
    "source": "Bee Academy — slide 16 (PDF tr.16)",
    "section": "P02",

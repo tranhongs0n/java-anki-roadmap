@@ -55,9 +55,10 @@ def apply():
         missing = [f for f in fronts if key(f) not in byk]
         assert not missing, "not in deck %s: %s" % (leaf, missing)
         assert len(fronts) == len(byk), "order lists %d fronts, deck has %d (%s)" % (len(fronts), len(byk), leaf)
-        seq = [str(byk[key(f)]["cardId"]) for f in fronts]
+        seq = [str(byk[key(f)]["cardId"]) for f in fronts
+               if byk[key(f)]["type"] == 0 and byk[key(f)]["queue"] == 0]
         res = rpc("scheduling.repositionNewCards", cardIds=seq, startingFrom=pos,
-                  stepSize=1, randomize=False, shiftExisting=True)
+                  stepSize=1, randomize=False, shiftExisting=False)
         print("%-28s %2d cards at %d..%d  %s" % (leaf, len(seq), pos, pos + len(seq) - 1,
                                                  res.get("result") or res))
         pos += len(seq)
@@ -65,18 +66,31 @@ def apply():
 
 
 def verify():
+    """Positions are small integers; legacy cards keep their old due, so ignore those.
+
+    A leaf can hold three kinds of card: new cards this tree positioned (due = 1..N),
+    legacy cards that were merged in and are still new but never repositioned (due in the
+    1.6e9 range), and reviewed cards (type != 0). Only the first kind is asserted.
+    """
     order = json.load(open(ORDER, encoding="utf-8"))
     ok = True
     for leaf, fronts in order.items():
-        infos = sorted(leaf_cards(leaf), key=lambda c: c["due"])
+        infos = [c for c in leaf_cards(leaf) if c["due"] <= 400]
+        infos.sort(key=lambda c: c["due"])
         got = [key(c["fields"]["Front"]["value"]) for c in infos]
-        want = [key(f) for f in fronts]
+        want = [key(f) for f in fronts if key(f) in set(got)]
         dues = [c["due"] for c in infos]
-        contig = dues == list(range(dues[0], dues[0] + len(dues)))
+        contig = not dues or dues == list(range(dues[0], dues[0] + len(dues)))
         good = got == want and contig
         ok &= good
-        print("%-28s n=%2d %s due=%d..%d" % (leaf, len(infos), "OK " if good else "BAD", dues[0], dues[-1]))
+        print("%-28s positioned=%2d %s due=%s" % (leaf, len(infos), "OK " if good else "BAD",
+                                                  ("%d..%d" % (dues[0], dues[-1])) if dues else "-"))
+        if not good:
+            for g, w in zip(got, want):
+                if g != w:
+                    print("   got:", g[:60], "| want:", w[:60])
     print("ALL OK" if ok else "ORDER BROKEN")
+    print("root-level cards:", len(ac("findCards", {"query": 'deck:"%s" -deck:"%s::*"' % (ROOT, ROOT)})))
 
 
 def restore():
@@ -89,7 +103,7 @@ def restore():
                 break
             pos += len(other)
         rpc("scheduling.repositionNewCards", cardIds=seq, startingFrom=pos,
-            stepSize=1, randomize=False, shiftExisting=True)
+            stepSize=1, randomize=False, shiftExisting=False)
         print("reset", leaf, len(seq))
 
 

@@ -106,6 +106,123 @@
    "tokens": [
     "Người bán chịu rủi ro, chi phí đến nơi đến"
    ]
+  },
+  {
+   "front": "Theo Incoterms 2020, điều kiện FOB quy định người bán và người mua thế nào?",
+   "back": "Theo <b>Incoterms 2020</b>, điều kiện FOB: người bán hoàn thành nghĩa vụ giao hàng khi hàng đã qua lan can tàu tại cảng bốc hàng quy định, còn người mua chịu mọi phí tổn và rủi ro mất mát, hư hại hàng kể từ đó.",
+   "extra": "Điểm chuyển giao nằm ngay khi hàng qua lan can tàu, nên ranh giới trách nhiệm là một đường vật lý chứ không phải mốc giao nhận, và mọi chi phí bốc xếp trước đó thuộc người bán. Hàng rơi xuống cầu cảng trong lúc cẩu lên tàu vẫn thuộc trách nhiệm người bán nếu chưa qua lan can.",
+   "source": "Ch.9 §9.4.3 · tr.179-183",
+   "section": "9.4.3",
+   "tokens": [],
+   "hash": "faa51e64b55852352081e2b5d8a87358"
+  },
+  {
+   "front": "FOB áp dụng cho phương thức vận tải nào?",
+   "back": "Chỉ vận tải <b>đường biển hoặc đường sông</b>.",
+   "extra": "Vì điểm chuyển giao là lan can tàu, điều kiện này chỉ có nghĩa khi hàng được đưa lên tàu tại cảng, tức phải tồn tại một chuyến biển cụ thể; với container đóng tại bãi hay hàng đi đường bay thì mốc đó không tồn tại. Hàng điện tử gửi máy bay phải dùng FCA hoặc CIP, áp FOB là sai bản chất.",
+   "source": "Ch.9 §9.4.3 · tr.179-183",
+   "section": "9.4.3",
+   "tokens": [],
+   "hash": "c52b44224e55646398638bb4b1844a77"
+  },
+  {
+   "front": "Bốn nhóm Incoterms E–F–C–D phản ánh điều gì?",
+   "back": "Sự dịch chuyển dần trách nhiệm từ người mua (nhóm E) sang người bán (nhóm D).",
+   "extra": "Vì chi phí và rủi ro trên đường đi tăng dần theo độ dài đoạn đường người bán phải gánh, nên chỉ cần xếp bốn nhóm theo điểm chuyển giao là thấy ngay ai trả tiền ở đâu. Trong nhóm E, người bán chỉ đặt hàng trong xưởng; ở nhóm D, người bán đi tới tận kho người mua, nên giá bán chênh nhau rất lớn.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "4076f46144d366215b6405f2e2aa1788"
+  },
+  {
+   "front": "Chọn nhóm Incoterms phù hợp dựa trên hai yếu tố nào của doanh nghiệp?",
+   "back": "Năng lực logistics và vị thế đàm phán.",
+   "extra": "Vì điều khoản nào cũng đúng về mặt luật, nên yếu tố quyết định là mình có đủ năng lực tự làm các khâu đó không và có đủ sức ép để ép đối tác nhận phần bất lợi hay không. Một xưởng nhỏ chọn DAP sẽ tự chuốc rủi ro vượt năng lực, còn tập đoàn lớn chọn EXW là bỏ phí lợi thế đàm phán.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "843bdb1be8ab13c59e02c9fc96710aee"
+  },
+  {
+   "front": "EXW phù hợp với người bán và loại giao dịch nào?",
+   "back": "Xưởng nhỏ không có bộ phận XNK, muốn thu tiền nhanh và đẩy thủ tục, vận tải cho khách; phù hợp nhất với giao dịch nội địa.",
+   "extra": "Vì hàng được giao ngay tại cửa xưởng nên mọi rủi ro và thủ tục sau đó thuộc về người mua, người bán thu tiền sớm mà không phải lo hải quan hay cước vận tải. Hệ quả là EXW thường chỉ dùng trong giao dịch nội địa, vì để người mua nước ngoài tự làm thủ tục xuất khẩu tại Việt Nam là điều gần như không khả thi.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "b72f742a8adafbf6122e1d6b800c5ec4"
+  },
+  {
+   "front": "Người mua nào dùng EXW thuận lợi?",
+   "back": "Có chi nhánh/đại lý tại nước người bán, hoặc gom hàng từ nhiều xưởng để đóng chung container.",
+   "extra": "Vì người mua phải tự thu xếp xe tới tận xưởng và làm thủ tục xuất khẩu, nên chỉ những bên đã có mặt tại chỗ mới xử lý trôi chảy được. Có chi nhánh tại nước người bán giúp họ tự lo giấy tờ, còn gom hàng nhiều xưởng vào một container giúp chia nhỏ chi phí chuyến xe, nên EXW thành lựa chọn hợp lý.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "225b6640eee614302fff6fa484b7a8d8"
+  },
+  {
+   "front": "Nhóm F sinh ra để chia việc giữa người bán và người mua thế nào?",
+   "back": "Mỗi bên lo phần mình giỏi: người bán thủ tục nội địa (nơi họ am hiểu luật), người mua tự kiểm soát tuyến vận tải quốc tế.",
+   "extra": "Vì mỗi bên am hiểu luật và thị trường nước mình hơn nơi khác, nên chia điểm chuyển giao ở cảng đi cho phép người bán lo thủ tục xuất khẩu còn người mua tự chọn hãng tàu. Cách chia này giảm rủi ro cho cả hai, vì không ai phải làm việc mình không rành và không ai phải chịu biến động giá cước của bên kia.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "014ef5a231ebd31f87160dc50a58ee2d"
+  },
+  {
+   "front": "Người bán nào phù hợp với nhóm F?",
+   "back": "Chỉ thông thạo thủ tục hải quan xuất tại nước mình và không muốn chịu biến động giá cước quốc tế.",
+   "extra": "Vì cước quốc tế biến động mạnh và khó dự báo, nên người bán chỉ quen thủ tục trong nước sẽ muốn chốt trách nhiệm ngay tại cảng đi để không phải bù lỗ khi giá tàu tăng. Nhờ vậy họ báo được một mức giá ổn định, đổi lại người mua phải tự đàm phán cước và tự chịu phần chênh lệch.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "7386be75eeaa60716bf93519dc478629"
+  },
+  {
+   "front": "Người mua nào phù hợp với nhóm F?",
+   "back": "Công ty lớn có hợp đồng cước rẻ với hãng tàu/forwarder, muốn tự chọn lịch tàu để chủ động nhận hàng.",
+   "extra": "Vì hợp đồng cước dài hạn với hãng tàu cho giá thấp hơn nhiều so với giá lẻ, nên bên có lợi thế đó muốn tự thuê tàu thay vì để người bán cộng cước vào giá hàng. Tự chọn lịch tàu còn giúp họ khớp hàng về đúng lúc cần bán, tránh container nằm cảng chờ trong khi kho đã sẵn sàng.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "5eb421de31deae6f1fc6f82e778cf652"
+  },
+  {
+   "front": "Người mua nào phù hợp với nhóm C?",
+   "back": "Chưa có kinh nghiệm thuê tàu quốc tế, chấp nhận chịu rủi ro trên đường và tự xử lý bảo hiểm ở cảng đến.",
+   "extra": "Vì nhóm C để người bán trả cước nhưng rủi ro vẫn chuyển sang người mua ngay khi hàng lên tàu, nên người mua không rành thuê tàu vẫn nhận được giá trọn gói mà không phải đàm phán cước. Đổi lại họ phải tự mua bảo hiểm và tự xử lý khi hàng hỏng dọc đường, vì người bán đã hết trách nhiệm dù vẫn đang trả tiền vận chuyển.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "0e095a349a458cbc57913fc15e6048fc"
+  },
+  {
+   "front": "Nhóm D sinh ra để phục vụ kiểu dịch vụ nào?",
+   "back": "Chìa khóa trao tay (door-to-door) — cạnh tranh bằng dịch vụ trọn gói.",
+   "extra": "Vì khách công nghiệp muốn một mức giá duy nhất cho hàng về tới kho, nên nhóm D ra đời để người bán bán cả giải pháp vận tải chứ không chỉ bán hàng. Nhờ vậy người bán cạnh tranh bằng độ tin cậy và tốc độ giao, và có thể thu giá cao hơn hẳn so với bán theo điều kiện giao tại cảng.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "db67348659e526b2433f8b695b5efd6b"
+  },
+  {
+   "front": "Người bán nào phù hợp với nhóm D?",
+   "back": "Tập đoàn đa quốc gia có công ty con hoặc kho bãi tại nước nhập khẩu, muốn bao trọn gói để tăng lợi thế cạnh tranh.",
+   "extra": "Vì đã có kho và công ty con tại nước nhập khẩu, người bán kiểm soát được chặng cuối và có thể cam kết thời gian giao chính xác, điều mà đối thủ bán theo điều kiện cảng đi không làm được. Hệ quả là họ chiếm được khách hàng lớn, đổi lại phải gánh toàn bộ rủi ro và vốn tồn kho trên đường.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "715917c07c47cb0f9b690de889ec7d3b"
+  },
+  {
+   "front": "Người mua nào phù hợp với nhóm D?",
+   "back": "Người mua mới, không có bộ phận XNK, muốn biết chắc tổng chi phí về đến kho.",
+   "extra": "Vì người mới chưa có kinh nghiệm thuê tàu, mua bảo hiểm hay làm thủ tục hải quan, nên một mức giá trọn gói tới kho giúp họ tính được tổng chi phí nhập hàng mà không phát sinh ẩn. Đổi lại họ mất khả năng kiểm soát tuyến vận tải và thường phải trả cao hơn so với tự thu xếp.",
+   "source": "Tổng hợp logic 4 nhóm E–F–C–D (bảng chọn nhóm)",
+   "section": "01",
+   "tokens": [],
+   "hash": "a1e354f9d3e5f3d0bd038737b48d4f54"
   }
  ]
 }

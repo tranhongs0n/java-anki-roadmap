@@ -47,7 +47,7 @@ def main():
     fixed=0
     for d in anki("deckNames")["result"]:
         if not d.startswith("Logistics"): continue
-        if d.startswith(("Logistics::Incoterms", "Logistics::Chứng từ", "Logistics::Bee Academy::Incoterms", "Logistics::Bee Academy::Chứng từ", "Logistics::Bee Academy::Chi phí theo chặng", "Logistics::Bee Academy::P03 Vận hành lô xuất", "Logistics::Bee Academy::P01 Nền tảng lô hàng")): continue  # sequential study presets
+        if d.startswith(("Logistics::Incoterms", "Logistics::Chứng từ", "Logistics::Bee Academy::Incoterms", "Logistics::Bee Academy::Chứng từ", "Logistics::Bee Academy::Chi phí theo chặng", "Logistics::Bee Academy::P03 Vận hành lô xuất", "Logistics::Bee Academy::P01 Nền tảng lô hàng", "Logistics::Bee Academy::QT FCL", "Logistics::Bee Academy::QT LCL", "Logistics::Bee Academy::QT Air", "Logistics::Bee Academy::QT Đường bộ")): continue  # sequential study presets
         if anki("getDeckConfig",{"deck":d})["result"]["id"]!=cfg:
             anki("setDeckConfigId",{"decks":[d],"configId":cfg}); fixed+=1
     print("config fixed:",fixed,"| totals:",totals)

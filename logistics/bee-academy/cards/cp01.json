@@ -174,6 +174,258 @@
     "thc, phí lệnh giao hàng (d/o), thủ tục, thuế"
    ],
    "hash": "8e7abbc00d1fa10d4ea462ab91a89e21"
+  },
+  {
+   "front": "Phí hải quan xuất khẩu gồm mấy nhóm khoản khác nhau?",
+   "back": "2 nhóm: lệ phí nộp Nhà nước và phí dịch vụ trả cho bên làm thủ tục",
+   "extra": "Phí hải quan xuất khẩu chia thành hai nhóm bản chất khác nhau: lệ phí nộp vào ngân sách Nhà nước theo mức do pháp luật quy định, và phí dịch vụ trả cho bên làm thủ tục theo giá thỏa thuận. Nhóm thứ nhất không thương lượng được và có hóa đơn thuế, nhóm thứ hai là giá thị trường và thay đổi theo độ phức tạp của lô. Trộn hai nhóm này khi báo giá khiến khách hiểu sai phần nào là cố định.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "03a16e59b8d4812ac57f14845b6bcf70"
+  },
+  {
+   "front": "Phí dịch vụ khai hải quan là tiền gì?",
+   "back": "Tiền công làm thủ tục: truyền tờ khai và đối chiếu hồ sơ với chi cục hải quan",
+   "extra": "Phí dịch vụ khai hải quan là tiền công cho hai việc: truyền tờ khai lên hệ thống VNACCS/ECUS, và đối chiếu hồ sơ với chi cục hải quan cho đến khi tờ khai được thông quan. Nó không bao gồm lệ phí Nhà nước, phí kiểm hóa hay thuế. Vì là công lao động và chịu trách nhiệm hồ sơ, mức phí thường cao hơn nhiều so với lệ phí 20.000 đồng nộp ngân sách.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "eba79f5fa9032d060432e580c8ebe33c"
+  },
+  {
+   "front": "Phí dịch vụ khai hải quan trả cho ai?",
+   "back": "Công ty logistics, forwarder hoặc đại lý hải quan",
+   "extra": "Phí dịch vụ khai hải quan trả cho công ty logistics, forwarder hoặc đại lý hải quan — bên đứng ra làm thủ tục thay chủ hàng. Đây là khoản thù lao dịch vụ, không phải tiền nộp Nhà nước, nên có thể thương lượng và thay đổi theo nhà cung cấp. Chủ hàng vẫn là người chịu trách nhiệm pháp lý về tính đúng đắn của tờ khai dù đã thuê bên khác khai hộ.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "2f62f3196f8b5ecb1cd859764b62eda0"
+  },
+  {
+   "front": "Mức phí dịch vụ khai hải quan thường là bao nhiêu?",
+   "back": "Khoảng 500.000–1.500.000 VNĐ/lô, tùy số mặt hàng và độ khó (báo giá thị trường, không phải quy định)",
+   "extra": "Mức phí dịch vụ khai hải quan thường khoảng 500.000-1.500.000 đồng một lô, tùy số mặt hàng và độ khó của hồ sơ. Đây là mức giá thị trường, không phải quy định của Nhà nước, nên mỗi forwarder báo một mức khác nhau. Lô nhiều mặt hàng, cần giấy phép hoặc kiểm tra chuyên ngành thường nằm ở mức cao của khoảng này, vì số dòng khai và hồ sơ phải chuẩn bị nhiều hơn.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "ef6032bf7f13dc561a20ab8683fbf43c"
+  },
+  {
+   "front": "Lệ phí hải quan xuất khẩu là bao nhiêu?",
+   "back": "20.000 VNĐ/tờ khai, theo Thông tư 14/2021/TT-BTC",
+   "extra": "Lệ phí hải quan xuất khẩu là 20.000 đồng một tờ khai, theo Thông tư 14/2021/TT-BTC. Mức này áp dụng thống nhất cho mọi tờ khai, không phân biệt giá trị lô hàng hay số lượng mặt hàng. Vì là khoản cố định rất nhỏ so với tổng chi phí lô, nó ít ảnh hưởng tới giá thành, nhưng vẫn phải có trong bảng chi phí để đối chiếu chứng từ khi quyết toán.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "0a8a4e455d26dede1f304f7cd43f3a92"
+  },
+  {
+   "front": "Lệ phí hải quan xuất khẩu nộp cho ai?",
+   "back": "Kho bạc Nhà nước, thông qua chi cục hải quan",
+   "extra": "Lệ phí hải quan xuất khẩu nộp vào Kho bạc Nhà nước, thông qua chi cục hải quan nơi đăng ký tờ khai. Bên khai hộ thường nộp thay và thu lại của chủ hàng, kèm biên lai. Đây là khoản thuộc ngân sách, không phải doanh thu của forwarder, nên không được tính vào phí dịch vụ và phải xuất trình chứng từ nộp khi đối chiếu chi phí lô hàng.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "f52eb61547d6c51fc43b104b4aae5a64"
+  },
+  {
+   "front": "Lệ phí hải quan có áp dụng cho mọi tờ khai không?",
+   "back": "Có, bắt buộc với mọi tờ khai đăng ký làm thủ tục",
+   "extra": "Lệ phí hải quan áp dụng bắt buộc với mọi tờ khai đăng ký làm thủ tục, không có trường hợp miễn trừ. Kể cả lô hàng không chịu thuế xuất khẩu, tờ khai vẫn phải nộp 20.000 đồng lệ phí. Điều này khác với thuế xuất khẩu — thuế có thể bằng 0% với phần lớn hàng hóa, còn lệ phí là khoản phải trả cho mọi tờ khai dù trị giá hàng thế nào.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "72899fc4187bf61183a109efb0637cca"
+  },
+  {
+   "front": "Phí kiểm hóa gồm những khoản chi nào?",
+   "back": "Thuê xe nâng/cẩu cắt seal mở container tại cảng và nhân công bốc xếp để cán bộ hải quan kiểm tra",
+   "extra": "Phí kiểm hóa gồm hai khoản chi thực tế tại cảng: thuê xe nâng hoặc cẩu để cắt seal và mở container, và nhân công bốc xếp hàng ra cho cán bộ hải quan kiểm tra. Đây là chi phí hiện trường, không phải phí hành chính. Lô càng nhiều kiện, xếp càng sâu trong container thì thời gian bốc dỡ càng dài và phí càng cao, nên hàng đóng nguyên pallet thường rẻ hơn hàng rời.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "4c656910f73faad316805bc9df3fa343"
+  },
+  {
+   "front": "Phí kiểm hóa trả cho ai?",
+   "back": "Bãi cảng/kho hàng và nhân sự hiện trường (không nộp cho hải quan)",
+   "extra": "Phí kiểm hóa trả cho bãi cảng hoặc kho hàng và nhân sự hiện trường, không nộp cho hải quan. Cán bộ hải quan kiểm tra không thu tiền của doanh nghiệp — đó là nhiệm vụ công. Vì vậy mọi đề nghị thu tiền của cán bộ kiểm hóa đều không có căn cứ, còn các khoản thuê cẩu, thuê người bốc dỡ thì phải có hóa đơn của bãi hoặc đơn vị cung cấp dịch vụ.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "3f8ebe45ae9ff552565f715e74819b48"
+  },
+  {
+   "front": "Thuế xuất khẩu do ai nộp?",
+   "back": "Chủ hàng (người xuất khẩu) nộp trực tiếp vào ngân sách, không phải phí hải quan",
+   "extra": "Thuế xuất khẩu do chủ hàng, tức người xuất khẩu, nộp trực tiếp vào ngân sách Nhà nước, không phải là phí hải quan và không trả cho forwarder. Đây là nghĩa vụ thuế của người có hàng xuất, phát sinh theo mã hàng và trị giá khai báo. Forwarder khai hộ thì ứng nộp và thu lại, nhưng trách nhiệm pháp lý về số thuế vẫn thuộc chủ hàng.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "ae870aa33897721992c8069ec17985b2"
+  },
+  {
+   "front": "Thuế xuất khẩu của phần lớn hàng hóa Việt Nam là bao nhiêu?",
+   "back": "0%, trừ một số khoáng sản, gỗ, phế liệu",
+   "extra": "Thuế xuất khẩu với phần lớn hàng hóa Việt Nam là 0%, trừ một số nhóm cụ thể như khoáng sản, gỗ và phế liệu. Chính sách này nhằm khuyến khích xuất khẩu hàng chế biến thay vì xuất nguyên liệu thô. Vì vậy khi báo giá lô hàng thông thường, thuế xuất khẩu thường bằng không, nhưng vẫn phải kiểm tra mã HS vì mặt hàng thuộc nhóm chịu thuế sẽ làm thay đổi toàn bộ giá thành.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "15025623328ba22cba851f5f97510603"
+  },
+  {
+   "front": "Phí làm hàng tại cảng đi (THC, seal, B/L) có liên quan đến hải quan không?",
+   "back": "Không: trả cho hãng tàu và cảng để bốc xếp container lên tàu và phát hành vận đơn",
+   "extra": "Phí làm hàng tại cảng đi như THC, phí seal và phí B/L không liên quan đến hải quan: chúng trả cho hãng tàu và cảng để bốc xếp container lên tàu và phát hành vận đơn. Đây là chi phí của hợp đồng vận tải, không phải thủ tục hành chính. Phân biệt đúng hai nhóm này rất quan trọng khi đối chiếu hóa đơn, vì hóa đơn hãng tàu không được dùng để chứng minh đã nộp lệ phí hải quan và ngược lại.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "90549e89cf3f41c0f4873e5d1f31d158"
+  },
+  {
+   "front": "Nhân viên chứng từ nhập gì lên ECUS/VNACCS khi truyền tờ khai?",
+   "back": "Thông tin hóa đơn (Invoice) và phiếu đóng gói (Packing List)",
+   "extra": "Khi truyền tờ khai lên ECUS/VNACCS, nhân viên chứng từ nhập thông tin từ hóa đơn thương mại và phiếu đóng gói: tên hàng, mã HS, số lượng, trọng lượng, trị giá, xuất xứ. Hai chứng từ này là nguồn dữ liệu gốc, nên sai ở hóa đơn hoặc phiếu đóng gói sẽ lan thẳng vào tờ khai. Vì vậy bước đối chiếu chứng từ trước khi khai quan trọng hơn việc sửa tờ khai sau khi đã truyền.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "04b9bb2365f5231369882fc971861643"
+  },
+  {
+   "front": "Luồng Xanh nghĩa là gì?",
+   "back": "Miễn kiểm tra hồ sơ và hàng hóa, thông quan ngay",
+   "extra": "Luồng Xanh nghĩa là lô hàng được miễn kiểm tra cả hồ sơ lẫn hàng hóa và thông quan ngay khi tờ khai được chấp nhận. Đây là mức ưu tiên cao nhất trong ba luồng phân loại rủi ro của hải quan Việt Nam. Doanh nghiệp có lịch sử chấp hành tốt và hồ sơ đầy đủ thường xuyên được luồng này, giúp giảm thời gian thông quan xuống còn vài phút và không phát sinh phí kiểm hóa.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "2715094484a613330ab4ebb30759b1c8"
+  },
+  {
+   "front": "Luồng Vàng nghĩa là gì?",
+   "back": "Kiểm tra bộ chứng từ; hợp lệ thì thông quan",
+   "extra": "Luồng Vàng nghĩa là hải quan kiểm tra bộ chứng từ của lô hàng, và nếu hợp lệ thì thông quan mà không kiểm tra hàng thực tế. Đây là mức giữa trong ba luồng rủi ro. Thời gian thông quan kéo dài hơn luồng xanh vì phải chờ cán bộ xem hồ sơ, nhưng không phát sinh phí kiểm hóa vì container không phải mở ra. Lỗi thường gặp ở luồng này là chứng từ không khớp nhau giữa hóa đơn, phiếu đóng gói và vận đơn.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "5669e22dd1a2bef9c826247131f7f9f4"
+  },
+  {
+   "front": "Luồng Đỏ nghĩa là gì?",
+   "back": "Kiểm tra cả chứng từ lẫn hàng hóa thực tế tại cảng, phát sinh phí kiểm hóa",
+   "extra": "Luồng Đỏ nghĩa là hải quan kiểm tra cả chứng từ lẫn hàng hóa thực tế tại cảng, nên container phải được cắt seal và mở ra. Đây là mức rủi ro cao nhất và cũng tốn kém nhất: phát sinh phí kiểm hóa cho xe nâng và nhân công, cộng thêm thời gian chờ có thể tính bằng ngày. Vì vậy lô bị luồng đỏ thường phải lùi giờ cắt và có nguy cơ lỡ tàu nếu không dự phòng thời gian.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "5affed93da9cfdd7a2155e8e21fcfde9"
+  },
+  {
+   "front": "Thanh lý tờ khai là làm gì và ở đâu?",
+   "back": "Nộp mã vạch tờ khai đã thông quan cho hải quan giám sát cổng cảng để xác nhận đủ điều kiện xuất lên tàu",
+   "extra": "Thanh lý tờ khai là việc nộp mã vạch của tờ khai đã thông quan cho hải quan giám sát tại cổng cảng, để xác nhận container đủ điều kiện được xếp lên tàu. Không thanh lý thì hàng đã thông quan vẫn không được ra khỏi cảng. Đây là bước cuối của thủ tục hải quan và hay bị bỏ sót vì tưởng đã xong khi tờ khai được thông quan, dẫn tới container nằm lại dù giấy tờ hợp lệ.",
+   "source": "Bee Academy P02 — Phí hải quan xuất; Lệ phí 20.000đ/tờ khai theo Thông tư 14/2021/TT-BTC (đã đối chiếu)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "ddac23cd70c22cee29519ce52a3a770b"
+  },
+  {
+   "front": "Ba loại phí liên quan đến vận đơn là gì?",
+   "back": "Phí vận đơn gốc (B/L fee), phí điện giao hàng (Telex Release), phí sửa vận đơn (Amendment fee)",
+   "extra": "Một bộ vận đơn có thể phát sinh ba khoản riêng: phí phát hành, phí giải phóng hàng bằng điện và phí sửa. Ba khoản này khác bên thu nhưng cùng gắn với một chứng từ, nên khi đối chiếu hóa đơn hãng tàu phải tách dòng thay vì gộp thành \"phí B/L\".",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "bd7dd14fb656171659ce758526986728"
+  },
+  {
+   "front": "Vận đơn đường biển là gì về bản chất?",
+   "back": "Biên lai nhận hàng để chở do người chuyên chở tại nước xuất khẩu cấp sau khi xếp hàng lên tàu",
+   "extra": "B/L là biên lai nhận hàng để chở, do người chuyên chở cấp sau khi hàng đã xếp lên tàu. Vì là biên lai chứ không phải hợp đồng mua bán, nội dung vận đơn phải khớp hóa đơn và phiếu đóng gói thì mới dùng được để đòi tiền.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "97f76ff8b2d7b6140a58f6cd0e052d6f"
+  },
+  {
+   "front": "Phí vận đơn (B/L fee) trả cho ai?",
+   "back": "Hãng tàu hoặc công ty giao nhận (forwarder) để soạn thảo và phát hành vận đơn đường biển",
+   "extra": "Khoản này trả cho bên soạn thảo và phát hành vận đơn — hãng tàu hoặc forwarder phát hành vận đơn cho lô đó. Nếu Bee phát hành HBL thì Bee thu, còn MBL do hãng tàu phát hành thì hãng tàu thu.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "4d3d870e51fb633c70074320e17c6a2f"
+  },
+  {
+   "front": "Phí vận đơn tính theo đơn vị nào?",
+   "back": "Mỗi lô hàng (per shipment/bill), không tính theo số container",
+   "extra": "Tính theo lô hoặc theo bộ vận đơn, không theo số container. Vì vậy một lô nhiều container vẫn chỉ một lần phí phát hành, còn hai lô riêng thì hai lần dù đi cùng chuyến.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "034b3f65eda2ccdf3ddb4a2d1788cea8"
+  },
+  {
+   "front": "Mức phí vận đơn gốc tham khảo là bao nhiêu?",
+   "back": "Khoảng 35–50 USD/bộ B/L hoặc 800.000–1.200.000 VNĐ (theo slide, chưa đối chiếu)",
+   "extra": "Con số trong tài liệu chỉ là khoảng tham khảo và chính tài liệu ghi chưa đối chiếu; giá thật phụ thuộc hãng tàu và forwarder. Khi báo khách phải lấy báo giá của Pricing thay vì dùng khoảng này.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "7fb6c40e32d6cc0e60c1e4a5f795d6cd"
+  },
+  {
+   "front": "Phí điện giao hàng (Telex Release) là gì?",
+   "back": "Phí tùy chọn: hãng tàu báo điện tử cho cảng đích giải phóng hàng thay vì gửi B/L gốc",
+   "extra": "Telex Release là cách giải phóng hàng bằng điện: hãng tàu báo cho cảng đích nhả hàng mà không cần gửi bộ vận đơn gốc về. Khoản này là tùy chọn, dùng khi người bán đã nhận tiền và hai bên thống nhất bỏ bản gốc.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "26e195699800bd9443030ad4cc75832b"
+  },
+  {
+   "front": "Mức phí điện giao hàng tham khảo là bao nhiêu?",
+   "back": "Khoảng 30–45 USD/bộ B/L (theo slide, chưa đối chiếu)",
+   "extra": "Khoảng nêu trong tài liệu chỉ để hình dung độ lớn và chưa được đối chiếu; mức thật do hãng tàu quyết theo tuyến. Vì là phí tùy chọn, khi khách hỏi phải xác nhận trước với hãng tàu rồi mới báo.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "23b328fdf81bbd37dcb2e133fa6ef381"
+  },
+  {
+   "front": "Phí sửa vận đơn (Amendment fee) tính theo đơn vị nào?",
+   "back": "Mỗi lần sửa vận đơn đã phát hành",
+   "extra": "Tính theo mỗi lần sửa trên vận đơn đã phát hành, không tính theo số trường bị sửa. Vì vậy gom mọi lỗi vào một lần sửa rẻ hơn sửa nhiều lần, và đối chiếu trước khi phát hành vẫn là cách tránh hoàn toàn.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "fcb232f8fb8c2ffa43c3d54065c9c951"
+  },
+  {
+   "front": "Mức phí sửa vận đơn tham khảo là bao nhiêu?",
+   "back": "Khoảng 40–60 USD/lần sửa (theo slide, chưa đối chiếu)",
+   "extra": "Khoảng trong tài liệu là con số tham khảo chưa đối chiếu, mức thật tùy hãng tàu. Điều đáng nhớ không phải con số mà là phí tính theo lần, nên một lỗi phát hiện muộn có thể tốn gấp nhiều lần một lỗi phát hiện sớm.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "c9d51c2e85fdde34412c3a6bce29405c"
+  },
+  {
+   "front": "Theo FOB, CFR, CIF, ai trả phí vận đơn?",
+   "back": "Người bán, để có B/L làm chứng từ đòi tiền người mua",
+   "extra": "Người bán trả, vì chính người bán cần bộ vận đơn làm chứng từ đòi tiền người mua. Ở ba điều kiện này người bán đã lo cước hoặc thủ tục xuất, nên phí phát hành vận đơn nằm trong phần của họ.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "25b425ad0f630bf895cfd308eccbb9cc"
+  },
+  {
+   "front": "Theo EXW, ai trả phí vận đơn?",
+   "back": "Người mua, thông qua đại lý của họ tại Việt Nam (theo slide)",
+   "extra": "Người mua trả, thường thông qua đại lý của họ tại Việt Nam, vì EXW đẩy toàn bộ chi phí sau cơ sở người bán sang người mua. Đây là điểm dễ nhầm khi báo giá EXW: phí vận đơn không nằm trong phần Bee chào người bán.",
+   "source": "Bee Academy P02 — Phí cảng đi (Origin Local Charges): phí vận đơn, điện giao hàng, sửa vận đơn; mức phí tham khảo theo slide, chưa đối chiếu thị trường",
+   "section": "P02",
+   "tokens": [],
+   "hash": "a3349ccce129a00e59d056ebe75672f8"
   }
  ]
 }

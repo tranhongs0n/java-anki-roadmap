@@ -15,7 +15,8 @@
    "section": "P02",
    "tokens": [
     "FAS, FOB, CFR, CIF"
-   ]
+   ],
+   "hash": "f8ba6837d62747f13035f354404d2426"
   },
   {
    "front": "CFR: ai trả cước chính?",
@@ -25,7 +26,8 @@
    "section": "P02",
    "tokens": [
     "CFR Bán Bán"
-   ]
+   ],
+   "hash": "1edc0dc6574b4297263aa8e74825f44b"
   },
   {
    "front": "CPT: rủi ro chuyển sang người mua khi nào?",
@@ -35,7 +37,8 @@
    "section": "P02",
    "tokens": [
     "Giao cho người chuyên chở đầu tiên"
-   ]
+   ],
+   "hash": "294b1d0daff9e13008b20d4b5f451bd7"
   },
   {
    "front": "CIP bắt người bán mua bảo hiểm ở mức nào?",
@@ -67,7 +70,8 @@
    "section": "P02",
    "tokens": [
     "rủi ro của người mua"
-   ]
+   ],
+   "hash": "eb5168eedf40f5b5719b26bc40dae189"
   },
   {
    "front": "CIF: hàng hỏng giữa biển thì ai đòi bồi thường từ bảo hiểm?",
@@ -77,7 +81,8 @@
    "section": "P02",
    "tokens": [
     "người mua đòi bồi thường từ bảo hiểm người bán đã mua"
-   ]
+   ],
+   "hash": "c41613d6502acaf9da61cd8a41099efe"
   },
   {
    "front": "CIF: người bán trả cước đến đâu?",
@@ -87,7 +92,8 @@
    "section": "P02",
    "tokens": [
     "Người bán trả đến nơi đến: cước tàu đến Rotterdam"
-   ]
+   ],
+   "hash": "27090de8bfe7fdd82a98abb728ec6523"
   },
   {
    "front": "CFR, CIF, CPT và CIP thường ghi điều kiện cước gì trên vận đơn?",
@@ -97,7 +103,8 @@
    "section": "P02",
    "tokens": [
     "CFR, CIF, CPT, CIP Người bán FREIGHT PREPAID"
-   ]
+   ],
+   "hash": "a97a124be5aee209d18df7c303a9c8a5"
   },
   {
    "front": "Khi Bee có cơ hội bán cước cho người bán?",
@@ -107,7 +114,109 @@
    "section": "P02",
    "tokens": [
     "Người bán chọn forwarder: cơ hội bán cước của Bee"
-   ]
+   ],
+   "hash": "b52a5b7308b289e61311c9499e28aade"
+  },
+  {
+   "front": "Nói “CIF thì người bán chịu rủi ro đến cảng đến” sai ở đâu?",
+   "back": "Rủi ro chuyển khi hàng lên tàu ở cảng đi",
+   "extra": "CIF (Cost, Insurance and Freight) chỉ bắt người bán trả cước và mua bảo hiểm đến cảng đến. Nói người bán chịu rủi ro đến nơi đến là nhầm giữa chi phí và rủi ro.",
+   "source": "Bee Academy — slide 27 (PDF tr.27)",
+   "section": "P02",
+   "tokens": [
+    "Nói CIF người bán chịu rủi ro đến cảng đến"
+   ],
+   "hash": "45a7d9029798546160f1796e211d9dcb"
+  },
+  {
+   "front": "Giá hàng nhập khẩu = giá CIF cộng thêm những khoản nào?",
+   "back": "Thuế nhập khẩu, chi phí làm thủ tục nhập khẩu và hoa hồng đại lý.",
+   "extra": "Nấc thứ hai trong bảng 9.1 về cấu thành giá xuất nhập khẩu. Từ giá CIF (người bán đã trả cước và bảo hiểm tới cảng đến), cộng thuế nhập khẩu, phí làm thủ tục nhập khẩu và hoa hồng trả cho đại lý thì ra giá hàng nhập khẩu — chi phí thực của nhà nhập khẩu khi hàng đã thông quan. Ví dụ: CIF 100 + thuế 20 + phí thủ tục 2 + hoa hồng 3 = 125 (triệu đồng).",
+   "source": "Ch.9 §9.4.3 · tr.179-183",
+   "section": "9.4.3",
+   "tokens": [],
+   "hash": "9f4c2be4fafba34503fef40e2a1fa7c0"
+  },
+  {
+   "front": "Giá bán buôn hàng nhập = giá hàng nhập khẩu cộng thêm gì?",
+   "back": "Phí lưu thông đến cửa hàng của người nhập khẩu và lãi của người nhập khẩu.",
+   "extra": "Giá bán buôn bằng giá hàng đã thông quan cộng chi phí lưu thông về cửa hàng và lãi nhà nhập khẩu. Vì nhà nhập khẩu mua đứt bán đoạn, rủi ro tỷ giá và tồn kho phải nằm trong phần lãi đó. Lô giá 100 triệu, phí lưu thông 5 triệu, lãi 10% thì giá bán buôn là 115,5 triệu.",
+   "source": "Ch.9 §9.4.3 · tr.179-183",
+   "section": "9.4.3",
+   "tokens": [],
+   "hash": "22d09ae9c2e48a721c0dfc2c6ed5a1d1"
+  },
+  {
+   "front": "Giá bán lẻ = giá bán buôn hàng nhập cộng thêm gì?",
+   "back": "Phí lưu thông của người bán lẻ và lãi của người bán lẻ.",
+   "extra": "Giá bán lẻ bằng giá bán buôn cộng phí lưu thông của người bán lẻ và lãi bán lẻ. Chi phí này gồm vận chuyển nội thành, trưng bày, nhân công bán hàng và hao hụt, nên hàng càng nhiều công chăm sóc thì chênh lệch càng lớn. Đây là mắt xích cuối, quyết định giá người tiêu dùng thực trả.",
+   "source": "Ch.9 §9.4.3 · tr.179-183",
+   "section": "9.4.3",
+   "tokens": [],
+   "hash": "9e6d586cba75c408fbe2d8839ba8231e"
+  },
+  {
+   "front": "Việc tách chi phí vận tải (người bán trả) khỏi rủi ro (người mua chịu) trong CIF/CFR nhằm cân bằng hai điều gì?",
+   "back": "Lợi thế vận tải của người bán với khả năng xử lý rủi ro thực tế của người mua ở nước đến.",
+   "extra": "Người bán ở nước xuất khẩu có lợi thế về cước vận tải nhưng bất lợi khi phải xử lý sự cố ở nước ngoài, còn người mua thì ngược lại. Tách hai yếu tố ra để mỗi bên nhận phần mình làm tốt hơn chính là cơ chế giúp cả hai cùng có lợi, và đó là lý do nhóm C tồn tại lâu dù thoạt nhìn có vẻ chia không đều.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "f80e3e30f8a7f191ab469ebd55473180"
+  },
+  {
+   "front": "Nếu CIF buộc người bán chịu rủi ro đến tận cảng đích (như nhóm D), người bán ở nước ngoài vướng gì?",
+   "back": "Không có mặt tại cảng đến để giám định hàng, khiếu nại hãng tàu hay thanh lý hàng hỏng.",
+   "extra": "Người bán không hiện diện ở cảng đến nên không thể mời giám định, không kịp khiếu nại hãng tàu trong thời hạn quy định, và càng không thể thanh lý lô hàng hư. Nếu bị buộc chịu rủi ro đến đích, họ phải thuê đại lý thay mặt ở mỗi thị trường và chi phí đó chắc chắn được cộng vào giá bán.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "c25459155006df080b14b3c32dbadf37"
+  },
+  {
+   "front": "Vì sao người mua ở nước đến xử lý sự cố hàng hóa trong CIF thuận lợi hơn người bán?",
+   "back": "Có điều kiện pháp lý và hiện trường tại chỗ: nhận hàng, kiểm đếm và làm việc với công ty bảo hiểm địa phương.",
+   "extra": "Người mua có sẵn pháp nhân tại nước đến, có kho và nhân sự để nhận hàng, lại có quan hệ với giám định viên và đơn vị bảo hiểm tại chỗ. Nhờ vậy họ khiếu nại bằng ngôn ngữ và luật của chính mình, còn người bán nước ngoài muốn làm việc đó phải qua trung gian và thường mất quyền khiếu nại vì quá hạn.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "2ed8698b4aad409ea78c84727f2a49ce"
+  },
+  {
+   "front": "Vì sao để người bán trả cước (CIF/CFR) thường rẻ hơn để người mua tự thuê tàu?",
+   "back": "Nhà xuất khẩu lớn có hợp đồng dài hạn với hãng tàu nên giá cước thấp hơn nhiều so với người mua thuê tàu lẻ.",
+   "extra": "Nhà xuất khẩu có sản lượng đều nên ký hợp đồng khung với hãng tàu và được giá cước thấp, còn người mua lẻ chỉ đặt từng chuyến theo giá thị trường. Ví dụ chênh lệch vài trăm đô mỗi container nhân với hàng chục chuyến một năm tạo ra khoản tiết kiệm đủ lớn để bù rủi ro người mua phải tự mua bảo hiểm.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "e3fa5bef3c8743ce735786b5418f37c9"
+  },
+  {
+   "front": "Rủi ro chuyển sớm khi hàng lên tàu giúp người bán thu tiền nhanh thế nào?",
+   "back": "Hoàn thành nghĩa vụ sớm để lấy vận đơn (B/L) và thu tiền qua L/C, tránh bị người mua từ chối hàng vì hỏng dọc đường.",
+   "extra": "Khi hàng đã lên tàu và rủi ro đã chuyển, người bán hoàn thành nghĩa vụ giao hàng nên có quyền nhận vận đơn sạch và xuất trình bộ chứng từ để đòi tiền theo thư tín dụng. Nếu rủi ro còn kéo dài đến cảng đích, ngân hàng sẽ chờ xác nhận hàng nguyên vẹn mới thanh toán, và người bán phải gánh vốn trong nhiều tuần.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "4c1d18a6b3d87406a9ffe349f8eff9c8"
+  },
+  {
+   "front": "Vì sao rủi ro hàng đang trên biển thuộc về người mua là hợp lý?",
+   "back": "Vì người mua là chủ sở hữu thực tế, có quyền định đoạt lô hàng trên biển — bán lại bằng chuyển nhượng vận đơn.",
+   "extra": "Vận đơn là chứng từ chuyển nhượng được, nên ai giữ bản gốc hợp lệ thì nắm quyền bán lại lô hàng cho bên thứ ba ngay khi hàng còn trên biển. Quyền định đoạt gắn với rủi ro là nguyên tắc nhất quán: người bán được lô hàng cũng là người chịu thiệt nếu hàng hư, và điều này cho phép giao dịch hàng trên biển.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "3248f48403252d94b74b5679ac81fe24"
+  },
+  {
+   "front": "Vì sao CIF/CIP buộc người bán phải mua bảo hiểm cho người mua?",
+   "back": "Vì người mua chịu rủi ro trên biển còn người bán là người thuê tàu: bảo hiểm người bán mua sẵn giúp người mua tự đòi bồi thường.",
+   "extra": "Vì rủi ro và trách nhiệm thuê tàu nằm ở hai bên khác nhau, nếu để người mua tự mua bảo hiểm thì họ dễ không kịp hoặc mua thiếu giá trị. Người bán mua sẵn ở mức tối thiểu theo điều kiện, và hợp đồng được lập để người mua hưởng quyền lợi, nên khi tổn thất thì người mua trực tiếp đòi được tiền bồi thường.",
+   "source": "Bee Academy P02 — slide 11 (giải thích mở rộng)",
+   "section": "P02",
+   "tokens": [],
+   "hash": "d1310abfeb83af48a2c91dc1fb7a9432"
   }
  ]
 }

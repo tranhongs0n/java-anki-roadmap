@@ -14,7 +14,8 @@
    "section": "P02",
    "tokens": [
     "Tên, địa chỉ người bán, người mua, người nhận"
-   ]
+   ],
+   "hash": "a829e50246d0c26e62c12cb21c1901bb"
   },
   {
    "front": "Mô tả hàng nào phải khớp giữa các chứng từ?",
@@ -24,7 +25,8 @@
    "section": "P02",
    "tokens": [
     "Tên hàng, mã hàng"
-   ]
+   ],
+   "hash": "b59ec108f1fa0ed18e598acdb9fd3ecf"
   },
   {
    "front": "Số kiện phải khớp giữa những chứng từ nào?",
@@ -34,7 +36,8 @@
    "section": "P02",
    "tokens": [
     "Số kiện Hóa đơn, phiếu đóng gói, vận đơn"
-   ]
+   ],
+   "hash": "b2116c0aa250f91ce949ac98b52805f6"
   },
   {
    "front": "Trọng lượng phải khớp giữa những chứng từ nào?",
@@ -44,7 +47,8 @@
    "section": "P02",
    "tokens": [
     "Trọng lượng Phiếu đóng gói, vận đơn, VGM"
-   ]
+   ],
+   "hash": "da48c0e03d17188e7ddb72cfe4b1e650"
   },
   {
    "front": "Thông tin Incoterms, cước và container phải khớp những gì?",
@@ -54,7 +58,19 @@
    "section": "P02",
    "tokens": [
     "Incoterms, cước, cont Điều kiện cước; số cont, seal"
-   ]
+   ],
+   "hash": "9d20f9e20f37d48980d5180c85166538"
+  },
+  {
+   "front": "Sai lệch nhỏ giữa vận đơn và L/C dẫn đến gì?",
+   "back": "Ngân hàng có thể từ chối thanh toán",
+   "extra": "Với L/C (Letter of Credit), ngân hàng kiểm tra chứng từ rất chặt. Một sai lệch nhỏ giữa vận đơn và L/C cũng có thể dẫn đến từ chối thanh toán, khách mất tiền.",
+   "source": "Bee Academy P02 — slide 22 (PDF tr.22)",
+   "section": "P02",
+   "tokens": [
+    "ngân hàng từ chối thanh toán"
+   ],
+   "hash": "cf74f40a6624d45ecdd3bbeecff6ed01"
   }
  ]
 }
