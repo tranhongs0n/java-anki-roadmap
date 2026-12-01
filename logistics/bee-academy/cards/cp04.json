@@ -1,0 +1,88 @@
+{
+ "deck": "Logistics::Bee Academy::Chi phí theo chặng::04 Phân chia theo Incoterms",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::chi-phi-theo-chang"
+ ],
+ "cards": [
+  {
+   "front": "Bảng phân chia chi phí có đúng tuyệt đối cho mọi lô hàng không?",
+   "back": "Không — bảng đơn giản hóa, thực tế tùy hợp đồng và tập quán cảng",
+   "extra": "Phí đầu xuất và đầu nhập thực tế còn phụ thuộc hợp đồng và tập quán từng cảng, nên bảng chỉ là mẫu để đối chiếu. Khi lập bảng cho một lô thật phải kiểm lại từng khoản với báo giá và hợp đồng thay vì áp nguyên mẫu.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "phí đầu xuất, đầu nhập thực tế còn tùy hợp đồng và tập quán cảng"
+   ],
+   "hash": "bd5c8751e3559dc3eb828b35a42566e0"
+  },
+  {
+   "front": "Khoản phí nào vẫn do người mua trả ở cả EXW, FOB, CIF và DAP?",
+   "back": "Phí đầu nhập, thủ tục và thuế nhập khẩu",
+   "extra": "Trong bảng bốn điều kiện, dòng phí đầu nhập, thủ tục, thuế nhập khẩu đều ghi Mua cho cả bốn cột. Chỉ DDP chuyển dòng này sang người bán, nên khách nói DAP mà muốn Bee lo thuế thì thực chất là đang hỏi DDP.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "phí đầu nhập, thủ tục, thuế nk"
+   ],
+   "hash": "6bc10b986ef0e98d1eea1ad3901b400a"
+  },
+  {
+   "front": "Theo CIF, so với FOB người bán trả thêm khoản nào?",
+   "back": "Cước biển, phụ phí và bảo hiểm",
+   "extra": "CIF (Cost, Insurance and Freight) cộng cước biển cùng phụ phí và bảo hiểm vào phần người bán trả, nên ranh giới chi phí dời từ cảng đi sang cảng đến. Phí đầu nhập và xe từ cảng đến kho người mua vẫn là của người mua.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "cif rotterdam"
+   ],
+   "hash": "ced347936444d11ba1c8e6ac9d0d04cb"
+  },
+  {
+   "front": "Theo EXW, người bán trả khoản nào trong bảng phân chia chi phí?",
+   "back": "Không khoản nào",
+   "extra": "EXW (Ex Works) đặt toàn bộ chi phí sau cơ sở người bán lên người mua: xe ra cảng, thủ tục xuất, phí cảng đi, cước biển, phí đầu nhập và xe đến kho. Bảo hiểm cũng không bắt buộc, nên ô bảo hiểm để trống chứ không phải người bán trả.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "exw nhà máy"
+   ],
+   "hash": "ded16bd3c3e2f2deaf99305650f2dcb2"
+  },
+  {
+   "front": "Theo FOB, người bán trả chi phí đến chặng nào?",
+   "back": "Đến hết phí cảng đi",
+   "extra": "FOB (Free On Board) đặt ranh giới chi phí tại cảng đi: người bán trả xe nhà máy ra cảng, thủ tục xuất và phí cảng đi. Từ cước biển trở đi — cước, phụ phí, phí đầu nhập, xe đến kho — người mua trả.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "fob cát lái"
+   ],
+   "hash": "c6308dfd454f4f5fc1cc1e17b47251fb"
+  },
+  {
+   "front": "Điều kiện nào để người bán trả xe đến kho người mua nhưng không trả thuế nhập khẩu?",
+   "back": "DAP (Delivered at Place)",
+   "extra": "DAP kéo nghĩa vụ chi phí của người bán tới kho người mua, nên cột xe cảng đến kho ghi Bán, trong khi dòng phí đầu nhập và thuế nhập khẩu vẫn ghi Mua. Muốn người bán trả cả thuế thì phải là DDP.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "dap kho người mua"
+   ],
+   "hash": "a26ad2347304f7d491840a68633302bc"
+  },
+  {
+   "front": "Ở DAP, người bán có phải mua bảo hiểm cho lô hàng không?",
+   "back": "Không",
+   "extra": "Trong bảng phân chia chi phí, dòng bảo hiểm ghi Bán chỉ ở cột CIF; các cột EXW, FOB và DAP đều để trống. Bảo hiểm không bắt buộc ở DAP, nên nếu khách muốn có bảo hiểm thì phải thỏa thuận riêng ngoài điều kiện.",
+   "source": "Bee Academy — slide 18 (PDF tr.18)",
+   "section": "P02",
+   "tokens": [
+    "bảo hiểm"
+   ],
+   "hash": "e05a14cf78bcf11065097ead9bee987c"
+  }
+ ]
+}

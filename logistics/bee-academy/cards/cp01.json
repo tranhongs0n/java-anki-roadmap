@@ -1,0 +1,179 @@
+{
+ "deck": "Logistics::Bee Academy::Chi phí theo chặng::01 Khoản phí theo chặng",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::chi-phi-theo-chang"
+ ],
+ "cards": [
+  {
+   "front": "Chi phí chờ xe thuộc chặng nào của lô xuất?",
+   "back": "Nội địa đầu xuất",
+   "extra": "Chờ xe phát sinh trước khi hàng đến cảng, cùng nhóm với cước xe, nâng hạ và lấy rỗng. Đây là chặng dễ bị bỏ sót khi lập bảng chi phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Cước xe, nâng hạ, lấy rỗng, chờ xe"
+   ],
+   "hash": "6b528d1d5933c57ace21439333dbbc59"
+  },
+  {
+   "front": "Chặng phí cảng đi gồm những khoản phí nào?",
+   "back": "<ul><li>THC (Terminal Handling Charge)</li><li>Phí vận đơn (B/L fee)</li><li>Phí seal</li><li>Khai báo trước, nếu tuyến yêu cầu</li></ul>",
+   "extra": "Bốn khoản này phát sinh tại cảng xếp hàng, không phải tại kho người bán và cũng không phải trên biển. Khai báo trước chỉ có ở tuyến hoặc hãng tàu yêu cầu, nên không được mặc định đưa vào mọi báo giá.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "thc, phí vận đơn, seal, khai báo trước"
+   ],
+   "hash": "3549216c9707b02b8a34b5aca3092280"
+  },
+  {
+   "front": "Chặng đầu nhập gồm những khoản phí nào?",
+   "back": "<ul><li>THC (Terminal Handling Charge)</li><li>Phí lệnh giao hàng (D/O — Delivery Order)</li><li>Thủ tục nhập</li><li>Thuế nhập khẩu</li><li>Xe giao kho</li></ul>",
+   "extra": "Đây là nhóm phí từ lúc tàu đến cảng dỡ cho tới khi hàng vào kho người mua, nên chặng này dài nhất và dễ bị bỏ sót nhất khi lập bảng chi phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "thc, phí lệnh giao hàng (d/o), thủ tục, thuế, xe giao kho"
+   ],
+   "hash": "9bf5afc28a7084dade072edf617f4333"
+  },
+  {
+   "front": "Cước biển và các phụ phí BAF, LSS, PSS, GRI thuộc chặng nào?",
+   "back": "Cước quốc tế",
+   "extra": "Cước quốc tế là chặng duy nhất tính trên biển: giá cước cộng các phụ phí nhiên liệu và mùa cao điểm. Khoản phát sinh tại cảng xếp hàng như THC, seal, phí vận đơn thuộc phí cảng đi, còn mọi khoản sau khi tàu đến thuộc đầu nhập.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "cước biển + phụ phí"
+   ],
+   "hash": "437966a5c8f1692634555cf9bd74c252"
+  },
+  {
+   "front": "Cước xe container từ kho người bán ra cảng thuộc chặng nào?",
+   "back": "Nội địa đầu xuất",
+   "extra": "Cước xe là khoản đầu tiên của chặng nội địa đầu xuất, cùng nhóm với nâng hạ, lấy rỗng và chờ xe. Đây là phần duy nhất của lô hàng chưa chạm tới cảng, nên không hãng tàu nào thu và cũng không hiện trên vận đơn.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "cước xe, nâng hạ, lấy rỗng, chờ xe"
+   ],
+   "hash": "34bf99a3d6614f6653a4d5aca2545542"
+  },
+  {
+   "front": "Lệ phí thuộc chặng nào của lô xuất?",
+   "back": "Thủ tục xuất",
+   "extra": "Lệ phí là khoản nộp cho cơ quan nhà nước khi làm thủ tục xuất, nằm cùng chặng với phí khai hải quan và kiểm hóa. Ba khoản cùng chặng nhưng bên trả vẫn có thể khác nhau tùy điều kiện Incoterms.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "lệ phí",
+    "Thủ tục xuất"
+   ],
+   "hash": "0e99e8daa8a4aef37188c11d85bbdf36"
+  },
+  {
+   "front": "Nâng hạ và lấy rỗng thuộc chặng nào của lô xuất?",
+   "back": "Nội địa đầu xuất",
+   "extra": "Chặng nội địa đầu xuất gồm cước xe, nâng hạ, lấy rỗng và chờ xe — toàn bộ phần từ kho người bán ra cảng. Lấy rỗng là xe vào depot nhận vỏ container trước khi đóng hàng, nên khoản này phát sinh trước cả khi hàng ra cảng.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "cước xe, nâng hạ, lấy rỗng, chờ xe"
+   ],
+   "hash": "d1aa8e398d6dde6d9c07150951955ee6"
+  },
+  {
+   "front": "Phí khai báo trước phát sinh khi nào?",
+   "back": "Khi tuyến yêu cầu",
+   "extra": "Không phải tuyến nào cũng có phí khai báo trước. Đây là khoản nằm ở cảng đi và tùy yêu cầu của hãng tàu hoặc tuyến.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "khai báo trước (tuyến yêu cầu)"
+   ],
+   "hash": "1e20763ff402c0ef579a0dd5d40a1f22"
+  },
+  {
+   "front": "Phí khai hải quan thuộc chặng nào của lô xuất?",
+   "back": "Thủ tục xuất",
+   "extra": "Phí khai hải quan nằm ở chặng thủ tục xuất, cùng nhóm với kiểm hóa (nếu có) và lệ phí. Đây là chi phí làm giấy tờ ở đầu xuất, khác phí cảng đi như THC hay phí seal dù cả ba đều phát sinh trước khi tàu chạy.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Phí khai hải quan",
+    "Thủ tục xuất"
+   ],
+   "hash": "a0a2983b61bfcb9d47e773adf7dd3dfb"
+  },
+  {
+   "front": "Phí kiểm hóa có phát sinh trong mọi lô xuất không?",
+   "back": "Không — chỉ khi lô hàng được yêu cầu kiểm hóa",
+   "extra": "Kiểm hóa là khoản có điều kiện: chỉ phát sinh khi lô hàng bị yêu cầu kiểm. Khi lập bảng chi phí, đưa khoản này vào dự toán sau khi đã xác nhận lô bị kiểm; nếu có thì vẫn xếp vào chặng thủ tục xuất cùng phí khai hải quan và lệ phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "kiểm hóa (nếu có)",
+    "Thủ tục xuất"
+   ],
+   "hash": "ff6ba096382a7ed26dea7b1e98dcb070"
+  },
+  {
+   "front": "Phí kiểm hóa thuộc chặng nào của lô xuất?",
+   "back": "Thủ tục xuất",
+   "extra": "Kiểm hóa chỉ phát sinh nếu cơ quan hải quan yêu cầu. Khi lập bảng chi phí, khoản này nằm cùng nhóm với phí khai hải quan và lệ phí.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Phí khai hải quan, kiểm hóa (nếu có), lệ phí"
+   ],
+   "hash": "43975e03bbdaeb6f86b5d265bb3c4d81"
+  },
+  {
+   "front": "Phí lệnh giao hàng D/O phát sinh ở chặng nào?",
+   "back": "Đầu nhập",
+   "extra": "D/O (Delivery Order) là phí lấy lệnh giao hàng ở cảng đến. Nó nằm cùng nhóm với THC đầu nhập, thủ tục, thuế và xe giao kho.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "THC, phí lệnh giao hàng (D/O), thủ tục, thuế, xe giao kho"
+   ],
+   "hash": "9689ec7d2b14205421299cff81e7d199"
+  },
+  {
+   "front": "Phí seal thuộc chặng nào của lô xuất?",
+   "back": "Phí cảng đi",
+   "extra": "Seal niêm phong sau khi đóng hàng và nằm trong nhóm phí cảng đi cùng THC, phí vận đơn và khai báo trước.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "THC, phí vận đơn, seal, khai báo trước"
+   ],
+   "hash": "5b9dd44f37f2b4b531e9c99bffd3dc5e"
+  },
+  {
+   "front": "Phí vận đơn (B/L fee) thuộc chặng nào của lô xuất?",
+   "back": "Phí cảng đi",
+   "extra": "Phí cảng đi gồm THC, phí vận đơn, seal và khai báo trước nếu tuyến yêu cầu. Đây là nhóm phí phát sinh tại cảng xếp hàng, khác với thủ tục xuất là phần làm giấy tờ với hải quan.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "thc, phí vận đơn, seal"
+   ],
+   "hash": "eca182b28f383098d4ad4b58c2d881ff"
+  },
+  {
+   "front": "Thuế nhập khẩu phát sinh ở chặng nào?",
+   "back": "Đầu nhập",
+   "extra": "Thuế nhập khẩu nằm trong nhóm phí đầu nhập cùng THC, D/O, thủ tục và xe giao kho. Vì vậy khi báo giá CIF, khoản thuế này không bao giờ thuộc phần Bee chào khách.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "thc, phí lệnh giao hàng (d/o), thủ tục, thuế"
+   ],
+   "hash": "8e7abbc00d1fa10d4ea462ab91a89e21"
+  }
+ ]
+}

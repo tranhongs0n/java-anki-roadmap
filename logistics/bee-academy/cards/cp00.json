@@ -1,0 +1,70 @@
+{
+ "deck": "Logistics::Bee Academy::Chi phí theo chặng::00 Tổng quan",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::chi-phi-theo-chang"
+ ],
+ "cards": [
+  {
+   "front": "Bảng phân chia chi phí ghi những cột nào cho mỗi khoản phí?",
+   "back": "Khoản phí · Chặng · Ai trả · Bee có làm không",
+   "extra": "Cột chặng cho biết phí phát sinh ở đâu trong năm chặng; cột ai trả lấy từ điều kiện Incoterms; cột Bee có làm không quyết định Bee báo giá khoản nào. Hai cột sau không trùng nhau: một khoản do người mua trả mà Bee vẫn có thể làm và thu hộ.",
+   "source": "Bee Academy — slide 3 (PDF tr.3)",
+   "section": "P02",
+   "tokens": [
+    "chặng, ai trả, bee có làm không"
+   ],
+   "hash": "7aadfa0bc869704cf69886f4e5ca1a69"
+  },
+  {
+   "front": "Một lô xuất cần trả lời ba câu hỏi nào về chi phí?",
+   "back": "<ul><li>Có những khoản phí nào</li><li>Phát sinh ở đâu</li><li>Ai trả</li></ul>",
+   "extra": "Ba câu này chính là ba cột của Bảng phân chia chi phí: liệt kê khoản phí, gán vào chặng phát sinh, rồi xác định bên trả theo Incoterms. Thiếu câu nào bảng cũng sai: không có chặng thì không biết phí nằm ở đâu, không có bên trả thì không đối chiếu được với hợp đồng.",
+   "source": "Bee Academy — slide 15 (PDF tr.15)",
+   "section": "P02",
+   "tokens": [
+    "những khoản phí nào, phát sinh ở đâu và ai trả"
+   ],
+   "hash": "0bfc8bd6226ff0ea1b5db50d3aae5594"
+  },
+  {
+   "front": "Người mới nên nắm gì thay vì thuộc lòng tên và mức phí của từng hãng tàu?",
+   "back": "Nhóm phí và chặng phát sinh",
+   "extra": "Tên và mức phí đổi theo hãng tàu, cảng và tuyến nên không học thuộc được. Nắm nhóm phí và chặng phát sinh để biết hỏi ai, khoản nào thuộc báo giá của mình — con số lấy lại từ Pricing mỗi lần chào khách.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Tên, mức phí thay đổi theo hãng tàu, cảng, tuyến"
+   ],
+   "hash": "7b122a2e5629e85b00fb6194d81a5460"
+  },
+  {
+   "front": "Năm chặng chi phí của một lô xuất đường biển là gì?",
+   "back": "<ul><li>Nội địa đầu xuất</li><li>Thủ tục xuất</li><li>Phí cảng đi</li><li>Cước quốc tế</li><li>Đầu nhập</li></ul>",
+   "extra": "Lập bảng phân chia chi phí theo năm chặng này để không bỏ sót khoản nào. Tên và mức phí thay đổi theo hãng tàu, cảng và tuyến, nên học chặng phát sinh thay vì học thuộc con số.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Nội địa đầu xuất",
+    "Thủ tục xuất",
+    "Phí cảng đi",
+    "Cước quốc tế",
+    "Đầu nhập"
+   ],
+   "hash": "1c88939274ab8cd7b726bd205d382f63"
+  },
+  {
+   "front": "Tên và mức phí của một lô xuất thay đổi theo ba yếu tố nào?",
+   "back": "Hãng tàu · Cảng · Tuyến",
+   "extra": "Vì ba yếu tố này thay đổi, người mới học nhóm phí và chặng phát sinh chứ không học thuộc con số. Cùng một khoản THC ở hai cảng khác nhau đã khác giá, nên bảng chi phí luôn lấy báo giá tại thời điểm chào khách.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "thay đổi theo hãng tàu, cảng, tuyến"
+   ],
+   "hash": "33ca75fb6d35e27d02799b9d5276c91a"
+  }
+ ]
+}

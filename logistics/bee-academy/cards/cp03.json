@@ -1,0 +1,55 @@
+{
+ "deck": "Logistics::Bee Academy::Chi phí theo chặng::03 Ai thu mỗi chặng",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::chi-phi-theo-chang"
+ ],
+ "cards": [
+  {
+   "front": "Chặng nội địa đầu xuất do những bên nào thu phí?",
+   "back": "Nhà xe, cảng và depot",
+   "extra": "Bảng tra của tài liệu liệt kê ba đầu mối thu phí cho chặng này là nhà xe, cảng và depot, ứng với cước xe, nâng hạ và lấy rỗng. Vì một chặng mà nhiều đầu mối, khi đối chiếu hóa đơn phải tách từng dòng thay vì gộp thành một khoản vận tải.",
+   "source": "Bee Academy P02 — Tài liệu học viên tr.3, 3",
+   "section": "P02",
+   "tokens": [
+    "nhà xe, cảng, depot"
+   ],
+   "hash": "d5d61043172de8dfbd5e2366604c0a9e"
+  },
+  {
+   "front": "Chặng thủ tục xuất do những bên nào thu phí?",
+   "back": "Đại lý hải quan và cơ quan nhà nước",
+   "extra": "Đại lý hải quan thu phí khai báo; cơ quan nhà nước thu lệ phí và phí kiểm hóa nếu có. Hai khoản trong cùng một chặng vì thế có thể nằm trên hai chứng từ khác nhau, nên bảng chi phí phải ghi rõ ai thu từng dòng.",
+   "source": "Bee Academy P02 — Tài liệu học viên tr.3, 3",
+   "section": "P02",
+   "tokens": [
+    "đại lý hải quan, cơ quan nhà nước"
+   ],
+   "hash": "ecd3deaa23f82271b42dd180db6067aa"
+  },
+  {
+   "front": "Chặng đầu nhập do những bên nào thu phí?",
+   "back": "Hãng tàu, đại lý, cơ quan nhà nước và nhà xe",
+   "extra": "Đầu nhập là chặng nhiều đầu mối nhất: hãng tàu thu THC, đại lý thu phí lệnh giao hàng (D/O — Delivery Order), cơ quan nhà nước thu thuế và lệ phí, nhà xe thu cước giao kho. Một lô đến vì thế thường có bốn nhóm hóa đơn.",
+   "source": "Bee Academy P02 — Tài liệu học viên tr.3, 3",
+   "section": "P02",
+   "tokens": [
+    "hãng tàu, đại lý, cơ quan nhà nước, nhà xe"
+   ],
+   "hash": "fe34094ed1cab44c1c324718738e183b"
+  },
+  {
+   "front": "Hãng tàu và forwarder thu phí ở hai chặng nào?",
+   "back": "Phí cảng đi và cước quốc tế",
+   "extra": "Hai chặng này cùng do hãng tàu hoặc forwarder thu: THC, phí vận đơn, seal ở cảng đi và cước biển cùng các phụ phí trên biển. Đó là lý do thường chỉ có một bảng báo giá của hãng tàu cho cả hai chặng.",
+   "source": "Bee Academy P02 — Tài liệu học viên tr.3, 3",
+   "section": "P02",
+   "tokens": [
+    "hãng tàu, forwarder"
+   ],
+   "hash": "75206961f58d71f2c9243abe6ed0ad71"
+  }
+ ]
+}

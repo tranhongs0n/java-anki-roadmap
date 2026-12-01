@@ -1,0 +1,58 @@
+{
+ "00 Tổng quan": [
+  "Năm chặng chi phí của một lô xuất đường biển là gì?",
+  "Một lô xuất cần trả lời ba câu hỏi nào về chi phí?",
+  "Bảng phân chia chi phí ghi những cột nào cho mỗi khoản phí?",
+  "Tên và mức phí của một lô xuất thay đổi theo ba yếu tố nào?",
+  "Người mới nên nắm gì thay vì thuộc lòng tên và mức phí của từng hãng tàu?"
+ ],
+ "01 Khoản phí theo chặng": [
+  "Cước xe container từ kho người bán ra cảng thuộc chặng nào?",
+  "Nâng hạ và lấy rỗng thuộc chặng nào của lô xuất?",
+  "Chi phí chờ xe thuộc chặng nào của lô xuất?",
+  "Phí khai hải quan thuộc chặng nào của lô xuất?",
+  "Lệ phí thuộc chặng nào của lô xuất?",
+  "Phí kiểm hóa thuộc chặng nào của lô xuất?",
+  "Phí seal thuộc chặng nào của lô xuất?",
+  "Phí vận đơn (B/L fee) thuộc chặng nào của lô xuất?",
+  "Phí khai báo trước phát sinh khi nào?",
+  "Phí lệnh giao hàng D/O phát sinh ở chặng nào?",
+  "Cước biển và các phụ phí BAF, LSS, PSS, GRI thuộc chặng nào?",
+  "Thuế nhập khẩu phát sinh ở chặng nào?",
+  "Chặng phí cảng đi gồm những khoản phí nào?",
+  "Chặng đầu nhập gồm những khoản phí nào?",
+  "Phí kiểm hóa có phát sinh trong mọi lô xuất không?"
+ ],
+ "02 Phụ phí & phát sinh": [
+  "THC là phí gì?",
+  "BAF/LSS là phụ phí gì?",
+  "PSS là phí gì?",
+  "GRI là phí gì?",
+  "DEM (Demurrage) phát sinh khi nào?",
+  "DET (Detention) phát sinh khi nào?",
+  "DEM khác DET thế nào?",
+  "B/L fee phát sinh khi nào?",
+  "Sửa vận đơn sau khi phát hành có thể phát sinh khoản phí gì?",
+  "THC phát sinh ở những chặng nào?",
+  "Cước biển thường đi kèm những phụ phí nào?",
+  "PSS và GRI do ai thông báo, theo căn cứ nào?",
+  "Phí chờ xe thường đến từ đâu?",
+  "Ai có thể ngăn phí phát sinh như DEM, DET hoặc sửa chứng từ?",
+  "Muốn con số phí chính xác cho một lô cụ thể thì hỏi bộ phận nào?"
+ ],
+ "03 Ai thu mỗi chặng": [
+  "Chặng nội địa đầu xuất do những bên nào thu phí?",
+  "Chặng thủ tục xuất do những bên nào thu phí?",
+  "Hãng tàu và forwarder thu phí ở hai chặng nào?",
+  "Chặng đầu nhập do những bên nào thu phí?"
+ ],
+ "04 Phân chia theo Incoterms": [
+  "Theo EXW, người bán trả khoản nào trong bảng phân chia chi phí?",
+  "Theo FOB, người bán trả chi phí đến chặng nào?",
+  "Theo CIF, so với FOB người bán trả thêm khoản nào?",
+  "Điều kiện nào để người bán trả xe đến kho người mua nhưng không trả thuế nhập khẩu?",
+  "Ở DAP, người bán có phải mua bảo hiểm cho lô hàng không?",
+  "Khoản phí nào vẫn do người mua trả ở cả EXW, FOB, CIF và DAP?",
+  "Bảng phân chia chi phí có đúng tuyệt đối cho mọi lô hàng không?"
+ ]
+}

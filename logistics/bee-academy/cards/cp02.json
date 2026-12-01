@@ -1,0 +1,176 @@
+{
+ "deck": "Logistics::Bee Academy::Chi phí theo chặng::02 Phụ phí & phát sinh",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::chi-phi-theo-chang"
+ ],
+ "cards": [
+  {
+   "front": "Ai có thể ngăn phí phát sinh như DEM, DET hoặc sửa chứng từ?",
+   "back": "Mọi bộ phận trong hành trình",
+   "extra": "DEM (Demurrage), DET (Detention) và phí sửa chứng từ thường đến từ chậm trễ hoặc sai sót. Sales, Cus, Docs, HQ và Trucking đều có điểm kiểm soát để tránh các khoản này.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "mọi bộ phận đều ngăn được"
+   ],
+   "hash": "898791d100614d0b703c0d738b992df7"
+  },
+  {
+   "front": "B/L fee phát sinh khi nào?",
+   "back": "Khi phát hành vận đơn",
+   "extra": "B/L (Bill of Lading) fee là phí chứng từ do hãng tàu hoặc Bee thu khi phát hành vận đơn. Sửa vận đơn sau đó có thể phát sinh thêm phí sửa.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "B/L fee Phí chứng từ Phát hành vận đơn"
+   ],
+   "hash": "fd1a1997b5f421c8840d0a558f2824fd"
+  },
+  {
+   "front": "BAF/LSS là phụ phí gì?",
+   "back": "BAF (Bunker Adjustment Factor) — Phụ phí nhiên liệu, trong đó LSS (Low Sulphur Surcharge) là nhiên liệu ít lưu huỳnh",
+   "extra": "BAF (Bunker Adjustment Factor) bù biến động giá nhiên liệu; LSS (Low Sulphur Surcharge) là phụ phí nhiên liệu ít lưu huỳnh. Đây là phụ phí cước biển, không phải phí cảng.",
+   "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "Phụ phí nhiên liệu"
+   ],
+   "hash": "78eea860a72afd267840661ef1109833"
+  },
+  {
+   "front": "Cước biển thường đi kèm những phụ phí nào?",
+   "back": "<ul><li>BAF (Bunker Adjustment Factor)</li><li>LSS (Low Sulphur Surcharge)</li><li>PSS (Peak Season Surcharge)</li><li>GRI (General Rate Increase)</li></ul>",
+   "extra": "Cước quốc tế không chỉ là giá cước biển. Các phụ phí nhiên liệu và mùa cao điểm có thể làm tổng chi phí lô hàng thay đổi theo tuyến và thời điểm.",
+   "source": "Bee Academy — slide 16 (PDF tr.16)",
+   "section": "P02",
+   "tokens": [
+    "Cước biển + phụ phí: BAF, LSS, PSS, GRI"
+   ],
+   "hash": "6c9474838a94397ddb8536e0382281e5"
+  },
+  {
+   "front": "DEM (Demurrage) phát sinh khi nào?",
+   "back": "Khi container nằm ở cảng quá thời gian miễn phí",
+   "extra": "DEM (Demurrage) là phí lưu container tại cảng đi hoặc cảng đến sau khi hết thời gian miễn phí. Chậm trả container do kẹt xe, chậm thông quan hoặc sai giờ cắt đều có thể phát sinh khoản này.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "Container nằm ở cảng quá thời gian miễn phí"
+   ],
+   "hash": "978e6810fa8f59f230d8f624abd44d56"
+  },
+  {
+   "front": "DEM khác DET thế nào?",
+   "back": "<ul><li>DEM (Demurrage): lưu container quá hạn tại cảng</li><li>DET (Detention): giữ vỏ quá hạn ngoài cảng</li></ul>",
+   "extra": "DEM (Demurrage) tính khi container nằm quá hạn miễn phí tại cảng; DET (Detention) tính khi vỏ container ở ngoài cảng quá hạn. Cả hai thường đến từ chậm trễ trả container.",
+   "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "Container nằm ở cảng quá thời gian miễn phí"
+   ],
+   "hash": "83ae454d52d6e77a86a7b9b6fd8f97f0"
+  },
+  {
+   "front": "DET (Detention) phát sinh khi nào?",
+   "back": "Khi container ở ngoài cảng quá thời gian miễn phí",
+   "extra": "DET (Detention) là phí giữ vỏ container ở kho khách hoặc ngoài cảng sau khi hết thời gian miễn phí. Trả vỏ trễ sau khi dỡ hàng là nguyên nhân thường gặp.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "Container ở ngoài cảng (kho khách) quá thời gian miễn phí"
+   ],
+   "hash": "72a83d7628dd20a862029dc6988949c0"
+  },
+  {
+   "front": "GRI là phí gì?",
+   "back": "GRI (General Rate Increase) — tăng giá chung",
+   "extra": "GRI là thông báo tăng cước chung của hãng tàu, thường áp dụng theo tuyến và thời điểm. Nó khác phụ phí nhiên liệu vì đến từ điều chỉnh giá, không phải giá dầu.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "PSS/GRI Mùa cao điểm / tăng giá chung"
+   ],
+   "hash": "c70b978b7266169100abb93d11accf33"
+  },
+  {
+   "front": "Muốn con số phí chính xác cho một lô cụ thể thì hỏi bộ phận nào?",
+   "back": "Pricing và Docs",
+   "extra": "Bảng phí trong tài liệu chỉ để tham khảo vì tên và mức phí thay đổi theo hãng tàu, cảng, tuyến. Sales lấy con số báo khách từ Pricing; khi cần đối chiếu cước ghi trên vận đơn và chứng từ thì hỏi Docs.",
+   "source": "Bee Academy P02 — Tài liệu học viên tr.3, 3",
+   "section": "P02",
+   "tokens": [
+    "luôn hỏi pricing, docs"
+   ],
+   "hash": "b20c53bdd5f661fb60991d3b5a29fc8e"
+  },
+  {
+   "front": "PSS là phí gì?",
+   "back": "PSS (Peak Season Surcharge) — phụ phí mùa cao điểm",
+   "extra": "PSS (Peak Season Surcharge) là phụ phí mùa cao điểm do hãng tàu áp dụng theo mùa và tuyến. Khi báo giá, cần hỏi rõ khoản này đã được tính vào cước hay chưa.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "PSS/GRI Mùa cao điểm / tăng giá chung"
+   ],
+   "hash": "0cc4d30ca56064a7e89fcf37a93c0c33"
+  },
+  {
+   "front": "PSS và GRI do ai thông báo, theo căn cứ nào?",
+   "back": "Hãng tàu thông báo, theo mùa và theo tuyến",
+   "extra": "PSS (Peak Season Surcharge) và GRI (General Rate Increase) không tính theo lô mà theo chính sách giá của hãng tàu. Cùng một tuyến, mùa cao điểm có PSS còn mùa thấp điểm thì không, nên báo giá phải ghi rõ thời điểm áp dụng.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "hãng tàu thông báo theo mùa, theo tuyến"
+   ],
+   "hash": "9d3c282c5e92dc81a97397944922af65"
+  },
+  {
+   "front": "Phí chờ xe thường đến từ đâu?",
+   "back": "Chậm trễ trong khai thác",
+   "extra": "Chờ xe nằm trong nhóm phí đầu xuất. Kế hoạch xe, giờ cắt và thời gian đóng hàng không khớp nhau là nguyên nhân thường gặp.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "chờ xe) thường đến từ chậm trễ và sai sót"
+   ],
+   "hash": "5869ad7272a1c5b8c50bbc8511a5947f"
+  },
+  {
+   "front": "Sửa vận đơn sau khi phát hành có thể phát sinh khoản phí gì?",
+   "back": "Phí sửa vận đơn",
+   "extra": "B/L fee là phí phát hành vận đơn; sửa nội dung sau đó có thể bị tính thêm phí sửa. Vì vậy Docs phải đối chiếu hóa đơn, phiếu đóng gói và nháp vận đơn trước khi phát hành thay vì sửa sau.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "sửa vận đơn có thể tính phí sửa"
+   ],
+   "hash": "bdb5bf18a030884ddcc18cddcc10acd7"
+  },
+  {
+   "front": "THC là phí gì?",
+   "back": "THC (Terminal Handling Charge) — Phí xếp dỡ container tại cảng",
+   "extra": "THC (Terminal Handling Charge) là phí xếp dỡ container tại cảng đi hoặc cảng đến. Khoản này nằm trong nhóm phí cảng và thay đổi theo hãng tàu, cảng, tuyến.",
+   "source": "Bee Academy P02 — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "Phí xếp dỡ tại cảng"
+   ],
+   "hash": "3250f3be4f7c3990d236b06a747b14a9"
+  },
+  {
+   "front": "THC phát sinh ở những chặng nào?",
+   "back": "Cả cảng đi và cảng đến",
+   "extra": "THC (Terminal Handling Charge) là phí xếp dỡ container tại cảng, tính riêng ở đầu xuất và đầu nhập. Trong một bảng chi phí đúng, THC xuất hiện hai lần: một ở chặng phí cảng đi, một ở chặng đầu nhập.",
+   "source": "Bee Academy — slide 17 (PDF tr.17)",
+   "section": "P02",
+   "tokens": [
+    "bốc dỡ container ở cảng đi, cảng đến"
+   ],
+   "hash": "279f1d68a87a27af9600194ba5620087"
+  }
+ ]
+}

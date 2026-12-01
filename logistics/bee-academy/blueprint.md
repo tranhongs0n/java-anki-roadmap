@@ -96,3 +96,23 @@ learner meets the names first. Full names verified against the ICC Incoterms 202
 03 Lỗi sai lệch & hệ quả → 04 Vai trò & lỗi trọng yếu. They share the sequential
 preset with the Incoterms tree; batch JSON lives in `cards/ctNN-*.json`.
 `python chung_tu_restore.py restore` returns every card to P02.
+
+## Chi phí theo chặng study order
+
+`Logistics::Bee Academy::Chi phí theo chặng` holds the 46 cards of P02 slides 15-18 plus the
+handout's cost tables (tr.3, 5), in five leaves ordered easy → hard:
+00 Tổng quan (5) → 01 Khoản phí theo chặng (15) → 02 Phụ phí & phát sinh (15) →
+03 Ai thu mỗi chặng (4) → 04 Phân chia theo Incoterms (7).
+Batch JSON `cards/cpNN.json`; `chi-phi-order.json` is the intended per-leaf sequence.
+
+The leaf decks carry their own preset `Chi phi theo chang Sequential` (cloned from
+`Incoterms Sequential`: gather by deck, no shuffle) — `push.py`'s config-sync skip tuple
+names this root, so a bulk push will not reset it.
+
+Positions are set by `chi_phi_order.py apply`, which posts to the JSON-RPC endpoint
+`/api/v1` with `scheduling.repositionNewCards`. AnkiConnect v6 has no `reposition` action,
+`setSpecificValueOfCard` refuses `due` as protected state, and `forgetCards` rewrites
+positions to note-id order — none of them can sequence a deck. `chi_phi_order.py verify`
+asserts every leaf is contiguous (1..5, 6..20, 21..35, 36..39, 40..46).
+
+`python chi_phi_restore.py snapshot|status|restore` records and reverses each card's leaf.
