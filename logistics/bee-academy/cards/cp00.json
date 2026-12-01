@@ -8,15 +8,15 @@
  ],
  "cards": [
   {
-   "front": "Bảng phân chia chi phí ghi những cột nào cho mỗi khoản phí?",
-   "back": "<ul><li>Khoản phí</li><li>Chặng</li><li>Ai trả</li><li>Bee có làm không</li></ul>",
-   "extra": "Cột chặng cho biết phí phát sinh ở đâu trong năm chặng; cột ai trả lấy từ điều kiện Incoterms; cột Bee có làm không quyết định Bee báo giá khoản nào. Hai cột sau không trùng nhau: một khoản do người mua trả mà Bee vẫn có thể làm và thu hộ.",
-   "source": "Bee Academy — slide 3 (PDF tr.3)",
+   "front": "Trong bảng phân chia chi phí, cột Ai trả khác cột Bee có làm ở chỗ nào?",
+   "back": "<ul><li>Ai trả — bên nào chịu khoản phí đó theo Incoterms</li><li>Bee có làm — Bee có đứng ra thực hiện và thu hộ khoản đó hay không</li></ul>",
+   "extra": "Hai cột trả lời hai câu khác nhau nên không bao giờ gộp làm một: một khoản có thể do người mua chịu mà Bee vẫn là bên thực hiện. Ví dụ lô FOB, người mua trả cước biển nhưng Bee vẫn bán được xe, thủ tục hải quan và phí đầu xuất — nếu chỉ ghi \"người mua trả\" thì bảng mất đúng phần doanh thu Bee chào được.",
+   "source": "Bee Academy — slide 3, 12 (PDF tr.3, 12)",
    "section": "P02",
    "tokens": [
     "chặng, ai trả, bee có làm không"
    ],
-   "hash": "7aadfa0bc869704cf69886f4e5ca1a69"
+   "hash": "e165c75c1c970e4f5fa6feff598cab0e"
   },
   {
    "front": "Một lô xuất cần trả lời ba câu hỏi nào về chi phí?",
