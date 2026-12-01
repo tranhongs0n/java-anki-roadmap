@@ -1,0 +1,195 @@
+{
+ "deck": "Logistics::Bee Academy::Chứng từ::00 Tổng quan chứng từ",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P02",
+  "topic::chung-tu"
+ ],
+ "cards": [
+  {
+   "front": "Chứng từ nào được lập đầu tiên trong bộ chứng từ xuất khẩu?",
+   "back": "Hợp đồng ngoại thương (Sales Contract).",
+   "extra": "Hợp đồng đứng số 1 vì mọi chứng từ sau đều lấy số liệu từ nó: tên hàng, giá, Incoterms, phương thức thanh toán. Chưa có hợp đồng thì chưa biết đóng gói, khai báo hay đặt tàu theo điều kiện nào.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: chưa ký hợp đồng FOB thì chưa xác định được ai trả cước biển để ghi lên vận đơn."
+  },
+  {
+   "front": "Hợp đồng ngoại thương được lập vào thời điểm nào?",
+   "back": "Ngay khi người mua và người bán chốt xong thỏa thuận, trước khi sản xuất và đóng hàng.",
+   "extra": "Hợp đồng phải có trước khi xếp hàng vào thùng vì nó quy định đóng gói, thời hạn giao và điều kiện cước. Lập sau khi đã đóng hàng thì mọi sai lệch về quy cách đã thành hàng thật, không sửa được nữa.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: chốt hợp đồng ngày 01 mới bắt đầu sản xuất theo đúng quy cách ghi trong hợp đồng."
+  },
+  {
+   "front": "Hợp đồng ngoại thương có vai trò pháp lý gì?",
+   "back": "Là văn bản pháp lý cao nhất ràng buộc quyền lợi và nghĩa vụ của hai bên.",
+   "extra": "Các chứng từ còn lại chỉ ghi nhận việc đã làm; hợp đồng mới là căn cứ để kiện khi một bên vi phạm. Vì vậy nó cũng là chứng từ đầu tiên ngân hàng và hải quan đọc khi có tranh chấp.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: người mua từ chối nhận hàng thì người bán dựa vào hợp đồng để đòi bồi thường."
+  },
+  {
+   "front": "Hợp đồng ngoại thương bắt buộc phải quy định rõ những nội dung nào?",
+   "back": "<ul><li>Tên hàng</li><li>Giá</li><li>Điều kiện Incoterms</li><li>Phương thức thanh toán (T/T hay L/C)</li><li>Thời hạn giao hàng</li></ul>",
+   "extra": "Đây là năm dữ kiện mà mọi chứng từ sau phải khớp lại: phiếu đóng gói, hóa đơn, tờ khai và vận đơn đều lấy từ hợp đồng. Thiếu một mục là các bước sau phải tự suy diễn.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: hợp đồng ghi CIF thì hóa đơn và vận đơn phải thể hiện cước đã trả trước."
+  },
+  {
+   "front": "Chứng từ nào được lập thứ hai trong bộ chứng từ xuất khẩu?",
+   "back": "Booking xác nhận (Booking Confirmation).",
+   "extra": "Booking đứng sau hợp đồng vì phải có hàng, tuyến và thời hạn giao mới đặt được chỗ. Nó chốt luôn các mốc giờ mà toàn bộ phần còn lại của lô hàng phải chạy theo.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: có hợp đồng giao trong tháng 5 mới biết phải đặt tàu chuyến nào trong tháng 5."
+  },
+  {
+   "front": "Booking xác nhận được lập vào thời điểm nào?",
+   "back": "Khoảng 7–14 ngày trước ngày tàu chạy, sau khi người bán hoặc forwarder đặt chỗ với hãng tàu.",
+   "extra": "Khoảng 7–14 ngày là độ dài để kịp lấy vỏ rỗng, đóng hàng, khai hải quan và hạ cảng. Đặt sát ngày tàu chạy thì các bước sau không còn đủ thời gian.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: tàu chạy ngày 20 thì booking phải có trong khoảng ngày 6 đến ngày 13."
+  },
+  {
+   "front": "Booking xác nhận cung cấp những thông tin nào để đi làm hàng?",
+   "back": "<ul><li>Tên tàu, số chuyến</li><li>Nơi lấy vỏ rỗng</li><li>Bãi hạ cảng</li><li>Các mốc giờ cắt (cut-off time)</li></ul>",
+   "extra": "Đây là các dữ kiện tác nghiệp, không phải thông tin thương mại: tài xế cần biết lấy vỏ ở đâu, hạ hàng ở bãi nào và phải xong trước mấy giờ. Mất booking là mất luôn các mốc giờ này.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: không có giờ cắt hạ cảng thì xe không biết phải giao container trước mấy giờ."
+  },
+  {
+   "front": "Booking xác nhận chứng minh điều gì với lô hàng?",
+   "back": "Hãng tàu đã giữ chỗ container và khoang tàu cho lô hàng.",
+   "extra": "Booking là xác nhận của hãng tàu, không phải đề nghị của người bán. Không có nó thì lô hàng chưa có chỗ trên tàu và không được hạ cảng.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: trình booking tại cổng cảng mới được đưa container vào bãi hạ."
+  },
+  {
+   "front": "Phiếu đóng gói được lập vào thời điểm nào?",
+   "back": "Khi hàng đã đóng xong vào thùng hoặc container và đã có số liệu cân đo thực tế, trước khi truyền tờ khai hải quan.",
+   "extra": "Phải cân đo thật vì phiếu đóng gói ghi số kiện, trọng lượng và thể tích có thật. Truyền tờ khai trước khi có số liệu đo thì tờ khai và phiếu đóng gói sẽ lệch nhau ngay từ đầu.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: đóng xong 1.250 thùng, cân được 9.000 kg rồi mới lập phiếu đóng gói."
+  },
+  {
+   "front": "Phiếu đóng gói ghi những số liệu nào?",
+   "back": "<ul><li>Số kiện</li><li>Trọng lượng tịnh (Net)</li><li>Trọng lượng cả bì (Gross)</li><li>Thể tích (CBM)</li></ul>",
+   "extra": "Bốn số liệu này là căn cứ để nhà xe xếp chuyến, hãng tàu tính cước và hải quan đối chiếu khi kiểm hóa. Ghi sai một số là cả ba bên làm sai theo.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: gross weight trên phiếu là con số hãng tàu dùng để tính cước và kiểm tra tải trọng."
+  },
+  {
+   "front": "Phiếu đóng gói phục vụ những bên nào?",
+   "back": "<ul><li>Nhà xe bố trí vận chuyển</li><li>Hãng tàu làm vận đơn</li><li>Hải quan đối chiếu khi kiểm hóa</li></ul>",
+   "extra": "Phiếu đóng gói là chứng từ nội bộ bị ba bên ngoài đọc: xe, tàu và hải quan. Vì vậy số kiện và trọng lượng trên đó phải khớp hóa đơn và vận đơn.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: hải quan kiểm hóa đếm thực tế rồi so với số kiện ghi trên phiếu đóng gói."
+  },
+  {
+   "front": "Hóa đơn thương mại được lập vào thời điểm nào?",
+   "back": "Song song cùng lúc với phiếu đóng gói, khi đã chốt xong số lượng hàng thực xuất.",
+   "extra": "Hai chứng từ này lập cùng lúc vì cùng dựa trên một số liệu duy nhất là lượng hàng thực xuất. Lập lệch thời điểm là hai chứng từ sẽ mang hai con số khác nhau.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: chốt 1.250 thùng thì phiếu đóng gói và hóa đơn cùng ghi 1.250 thùng."
+  },
+  {
+   "front": "Hóa đơn thương mại được dùng cho những việc gì?",
+   "back": "<ul><li>Khai báo hải quan xuất khẩu</li><li>Đòi tiền người mua</li><li>Làm căn cứ để người mua nộp thuế nhập khẩu</li></ul>",
+   "extra": "Hóa đơn là chứng từ tài chính chính thức nên vừa dùng trong nước để khai báo, vừa dùng với nước ngoài để thu tiền và tính thuế. Đây là lý do trị giá trên hóa đơn phải đúng.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: hải quan nước nhập khẩu lấy trị giá hóa đơn làm căn cứ tính thuế nhập khẩu."
+  },
+  {
+   "front": "Tờ khai hải quan xuất được lập khi nào?",
+   "back": "Sau khi đã có hóa đơn, phiếu đóng gói và booking, và phải hoàn tất thông quan trước giờ cắt máng tại cảng.",
+   "extra": "Tờ khai cần ba chứng từ kia làm đầu vào nên không thể lập sớm hơn. Giờ cắt máng là hạn cứng: thông quan xong sau mốc đó thì container không lên được tàu chuyến đã đặt.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: tờ khai phải thông quan xong trước giờ cắt máng mới được vào sổ tàu."
+  },
+  {
+   "front": "Tờ khai hải quan xuất được truyền lên hệ thống nào và để làm gì?",
+   "back": "Truyền lên VNACCS để xin phép Nhà nước cho hàng được xuất khẩu.",
+   "extra": "Tờ khai khai báo thông tin lô hàng, mã HS và trị giá lên hệ thống của cơ quan hải quan. Chỉ sau khi được chấp nhận thì hàng mới có tư cách xuất.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: tờ khai đã thông quan là điều kiện để cảng cho container vào sổ tàu."
+  },
+  {
+   "front": "Mã vạch thông quan được dùng để làm gì tại cảng?",
+   "back": "Làm thủ tục vào sổ tàu.",
+   "extra": "Vào sổ tàu là bước ghi container vào danh sách hàng của chuyến tàu. Không có mã vạch thông quan thì cảng không ghi nhận container thuộc chuyến đó.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: cảng quét mã vạch thông quan trước khi cho hạ container xuống bãi."
+  },
+  {
+   "front": "Vận đơn đường biển được phát hành khi nào?",
+   "back": "Sau khi hàng đã được xếp lên tàu (on board) hoặc ngay sau khi tàu rời cảng.",
+   "extra": "Vận đơn xác nhận hàng đã lên tàu nên không thể phát hành trước thời điểm đó. Đây là mốc muộn nhất trong bộ chứng từ và là điều kiện để C/O được cấp.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: hãng tàu phát hành B/L sau khi container đã xếp lên tàu."
+  },
+  {
+   "front": "Vận đơn đường biển có những chức năng nào?",
+   "back": "<ul><li>Biên lai xác nhận hãng tàu đã nhận hàng để chở</li><li>Bằng chứng người bán đã hoàn thành nghĩa vụ giao hàng</li><li>Chứng từ sở hữu để người mua nhận hàng ở cảng đích</li></ul>",
+   "extra": "Ba chức năng này là lý do vận đơn khác mọi chứng từ còn lại: nó vừa là biên lai, vừa là bằng chứng để đòi tiền, vừa là giấy tờ để lấy hàng. Ai giữ bộ gốc thì giữ quyền nhận hàng.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: người mua xuất trình bộ gốc B/L tại cảng đích mới được nhận hàng."
+  },
+  {
+   "front": "MSDS, kiểm dịch và hun trùng phải làm vào thời điểm nào?",
+   "back": "Trước khi hàng lên tàu.",
+   "extra": "Ba loại này chứng minh hàng đủ điều kiện an toàn để chở và được phép thông quan. Làm sau khi hàng đã lên tàu thì tàu đã chạy mà giấy phép chưa có.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: hàng gỗ phải hun trùng xong trước khi đóng container lên tàu."
+  },
+  {
+   "front": "Vì sao C/O thường được xin cấp sau khi tàu chạy?",
+   "back": "Vì hồ sơ xin cấp cần có vận đơn và tờ khai đã thông quan, mà hai chứng từ này chỉ có sau khi hàng lên tàu.",
+   "extra": "C/O không nằm trong nhóm chứng từ phải xong trước giờ cắt máng. Trình tự bị chặn bởi chính hồ sơ: chưa có B/L và tờ khai thông quan thì chưa nộp được.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: có B/L và tờ khai đã thông quan rồi mới nộp hồ sơ xin C/O."
+  },
+  {
+   "front": "C/O được dùng để làm gì cho người mua?",
+   "back": "Để người mua được giảm hoặc miễn thuế nhập khẩu tại nước đến theo hiệp định thương mại.",
+   "extra": "C/O chứng minh xuất xứ hàng hóa nên chỉ có giá trị khi hai nước có hiệp định ưu đãi. Người bán gửi C/O cho người mua để họ nộp kèm hồ sơ nhập khẩu.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: lô hàng đi nước có hiệp định thì C/O giúp người mua hưởng thuế ưu đãi."
+  },
+  {
+   "front": "Trong bộ 7 chứng từ xuất khẩu, chứng từ nào thực chất là một hóa đơn?",
+   "back": "Chỉ Commercial Invoice (hóa đơn thương mại).",
+   "extra": "Cách gọi chung là \"bộ chứng từ\" nhưng chỉ hóa đơn thương mại là hóa đơn. Năm chứng từ còn lại là hợp đồng, phiếu đóng gói, tờ khai và vận đơn — mỗi loại một chức năng khác hẳn.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: gọi phiếu đóng gói là hóa đơn là nhầm, vì nó không ghi giá trị để đòi tiền."
+  },
+  {
+   "front": "Bốn cột mốc thời gian để nhớ thứ tự 7 chứng từ xuất khẩu là gì?",
+   "back": "<ul><li>Chốt đơn và giữ chỗ: hợp đồng, booking</li><li>Đóng hàng và chốt số liệu: phiếu đóng gói, hóa đơn</li><li>Thông quan và lên tàu: tờ khai hải quan, vận đơn</li><li>Hoàn thiện giấy phép và ưu đãi: C/O, kiểm dịch, hun trùng, MSDS</li></ul>",
+   "extra": "Bốn cột mốc gom 7 chứng từ theo việc đang làm chứ không theo tên giấy tờ, nên không bị rối thứ tự. Mỗi cột mốc là một chặng của lô hàng, không phải một danh sách phải thuộc lòng.",
+   "source": "Bài giảng bộ chứng từ xuất khẩu — người dùng cung cấp",
+   "section": "CT",
+   "example": "Ví dụ: đang ở bước đóng hàng thì chỉ có phiếu đóng gói và hóa đơn, chưa đụng tới vận đơn."
+  }
+ ]
+}
