@@ -1,0 +1,65 @@
+{
+ "deck": "Logistics::Bee Academy::QT FCL::Xuất",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT01-02"
+ ],
+ "cards": [
+  {
+   "front": "Ở FCL xuất, thông báo cut-off nào được gửi cho khách?",
+   "back": "FCL (Full Container Load) — SI (Shipping Instruction), VGM (Verified Gross Mass) và CY (Container Yard)",
+   "extra": "Ba mốc này tương ứng ba việc phải chốt trước khi tàu chạy: chỉ dẫn giao hàng để làm vận đơn, khai trọng lượng để cảng xếp hàng, và giờ hạ bãi để container kịp xuống tàu. Gửi thông báo chung một lượt giúp khách thấy toàn bộ hạn chót trong một khung hình, thay vì nhận từng nhắc riêng và dễ bỏ sót mốc sớm nhất.",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Thông báo cut-off (SI, VGM, CY) cho Khách"
+   ],
+   "hash": "c08413914b247c7f319fe05349ed2e84"
+  },
+  {
+   "front": "Container được hạ bãi trước giờ cắt nào?",
+   "back": "Giờ cắt máng",
+   "extra": "Cảng chỉ nhận container đến trước giờ đóng sổ với tàu, sau mốc đó danh sách hàng đã chốt và không thể xếp thêm. Trễ giờ này thì container phải nằm bãi chờ chuyến sau, phát sinh phí lưu bãi tính theo ngày và bị hãng tàu thu phí hủy chỗ, nên đây là mốc cứng không thương lượng được.",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Hạ bãi trước giờ cắt máng"
+   ],
+   "hash": "39efd06e8ca369e80c466eb49100044e"
+  },
+  {
+   "front": "B/L được phát hành dưới những hình thức nào?",
+   "back": "B/L (Bill of Lading) gốc, Telex hoặc SWB (Sea Waybill)",
+   "extra": "Ba hình thức khác nhau ở cách chuyển giao quyền nhận hàng: bản gốc phải gửi chuyển phát và xuất trình khi nhận, telex giải phóng bằng điện nên nhanh hơn nhưng vẫn cần ngân hàng, còn sea waybill không phải chứng từ sở hữu nên hàng giao cho người ghi tên. Lựa chọn phụ thuộc việc có dùng thư tín dụng hay không.",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Phát hành B/L / Telex / SWB"
+   ],
+   "hash": "ecee53abfe22b62414e0961ea241cfed"
+  },
+  {
+   "front": "Ai nhận lệnh cấp container rỗng trong QT02?",
+   "back": "Cus (Customer Service) Sea",
+   "extra": "Booking được xác nhận thì hãng tàu mới phát hành phiếu cho phép lấy vỏ, và bộ phận dịch vụ khách hàng tuyến biển là đầu mối nhận rồi chuyển cho hiện trường đi kéo container về. Chậm bước này thì xe không có vỏ để đóng hàng, kéo theo trễ giờ hạ bãi dù hàng đã sẵn trong xưởng.",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Nhận lệnh cấp container rỗng"
+   ],
+   "hash": "9b3ec4fdb5cbf56a2ba024c0cbcf6813"
+  },
+  {
+   "front": "Pre-alert được gửi cho ai sau khi phát hành vận đơn?",
+   "back": "Agent đích",
+   "extra": "Đại lý đầu nhập cần thông tin trước khi tàu cập cảng để kịp làm thủ tục nhập, nộp chứng từ và sắp xếp giao hàng, nên thông báo được gửi đi ngay khi bộ chứng từ vừa hoàn tất. Gửi muộn khiến hàng đến mà chưa có người làm thủ tục, phát sinh phí lưu bãi và đọng container tại cảng.",
+   "source": "Bee Academy QT02 — PDF tr.1",
+   "section": "QT02",
+   "tokens": [
+    "Pre-alert cho agent đích"
+   ],
+   "hash": "390b0bcbf8ed003155a55208397f0970"
+  }
+ ]
+}

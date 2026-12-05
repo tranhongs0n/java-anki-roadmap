@@ -1,0 +1,65 @@
+{
+ "deck": "Logistics::Bee Academy::QT Đường bộ::Xuất",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT07-08"
+ ],
+ "cards": [
+  {
+   "front": "Đường bộ xuất tư vấn gì trước khi báo giá?",
+   "back": "Tuyến và cửa khẩu",
+   "extra": "Đường bộ có nhiều cửa khẩu với thời gian thông quan và loại hàng được phép khác nhau, nên tuyến và cửa khẩu quyết định cả thời gian lẫn chi phí trước khi báo giá. Ví dụ hàng nông sản đi Trung Quốc qua cửa khẩu có kiểm dịch thực vật sẽ mất thêm một ngày, nên giá phải tính theo tuyến đó chứ không theo tuyến nhanh hơn.",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Tư vấn tuyến, cửa khẩu & báo giá"
+   ],
+   "hash": "7c06762ff06b7bb5c21de7c8a7c1cbe0"
+  },
+  {
+   "front": "Xe lấy hàng ở đâu trong QT08?",
+   "back": "Kho khách",
+   "extra": "Lấy hàng tại kho khách là điểm khởi đầu của trách nhiệm vận chuyển, nên phải xác định rõ địa chỉ và điều kiện bốc xếp để tính đúng loại xe và thời gian. Ví dụ kho nằm trong hẻm nhỏ chỉ vào được xe tải một tấn, nên nếu đặt xe container sẽ phải trung chuyển thêm một lần và phát sinh chi phí.",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Xe đến kho Khách lấy hàng"
+   ],
+   "hash": "25088bcc2f9860a482bbd8de4bda40f9"
+  },
+  {
+   "front": "Thủ tục nào được làm tại bãi cửa khẩu?",
+   "back": "Xuất cảnh hàng và phương tiện",
+   "extra": "Xuất cảnh là thủ tục cho cả hàng và phương tiện, nên tại bãi cửa khẩu phải hoàn tất cả hai trước khi xe được phép qua biên giới. Ví dụ xe đủ giấy tờ nhưng hàng chưa được duyệt tờ khai xuất thì xe vẫn phải nằm lại bãi, và chi phí lưu bãi tính theo ngày.",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Thủ tục xuất cảnh hàng, phương tiện"
+   ],
+   "hash": "8fdd7fc809a3a056fbce223da0a5b437"
+  },
+  {
+   "front": "Hàng được bàn giao cho ai sau cửa khẩu?",
+   "back": "Đối tác nước nhập",
+   "extra": "Sau cửa khẩu, hàng đã rời khỏi phạm vi kiểm soát của nước xuất nên trách nhiệm chuyển sang bên nhập, và điểm chuyển giao này phải được ghi rõ trong hợp đồng. Ví dụ nếu hợp đồng giao tại cửa khẩu mà người bán vẫn tự ý chở tiếp sang kho bên kia, rủi ro phát sinh trên chặng đó vẫn thuộc về người bán.",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Bàn giao cho đối tác nước nhập"
+   ],
+   "hash": "70d308ff3932fb1f2c738627b6eef013"
+  },
+  {
+   "front": "Ai nhận POD trong đường bộ xuất?",
+   "back": "POD (Proof of Delivery) — Đối tác vận chuyển",
+   "extra": "Trên đường bộ, bên trực tiếp cầm lái và giao hàng tận nơi mới xác nhận được tình trạng hàng, nên biên nhận do họ ký là căn cứ để đóng trách nhiệm. Ví dụ nếu đối tác vận chuyển không ký biên nhận tại điểm giao thì mọi hư hỏng phát hiện sau đó đều bị quy cho họ, và việc đòi bồi thường trở nên khó khăn.",
+   "source": "Bee Academy QT08 — PDF tr.1",
+   "section": "QT08",
+   "tokens": [
+    "Nhận POD từ đối tác"
+   ],
+   "hash": "59522b262753471f0fba061d425ccafd"
+  }
+ ]
+}

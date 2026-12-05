@@ -1,0 +1,65 @@
+{
+ "deck": "Logistics::Bee Academy::QT Air::Xuất",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT05-06"
+ ],
+ "cards": [
+  {
+   "front": "Trước khi đặt chỗ air xuất phải kiểm tra gì?",
+   "back": "Hàng đặc biệt: DG (Dangerous Goods), pin",
+   "extra": "Hàng nguy hiểm và pin có quy định riêng về đóng gói, nhãn và chấp nhận của hãng bay, nên phải xác định trước khi giữ chỗ vì đặt xong mới phát hiện thì không hủy được. Ví dụ một lô pin lithium đặt chỗ theo hàng thường sẽ bị chặn tại ga, và hãng bay có thể phạt cả lô vì khai sai tính chất hàng.",
+   "source": "Bee Academy QT06 — PDF tr.1",
+   "section": "QT06",
+   "tokens": [
+    "Kiểm tra hàng đặc biệt (DG, pin)"
+   ],
+   "hash": "5ad69d85cf0fe6b4395a97052cdd2ad6"
+  },
+  {
+   "front": "Hàng được giao vào đâu trong air xuất?",
+   "back": "Ga hàng hóa",
+   "extra": "Sân bay chỉ nhận hàng tại khu vực xếp dỡ hàng hóa có cân, soi chiếu và kho riêng, nên hàng phải được đưa tới đúng địa chỉ đó chứ không phải nhà ga hành khách. Ví dụ tài xế chở hàng tới sân bay nhưng vào nhầm cổng khách sẽ bị chặn và phải vòng lại khu hàng hóa, làm trễ chuyến đã đặt.",
+   "source": "Bee Academy QT06 — PDF tr.1",
+   "section": "QT06",
+   "tokens": [
+    "Xe tải giao hàng vào ga hàng hóa"
+   ],
+   "hash": "fdad3db376c0cc4b85938c418f540c8c"
+  },
+  {
+   "front": "Chứng từ an ninh nào được làm tại ga?",
+   "back": "Cân đo, soi chiếu an ninh",
+   "extra": "Việc cân đo xác định cước và trọng lượng tính toán, còn soi chiếu xác nhận hàng không chứa vật cấm, nên cả hai phải hoàn tất trước khi hàng được nhận vào kho bay. Ví dụ một kiện hàng bị phát hiện chứa bình xịt khi soi chiếu sẽ bị loại khỏi chuyến, dù giấy tờ và cước đã hoàn tất.",
+   "source": "Bee Academy QT06 — PDF tr.1",
+   "section": "QT06",
+   "tokens": [
+    "Cân đo, soi chiếu an ninh"
+   ],
+   "hash": "2c4e2428b8ccc0b0920a41b58dff1558"
+  },
+  {
+   "front": "MAWB và HAWB được phát hành khi nào?",
+   "back": "Sau thông quan, trước khi giao chứng từ cho hãng bay",
+   "extra": "Vận đơn chỉ được phát hành khi hàng đã được thông quan và số liệu cân đo đã chốt, nên hai việc này phải xong trước khi chứng từ được chuyển cho hãng bay để xếp hàng. Ví dụ nếu phát hành vận đơn trước khi thông quan mà tờ khai bị sửa trọng lượng, vận đơn phải hủy và phát hành lại, mất thêm một ngày.",
+   "source": "Bee Academy QT06 — PDF tr.1",
+   "section": "QT06",
+   "tokens": [
+    "Phát hành MAWB, HAWB"
+   ],
+   "hash": "c31f41ce11a08ebb830942661e50524f"
+  },
+  {
+   "front": "Ai nhận POD trong air xuất?",
+   "back": "POD (Proof of Delivery) — Agent đích",
+   "extra": "Bên nhận hàng tại điểm đích ký xác nhận đã nhận đủ và đúng tình trạng, nên tờ này là căn cứ duy nhất để đóng trách nhiệm của người vận chuyển và mở khiếu nại nếu có. Ví dụ nếu đại lý đích không ký thì hãng bay vẫn coi hàng chưa giao, và người gửi không thể chứng minh mình đã hoàn thành nghĩa vụ.",
+   "source": "Bee Academy QT06 — PDF tr.1",
+   "section": "QT06",
+   "tokens": [
+    "Nhận POD từ agent"
+   ],
+   "hash": "e2e0127e1fbd2bc6a71b8df85b8f09b0"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "deck": "Logistics::Bee Academy::QT LCL::Xuất",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT03-04"
+ ],
+ "cards": [
+  {
+   "front": "Booking LCL xuất được đặt với ai?",
+   "back": "LCL (Less than Container Load) — Co-loader hoặc NVOCC (Non-Vessel Operating Common Carrier)",
+   "extra": "LCL phải gom nhiều chủ hàng vào một container nên không thể đặt trực tiếp với hãng tàu, phải qua bên đã có hợp đồng thuê container và giấy phép gom hàng. Co-loader và NVOCC đóng vai đó, phát hành vận đơn riêng cho từng lô. Kiện hàng hai khối đi Nhật phải mua chỗ của co-loader, giá tính theo mét khối.",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Đặt chỗ với co-loader / NVOCC"
+   ],
+   "hash": "66388dd1454817b2f02f109ee8a46966"
+  },
+  {
+   "front": "Hạn nào được thông báo cho khách trong LCL xuất?",
+   "back": "LCL (Less than Container Load) — Hạn giao hàng vào CFS (Container Freight Station)",
+   "extra": "Hạn giao vào CFS là mốc thời gian quan trọng nhất với khách lẻ vì trễ hạn này là mất chuyến, không phải chỉ chậm vài ngày, do container phải đóng và cắt máng theo lịch tàu. Vì vậy hạn này phải thông báo sớm và rõ. Khách giao muộn nửa ngày có thể phải chờ chuyến sau cả tuần, phát sinh phí lưu kho tại CFS.",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Thông báo hạn giao hàng vào CFS"
+   ],
+   "hash": "8cae128cb29c63765fd18b04d53636af"
+  },
+  {
+   "front": "Ở kho CFS, hàng được làm gì trước khi thông quan?",
+   "back": "CFS (Container Freight Station) — Nhập kho, cân đo, kiểm đếm",
+   "extra": "Việc cân đo và kiểm đếm tại CFS vừa xác lập số liệu tính cước cho lô LCL vừa tạo bằng chứng về tình trạng hàng trước khi đóng container, nên là cơ sở phân định trách nhiệm nếu hàng hư hoặc thiếu về sau. Hàng thiếu một kiện phát hiện tại cảng đến mà biên bản CFS ghi đủ là bên vận chuyển phải bồi thường.",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Nhập kho, cân đo, kiểm đếm"
+   ],
+   "hash": "922df0c7dbfe3e7f96bd9b74cbcf2373"
+  },
+  {
+   "front": "CFS đóng ghép container ở bước nào?",
+   "back": "CFS (Container Freight Station) — Sau thông quan, trước khi gửi SI (Shipping Instruction)",
+   "extra": "Thứ tự này bắt buộc vì chỉ hàng đã thông quan mới được đóng vào container xuất khẩu, còn SI phải dựa trên số liệu container thực tế đã đóng để khai đúng số vận đơn và số kiện. Đảo thứ tự là khai sai. Gửi SI trước khi đóng container dễ dẫn tới chênh lệch số kiện, phải sửa đổi vận đơn và phát sinh phí.",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "CFS đóng ghép container"
+   ],
+   "hash": "6233352a2e075053554529ec626d85be"
+  },
+  {
+   "front": "HBL được phát hành dưới hình thức nào trong LCL xuất?",
+   "back": "LCL (Less than Container Load) — HBL (House Bill of Lading) / Telex / SWB (Sea Waybill)",
+   "extra": "Ba hình thức khác nhau ở mức độ chuyển nhượng được: vận đơn gốc có thể lưu ký để kiểm soát hàng, telex giải phóng bằng điện, còn sea waybill không lưu ký nên hàng giao thẳng cho người nhận ghi tên. Hàng LCL đi châu Âu thường dùng telex cho nhanh, còn lô lớn bán qua ngân hàng phải dùng vận đơn gốc.",
+   "source": "Bee Academy QT04 — PDF tr.1",
+   "section": "QT04",
+   "tokens": [
+    "Phát hành HBL / Telex / SWB"
+   ],
+   "hash": "75d43391009ec539c0d44364b7df2de1"
+  }
+ ]
+}

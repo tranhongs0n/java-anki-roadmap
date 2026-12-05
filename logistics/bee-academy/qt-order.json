@@ -1,0 +1,58 @@
+{
+ "Logistics::Bee Academy::QT FCL::Nhập": [
+  "Ở FCL nhập full service, ai nhận pre-alert từ agent?",
+  "D/O hoặc EDO được lấy sau bước nào?",
+  "Ai làm thủ tục tại cảng (gate in/out, EIR) trong FCL nhập?",
+  "Điểm kiểm soát quan trọng đầu tiên của QT01 là gì?",
+  "Thời gian tham khảo để làm tờ khai và thông quan là bao lâu?"
+ ],
+ "Logistics::Bee Academy::QT FCL::Xuất": [
+  "Ở FCL xuất, thông báo cut-off nào được gửi cho khách?",
+  "Container được hạ bãi trước giờ cắt nào?",
+  "B/L được phát hành dưới những hình thức nào?",
+  "Ai nhận lệnh cấp container rỗng trong QT02?",
+  "Pre-alert được gửi cho ai sau khi phát hành vận đơn?"
+ ],
+ "Logistics::Bee Academy::QT LCL::Nhập": [
+  "LCL nhập được báo giá theo đơn vị nào?",
+  "Booking LCL nhập được đặt với ai?",
+  "D/O trong LCL nhập được lấy theo gì?",
+  "Hàng LCL nhập được nhận tại đâu?",
+  "Phí nào cộng thêm vào local charges ở LCL nhập?"
+ ],
+ "Logistics::Bee Academy::QT LCL::Xuất": [
+  "Booking LCL xuất được đặt với ai?",
+  "Hạn nào được thông báo cho khách trong LCL xuất?",
+  "Ở kho CFS, hàng được làm gì trước khi thông quan?",
+  "CFS đóng ghép container ở bước nào?",
+  "HBL được phát hành dưới hình thức nào trong LCL xuất?"
+ ],
+ "Logistics::Bee Academy::QT Air::Nhập": [
+  "Air nhập được báo giá dựa trên gì?",
+  "Pre-alert air nhập gồm chứng từ gì?",
+  "Phí nào được thanh toán sau thông báo hàng đến?",
+  "Kiểm hóa được thực hiện khi nào?",
+  "Hàng air nhập được làm thủ tục nhận tại đâu?"
+ ],
+ "Logistics::Bee Academy::QT Air::Xuất": [
+  "Trước khi đặt chỗ air xuất phải kiểm tra gì?",
+  "Hàng được giao vào đâu trong air xuất?",
+  "Chứng từ an ninh nào được làm tại ga?",
+  "MAWB và HAWB được phát hành khi nào?",
+  "Ai nhận POD trong air xuất?"
+ ],
+ "Logistics::Bee Academy::QT Đường bộ::Nhập": [
+  "Đường bộ nhập bắt đầu bằng đặt xe với ai?",
+  "Tờ khai nhập khẩu đường bộ được làm sau bước nào?",
+  "Kiểm hóa diễn ra ở đâu trong đường bộ nhập?",
+  "Hàng được chuyển tải khi nào?",
+  "Phí nào được thanh toán trước khi nhận hàng?"
+ ],
+ "Logistics::Bee Academy::QT Đường bộ::Xuất": [
+  "Đường bộ xuất tư vấn gì trước khi báo giá?",
+  "Xe lấy hàng ở đâu trong QT08?",
+  "Thủ tục nào được làm tại bãi cửa khẩu?",
+  "Hàng được bàn giao cho ai sau cửa khẩu?",
+  "Ai nhận POD trong đường bộ xuất?"
+ ]
+}

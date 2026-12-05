@@ -1,0 +1,45 @@
+{
+ "lessons": {
+  "java-variables-basics": {
+   "cards": 3,
+   "weak": [],
+   "check_fails": 0,
+   "updated": "2026-12-04"
+  }
+ },
+ "checks": [],
+ "card_feedback": [
+  {
+   "note": 1796014546639,
+   "feedback": "Q: can LLM auto-generate keywords and find images? (answered: yes via Wikimedia Commons; not built)"
+  },
+  {
+   "note": 1796014546774,
+   "feedback": "Explanations must be meaningful -> G12, DEM/DET Extra rewritten"
+  },
+  {
+   "note": 1796101154515,
+   "feedback": "Suspected duplicate -> dedupe.py gate; roll-up of 3 per-fee cards, left for user decision"
+  },
+  {
+   "note": 1796384519816,
+   "feedback": "Bước 8 = magic number -> G13; abbreviations in own field as table -> Abbr field (G14)"
+  },
+  {
+   "note": 1796384535157,
+   "feedback": "Wants example -> G15; card was a duplicate of 1796014546642, merged there"
+  },
+  {
+   "note": 1796014546642,
+   "feedback": "No 'số minh họa' note in Example -> removed; G15 updated"
+  },
+  {
+   "note": 1796101154515,
+   "feedback": "Duplicate? delete younger; Extra must add info -> roll-up deleted; G12+/G16+"
+  },
+  {
+   "note": 1796384519816,
+   "feedback": "Too much info, split; Abbr table lower + transparent -> split into Kế toán/Cus cards (new 1796432627022); template moved"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "deck": "Logistics::Bee Academy::QT Air::Nhập",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT05-06"
+ ],
+ "cards": [
+  {
+   "front": "Air nhập được báo giá dựa trên gì?",
+   "back": "Trọng lượng tính cước",
+   "extra": "Vì khoang máy bay chật và chi phí chuyến bay tính theo không gian chiếm chỗ, nên hãng so trọng lượng thực với trọng lượng quy đổi từ thể tích để lấy con số lớn hơn làm cơ sở tính tiền. Hệ quả là hàng cồng kềnh nhẹ như gối hay thùng xốp vẫn bị tính cao, nên đóng gói chặt là cách giảm cước hiệu quả nhất.",
+   "source": "Bee Academy QT05 — PDF tr.1",
+   "section": "QT05",
+   "tokens": [
+    "Tính trọng lượng tính cước & báo giá"
+   ],
+   "hash": "b5fc2ba6a20ec05466ac71ea3cae953a"
+  },
+  {
+   "front": "Pre-alert air nhập gồm chứng từ gì?",
+   "back": "MAWB và HAWB",
+   "extra": "Vì MAWB do hãng bay phát hành cho cả lô hàng gộp còn HAWB do người gom hàng phát hành cho từng lô nhỏ bên trong, nên phải có cả hai mới đối chiếu được lô nào thuộc chuyến nào. Thiếu một trong hai, bên nhận không xác định được kiện hàng của mình nằm ở đâu trong lô tổng và không làm được thủ tục.",
+   "source": "Bee Academy QT05 — PDF tr.1",
+   "section": "QT05",
+   "tokens": [
+    "Nhận Pre-alert (MAWB, HAWB)"
+   ],
+   "hash": "ba2df54453ff391fb66c94b91549c232"
+  },
+  {
+   "front": "Phí nào được thanh toán sau thông báo hàng đến?",
+   "back": "Phí ga hàng hóa",
+   "extra": "Vì phí ga chỉ phát sinh khi hàng thực sự vào kho sân bay và được lưu giữ chờ thông quan, nên nó được tính sau khi có thông báo hàng đến chứ không nằm trong báo giá ban đầu. Hệ quả là chi phí nhập hàng thực tế thường cao hơn con số đã báo, và phần chênh chủ yếu đến từ số ngày hàng nằm kho.",
+   "source": "Bee Academy QT05 — PDF tr.1",
+   "section": "QT05",
+   "tokens": [
+    "Thanh toán phí ga hàng hóa"
+   ],
+   "hash": "22bd538e5e704d8591425acb75f34ed7"
+  },
+  {
+   "front": "Kiểm hóa được thực hiện khi nào?",
+   "back": "Khi luồng đỏ",
+   "extra": "Vì kiểm hóa là việc mở kiện để đối chiếu thực tế với khai báo, nên nó chỉ được lệnh khi hệ thống phân luồng thấy dấu hiệu rủi ro về thuế, mã hàng hoặc giấy phép. Luồng xanh và vàng cho qua mà không mở hàng, nên phần lớn lô hàng không bị kiểm và thời gian thông quan phụ thuộc vào việc bị rơi vào luồng nào.",
+   "source": "Bee Academy QT05 — PDF tr.1",
+   "section": "QT05",
+   "tokens": [
+    "Kiểm hóa (nếu luồng đỏ)"
+   ],
+   "hash": "c00ce3e981713f7832f7f9cc46c829af"
+  },
+  {
+   "front": "Hàng air nhập được làm thủ tục nhận tại đâu?",
+   "back": "Kho sân bay / ga hàng hóa",
+   "extra": "Vì hàng bay tới sân bay đích được hạ xuống kho của hãng hoặc của đơn vị phục vụ mặt đất, nên mọi thủ tục nhận hàng như xuất trình vận đơn, nộp phí và lấy hàng đều diễn ra tại đó. Hệ quả là chi phí lưu kho bắt đầu tính từ ngày hàng vào kho, nên chậm làm thủ tục là chậm theo từng ngày tiền.",
+   "source": "Bee Academy QT05 — PDF tr.1",
+   "section": "QT05",
+   "tokens": [
+    "Làm thủ tục nhận hàng tại kho"
+   ],
+   "hash": "c73b37cffd89b91bce2bbfafa38fa2d3"
+  }
+ ]
+}

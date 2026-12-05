@@ -1,0 +1,66 @@
+{
+ "deck": "Logistics::Bee Academy::QT FCL::Nhập",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT01-02"
+ ],
+ "cards": [
+  {
+   "front": "Ở FCL nhập full service, ai nhận pre-alert từ agent?",
+   "back": "FCL (Full Container Load) — Cus (Customer Service) Sea",
+   "extra": "Pre-alert là thông báo trước khi tàu đến, do agent ở đầu đi gửi cho đối tác ở đầu đến, và bộ phận chăm sóc khách hàng đường biển là nơi tiếp nhận để chuẩn bị hồ sơ. Nếu thông tin này không đến đúng người, các bước sau như lấy D/O và làm tờ khai sẽ khởi động muộn.",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Nhận Pre-alert từ Agent"
+   ],
+   "hash": "0ac54ee59e1c5a1e6d5518283c1db279"
+  },
+  {
+   "front": "D/O hoặc EDO được lấy sau bước nào?",
+   "back": "EDO (Electronic Delivery Order) — D/O (Delivery Order) — Sau Arrival Notice và thanh toán local charges",
+   "extra": "D/O chỉ được phát hành sau khi hãng tàu xác nhận tàu đã đến và chủ hàng đã thanh toán xong các khoản phí địa phương, vì đây là lệnh giải phóng hàng chứ không phải giấy báo. Chậm thanh toán một khoản phí nhỏ cũng đủ để giữ container lại bãi thêm vài ngày.",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Nhận Arrival Notice",
+    "Thanh toán local charges"
+   ],
+   "hash": "b9188bfb10186918cc52257b5b76538c"
+  },
+  {
+   "front": "Ai làm thủ tục tại cảng (gate in/out, EIR) trong FCL nhập?",
+   "back": "FCL (Full Container Load) — EIR (Equipment Interchange Receipt) — OPS (Operations)/Cảng",
+   "extra": "EIR là biên bản bàn giao thiết bị ghi tình trạng container và số seal tại cổng, nên phải do bộ phận vận hành hoặc cảng lập ngay khi xe qua cổng. Thiếu EIR, mọi tranh chấp về hư hỏng container phát sinh sau đó đều không có căn cứ phân định trách nhiệm.",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Làm thủ tục tại cảng (Gate in/out, EIR)"
+   ],
+   "hash": "5c68b957dd6f84fd5b31ac312919ad33"
+  },
+  {
+   "front": "Điểm kiểm soát quan trọng đầu tiên của QT01 là gì?",
+   "back": "Báo giá đúng, đủ điều kiện",
+   "extra": "Báo giá là điểm kiểm soát đầu tiên vì mọi chi phí về sau đều bị khóa theo các điều kiện ghi trong đó, từ loại cước, phụ phí đến thời hạn miễn lưu bãi. Một báo giá thiếu điều kiện sẽ khiến doanh nghiệp phải gánh phần chênh lệch mà không thể thu lại từ khách.",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "Báo giá đúng, đủ điều kiện"
+   ],
+   "hash": "f290b09a2ec29c19c244dd7b2354e65d"
+  },
+  {
+   "front": "Thời gian tham khảo để làm tờ khai và thông quan là bao lâu?",
+   "back": "1–2 ngày, tùy phân luồng",
+   "extra": "Thời gian này gồm khai báo, chờ hệ thống phân luồng và xử lý của cơ quan hải quan, trong đó luồng đỏ phải kiểm tra thực tế nên kéo dài hơn luồng xanh. Lập kế hoạch lấy hàng mà không chừa đủ thời gian này thường dẫn đến phí lưu bãi phát sinh ngoài dự kiến.",
+   "source": "Bee Academy QT01 — PDF tr.1",
+   "section": "QT01",
+   "tokens": [
+    "1 – 2 ngày (tùy phân luồng)"
+   ],
+   "hash": "5932047e88feec499d07d7309525f1db"
+  }
+ ]
+}

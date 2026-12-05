@@ -1,0 +1,66 @@
+{
+ "deck": "Logistics::Bee Academy::QT Đường bộ::Nhập",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT07-08"
+ ],
+ "cards": [
+  {
+   "front": "Đường bộ nhập bắt đầu bằng đặt xe với ai?",
+   "back": "Đối tác nước xuất",
+   "extra": "Vì xe phải do bên bán thuê tại nước xuất và chạy tới cửa khẩu, nên việc đặt xe được thực hiện với đối tác ở đầu bên kia trước khi hàng lên đường. Hệ quả là thông tin về biển số, tên tài xế và thời điểm tới cửa khẩu phải được chuyển trước, nếu không hàng sẽ nằm chờ và phát sinh phí lưu bãi.",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Đặt xe với đối tác nước xuất"
+   ],
+   "hash": "8cd517cdc869405c68ae07421363c1cb"
+  },
+  {
+   "front": "Tờ khai nhập khẩu đường bộ được làm sau bước nào?",
+   "back": "Sau khi kiểm tra chứng từ tại cửa khẩu",
+   "extra": "Vì tờ khai phải dựa trên chứng từ đã được đối chiếu với hàng thực tế tại cửa khẩu, nên nó được lập sau bước kiểm tra chứ không trước. Làm khai trước khi có kết quả kiểm tra thường dẫn tới phải khai lại, và mỗi lần khai lại là thêm thời gian lẫn chi phí.",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Kiểm tra chứng từ",
+    "Làm tờ khai nhập khẩu"
+   ],
+   "hash": "9bc9bef7682901eacda65b3e60d17673"
+  },
+  {
+   "front": "Kiểm hóa diễn ra ở đâu trong đường bộ nhập?",
+   "back": "Tại bãi, nếu có",
+   "extra": "Vì hàng đường bộ thường được dỡ xuống bãi để chờ thông quan hoặc chuyển xe, nên việc kiểm tra thực tế diễn ra ngay tại bãi nếu cơ quan hải quan yêu cầu. Nhờ vậy hàng không phải quay lại kho mà vẫn được đối chiếu, nhưng cũng buộc chủ hàng phải có mặt hoặc uỷ quyền để mở kiện đúng lúc.",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Kiểm hóa tại bãi (nếu có)"
+   ],
+   "hash": "d2126d33da14498323fec563211fb280"
+  },
+  {
+   "front": "Hàng được chuyển tải khi nào?",
+   "back": "Khi cần sang xe Việt Nam",
+   "extra": "Vì xe nước ngoài không được chạy sâu vào nội địa, nên hàng phải được sang xe Việt Nam tại cửa khẩu hoặc bãi gần đó để tiếp tục chặng đường. Mỗi lần sang xe là một lần bốc dỡ, nên hàng dễ xước hoặc vỡ và cần được đóng gói chắc cùng biên bản bàn giao rõ ràng.",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Chuyển tải sang xe Việt Nam (nếu cần)"
+   ],
+   "hash": "e6094cfeedf4bb3a1805582033ee6c8e"
+  },
+  {
+   "front": "Phí nào được thanh toán trước khi nhận hàng?",
+   "back": "Phí bãi và cửa khẩu",
+   "extra": "Vì bãi và cửa khẩu thu tiền theo thời gian hàng lưu lại chứ không theo giá trị lô hàng, nên khoản này phải trả trước khi hàng được phép rời khỏi khu vực kiểm soát. Hệ quả là hàng càng nằm lâu chờ thủ tục thì chi phí càng tăng, và chậm một ngày có thể tốn hơn cả tiền chênh lệch cước vận tải.",
+   "source": "Bee Academy QT07 — PDF tr.1",
+   "section": "QT07",
+   "tokens": [
+    "Thanh toán phí bãi, cửa khẩu"
+   ],
+   "hash": "d25c90f1c257825a5a006482c14a891e"
+  }
+ ]
+}

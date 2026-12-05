@@ -1,0 +1,128 @@
+{
+ "deck": "Logistics::Bee Academy::P03 Vận hành lô xuất::05 Lấy rỗng nội địa đầu xuất",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::P03",
+  "topic::lay-rong-noi-dia"
+ ],
+ "cards": [
+  {
+   "front": "Lấy rỗng là gì?",
+   "back": "Nghiệp vụ điều xe đầu kéo đến depot nhận vỏ container rỗng mang về kho người bán đóng hàng",
+   "extra": "Lấy rỗng là chặng đầu của lô FCL xuất, nằm trước khi đóng hàng: xe đầu kéo đến depot của hãng tàu nhận vỏ container rỗng rồi chở về kho người bán. Chặng này quyết định toàn bộ tiến độ phía sau, vì vỏ chậm thì đóng hàng chậm, cắt máng chậm và có thể lỡ giờ cắt của tàu. Chi phí phát sinh chủ yếu là phí nâng hạ tại depot và cước xe chặng rỗng.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "6a87b41d6286822686661c19cc7aea63"
+  },
+  {
+   "front": "Lệnh cấp rỗng được hãng tàu cấp sau khi có gì?",
+   "back": "Booking Confirmation",
+   "extra": "Lệnh cấp rỗng chỉ được hãng tàu phát hành sau khi có Booking Confirmation, tức chuyến và chỗ trên tàu đã được xác nhận. Trước mốc đó không depot nào giao vỏ, vì hãng tàu phải biết container lấy đi sẽ xếp lên tàu nào và ngày nào. Vì vậy mọi kế hoạch điều xe lấy rỗng đều phải chờ booking được xác nhận trước.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "cc41ff4e1a91168b620e5a9ee67d7e94"
+  },
+  {
+   "front": "Tài xế mang gì đến depot để nhận vỏ rỗng?",
+   "back": "Lệnh cấp rỗng hoặc mã lấy rỗng điện tử",
+   "extra": "Tài xế chỉ được cấp vỏ khi xuất trình lệnh cấp rỗng hoặc mã lấy rỗng điện tử do hãng tàu phát hành, khớp với số container và số booking. Thiếu chứng từ này depot từ chối giao, và xe phải quay về tay không dù đã mất cả buổi chờ. Nhiều hãng tàu nay dùng mã điện tử thay giấy, nên tài xế phải nhận mã từ điều phối trước khi xuất phát.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "385db972b1b05862277bd9eaf88f8b0b"
+  },
+  {
+   "front": "Tại depot, tài xế đóng khoản phí nào để xin cấp vỏ?",
+   "back": "Phí nâng hạ tại bãi",
+   "extra": "Tại depot, tài xế đóng phí nâng hạ (LoLo) để xe nâng hoặc cẩu nhấc vỏ rỗng từ bãi đặt lên rơ-moóc. Khoản này trả cho depot chứ không phải hãng tàu, và thu ngay tại cửa bãi; không đóng thì vỏ không được hạ xuống xe. Với lô nhỏ, phí này cố định theo container nên càng chia nhỏ lô thì tỷ trọng trên mỗi tấn hàng càng cao.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "a1d59f4d6178fd44e49caacae3356bec"
+  },
+  {
+   "front": "Trước khi xe cẩu hạ vỏ lên rơ-moóc, tài xế phải làm gì?",
+   "back": "Kiểm tra chất lượng vỏ container",
+   "extra": "Trước khi cho xe cẩu hạ vỏ lên rơ-moóc, tài xế phải kiểm tra chất lượng vỏ, vì một khi vỏ đã nằm trên xe và rời bãi thì mọi hư hỏng phát hiện sau đó đều bị quy cho người nhận vỏ. Đây là điểm kiểm soát cuối cùng còn quyền từ chối; kiểm tra sau khi đã đóng hàng thì phải dỡ hàng ra, tốn gấp nhiều lần thời gian và chi phí.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "56db422a4bb20ac92ca9ae22d22017f6"
+  },
+  {
+   "front": "Vỏ container rỗng cần kiểm tra những lỗi nào trước khi nhận?",
+   "back": "Thủng, dột nước, móp méo nặng, sàn bẩn, mùi lạ",
+   "extra": "Vỏ rỗng phải được soi kỹ năm nhóm lỗi: thủng thành hoặc nóc, dột nước, móp méo khung nặng làm container không khít, sàn bẩn còn dầu hoặc cát, và mùi lạ từ hàng trước. Mỗi lỗi ứng với một rủi ro riêng — dột làm hỏng hàng khô, sàn bẩn làm bẩn hàng dệt, mùi lạ làm nhiễm mùi thực phẩm. Đây cũng là căn cứ để từ chối nhận vỏ ngay tại bãi.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "902ecfede8b4ca16595574119246fc3e"
+  },
+  {
+   "front": "Nếu vỏ rỗng bị lỗi, tài xế phải làm gì?",
+   "back": "Yêu cầu đổi vỏ khác ngay tại bãi",
+   "extra": "Nếu vỏ có lỗi, tài xế yêu cầu depot đổi vỏ khác ngay tại bãi, trước khi rời cổng. Đổi tại chỗ chỉ mất thêm ít phút và không phát sinh cước xe, vì xe vẫn đang trong bãi. Rời bãi rồi mới phát hiện thì phải chạy về, làm thủ tục đổi, chạy lại kho — chi phí và thời gian gấp nhiều lần, chưa kể có thể lỡ giờ cắt của tàu.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "1b3763ee24138f3f6bf2fbd9e2021fdd"
+  },
+  {
+   "front": "Vì sao phải đổi vỏ lỗi ngay tại bãi?",
+   "back": "Tránh bị hãng tàu phạt tiền sửa chữa sau này hoặc làm hỏng hàng bên trong",
+   "extra": "Đổi vỏ lỗi ngay tại bãi để tránh hai khoản thiệt hại: hãng tàu thu tiền sửa chữa hư hỏng phát hiện khi nhận lại vỏ, và hàng bên trong bị hỏng do dột hoặc nhiễm bẩn. Cả hai đều bị quy cho người đang giữ vỏ, tức chủ hàng hoặc forwarder. Một vết thủng nhỏ phát hiện muộn có thể dẫn tới toàn bộ lô hàng bị từ chối, nhất là hàng thực phẩm.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "7f896652083caa73b3c450e7e12a3ad4"
+  },
+  {
+   "front": "LoLo là viết tắt của gì?",
+   "back": "Lift-on / Lift-off",
+   "extra": "LoLo là viết tắt của Lift-on / Lift-off — phương thức xếp dỡ container bằng cẩu nâng từ trên xuống thay vì xe tự chạy lên tàu (RoRo). Mọi container trong lô FCL đều qua hai lần LoLo: một lần lấy vỏ rỗng tại depot và một lần hạ container có hàng xuống bãi cảng. Vì là thao tác cẩu, phí LoLo tính theo container chứ không theo khối lượng hàng.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "56706b24af2810310f853ff6a411ad87"
+  },
+  {
+   "front": "Phí LoLo lúc lấy rỗng trả cho ai và để làm gì?",
+   "back": "Trả cho depot hoặc cảng để dùng xe nâng/cẩu đặt vỏ rỗng lên đầu kéo",
+   "extra": "Phí LoLo lúc lấy rỗng trả cho depot hoặc cảng để dùng xe nâng hay cẩu đặt vỏ rỗng từ bãi lên đầu kéo. Đây là chi phí thao tác thiết bị, không phải cước vận chuyển, nên không phụ thuộc quãng đường. Nó xuất hiện hai lần trong một lô FCL (lấy rỗng và hạ bãi), nên khi tính giá thành chặng, phải cộng đủ cả hai lần mới đúng.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "71381b668ca8e0b3b9a33b2abd52980c"
+  },
+  {
+   "front": "Phí LoLo lúc hạ bãi xuất dùng để làm gì?",
+   "back": "Nhấc container đã có hàng từ xe xuống bãi cảng",
+   "extra": "Phí LoLo lúc hạ bãi xuất dùng để cẩu container đã đóng hàng từ rơ-moóc xuống bãi cảng, chuẩn bị xếp lên tàu. Đây là lần LoLo thứ hai của lô, sau lần lấy vỏ rỗng tại depot. Nếu hạ bãi trễ giờ cắt, container bị đẩy sang chuyến sau và phát sinh lưu bãi, nên khoản phí nhỏ này thường gắn với rủi ro lỡ tàu lớn hơn nhiều lần giá trị của nó.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "de0d153b362261021e42f0df4064a661"
+  },
+  {
+   "front": "Lấy rỗng khác phí nâng hạ ở điểm nào?",
+   "back": "Lấy rỗng là công đoạn xe đi nhận vỏ; phí nâng hạ là khoản trả cho depot/cảng để nhấc vỏ",
+   "extra": "Hai khái niệm khác bản chất: lấy rỗng là công đoạn nghiệp vụ chỉ việc xe đi nhận vỏ container, còn phí nâng hạ là khoản tiền trả cho depot hoặc cảng để nhấc vỏ bằng thiết bị. Một lô xuất có hai lần nâng hạ nhưng chỉ một lần lấy rỗng. Nhầm hai khái niệm này khi báo giá dẫn tới thiếu chi phí, vì phí nâng hạ xuất hiện ở cả hai đầu của chặng.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "f5fed277a6c8c8753eb98cf9fc76ff9d"
+  },
+  {
+   "front": "Sau khi lấy rỗng, xe chở vỏ đi đâu và để làm gì?",
+   "back": "Về kho người bán để bốc hàng và bấm seal",
+   "extra": "Sau khi lấy rỗng, xe chở vỏ về kho người bán để bốc hàng lên và bấm seal niêm phong. Seal chỉ được bấm sau khi đóng hàng xong và đã kiểm đếm đủ số kiện, vì số seal sẽ ghi lên vận đơn và tờ khai. Bấm seal sai hoặc bấm lại làm số seal lệch giữa chứng từ và container, khiến hải quan đầu nhập kiểm tra và hàng có thể bị giữ lại.",
+   "source": "Bee Academy P03 — Lấy rỗng nội địa đầu xuất (slide/quy trình lấy rỗng)",
+   "section": "P03",
+   "tokens": [],
+   "hash": "359bb4a54f7c9e104b9d4d121c6ed85e"
+  }
+ ]
+}

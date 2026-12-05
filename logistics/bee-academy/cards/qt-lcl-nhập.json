@@ -1,0 +1,65 @@
+{
+ "deck": "Logistics::Bee Academy::QT LCL::Nhập",
+ "tags": [
+  "logistics::bee",
+  "book::bee-academy",
+  "module::QT03-04"
+ ],
+ "cards": [
+  {
+   "front": "LCL nhập được báo giá theo đơn vị nào?",
+   "back": "LCL (Less than Container Load) — CBM/tấn (W/M (Weight or Measurement))",
+   "extra": "Hàng lẻ chiếm chỗ và nặng không đồng đều nên hãng tính theo đơn vị quy đổi, lấy giá trị lớn hơn giữa thể tích và trọng lượng. Cước vì thế không chỉ phụ thuộc số kiện mà phụ thuộc hàng cồng kềnh hay nặng, nên chủ hàng đóng gói chặt sẽ trả ít hơn đóng hộp rỗng.",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "báo giá theo CBM/tấn (W/M)"
+   ],
+   "hash": "c7ce5390e7146d92692ef101f31291be"
+  },
+  {
+   "front": "Booking LCL nhập được đặt với ai?",
+   "back": "LCL (Less than Container Load) — Agent hoặc co-loader",
+   "extra": "Hàng lẻ phải gom chung với nhiều chủ khác, mà việc gom này do đại lý hoặc co-loader đảm nhận vì họ có quan hệ với hãng tàu và giữ được chỗ trên tàu. Đặt trực tiếp với hãng thường không được chấp nhận vì hãng không nhận lô nhỏ, nên chủ hàng buộc phải đi qua đầu mối gom.",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Booking với agent / co-loader"
+   ],
+   "hash": "ae6555af00163de505fa8574002e73e4"
+  },
+  {
+   "front": "D/O trong LCL nhập được lấy theo gì?",
+   "back": "LCL (Less than Container Load) — D/O (Delivery Order) — Theo House B/L (Bill of Lading)",
+   "extra": "Lệnh giao hàng được cấp dựa trên vận đơn nhà vì đó là chứng từ ghi quan hệ giữa người gom hàng và chủ hàng thật. Vận đơn chủ do hãng tàu cấp chỉ ghi đại lý, nên nếu cầm nó đi lấy hàng sẽ không được giải phóng, và chủ hàng phải xuất trình đúng bộ chứng từ của người gom.",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Lấy D/O theo HBL"
+   ],
+   "hash": "150d7df578eeed6185d0a4ce7988a315"
+  },
+  {
+   "front": "Hàng LCL nhập được nhận tại đâu?",
+   "back": "LCL (Less than Container Load) — Kho CFS (Container Freight Station)",
+   "extra": "Hàng lẻ được dỡ khỏi container và tách theo từng lô tại kho CFS, nên chủ hàng đến đó để nhận chứ không đến bãi container. Vì CFS gom nhiều lô, việc nhận hàng phụ thuộc lịch dỡ chung, nên chủ hàng đến muộn có thể bị tính phí lưu kho tại chính kho này.",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Làm thủ tục nhận hàng tại kho CFS"
+   ],
+   "hash": "e90da5d6cd1eb20ce844702e3e8e6f17"
+  },
+  {
+   "front": "Phí nào cộng thêm vào local charges ở LCL nhập?",
+   "back": "LCL (Less than Container Load) — Phí CFS (Container Freight Station)",
+   "extra": "Phí CFS trả cho việc dỡ hàng ra khỏi container, tách lô và lưu tạm tại kho, nên nó cộng thêm ngoài cước vận tải chính. Đây là khoản dễ bị bỏ sót khi báo giá, khiến chi phí thực tế cao hơn con số ban đầu, nên phải đưa vào bảng local charges ngay từ đầu.",
+   "source": "Bee Academy QT03 — PDF tr.1",
+   "section": "QT03",
+   "tokens": [
+    "Thanh toán local charges, phí CFS"
+   ],
+   "hash": "1772d30fa00942f92a785de319978ca9"
+  }
+ ]
+}

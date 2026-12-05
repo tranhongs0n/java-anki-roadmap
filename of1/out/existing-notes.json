@@ -1,0 +1,970 @@
+[
+ {
+  "noteId": 1795751566578,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which repository supplies the shared framework that every OF1 backend compiles against?",
+   "Back": "<b>of1-core</b>",
+   "Extra": "of1-core holds utilities, HTTP, security, persistence, storage and the server bootstrap. In OF1 it is packaged as JARs and placed on the classpath of Platform, TMS and CRM - it is a library, not a service with its own port.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "873d041f8f902b83",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566579,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "In OF1, what is the difference between the of1-core repository and a backend service?",
+   "Back": "core is a JAR library; backends are separate JVMs",
+   "Extra": "A backend (Platform, TMS, CRM) is its own process with its own port and datasource. core has no port and no database of its own - fixing a bug in core changes nothing until each consumer is rebuilt and repackaged with the new JAR.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "f7842925f6f7ee81",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566580,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which OF1 repository hosts the UI shell that loads the other frontends?",
+   "Back": "<b>of1-platform</b> (webui/host)",
+   "Extra": "The host owns routing, session, menu and the shared Module Federation scope. In OF1 the platform UI is compiled from source into the host, so there is no separate platform-UI dev server to start.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "196077469d411467",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566581,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "How many runtime processes must be up for the local OF1 stack to be usable?",
+   "Back": "<b>Six</b>: 3 backends + 2 remotes + 1 host",
+   "Extra": "Platform (:7080), TMS (:7086), CRM (:7083), TMS remote (:3006), CRM remote (:3003), host (:8080). In OF1 each is a separate terminal; a missing remote leaves the shell alive but the plugin never loads.",
+   "Source": "D:/erp-overview 1/erp-overview/local-setup.md",
+   "CardKey": "ba0a312b19b18eb4",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566582,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which port does the OF1 UI host serve on locally, and why does that port matter to Keycloak?",
+   "Back": "<b>8080</b> - it must be an allowed redirect origin",
+   "Extra": "The host is the OIDC redirect target, so the Keycloak client of1-web needs http://localhost:8080/* as a valid redirect URI and web origin. In OF1 changing the host port without updating the client produces 'Invalid parameter: redirect_uri'.",
+   "Source": "D:/erp-overview 1/erp-overview/local-setup.md",
+   "CardKey": "2d5993307d023f98",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566583,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which four PostgreSQL databases does the local OF1 stack use?",
+   "Back": "datatpdb, of1_hrm_db, datatp_tms_db, datatp_crm_db",
+   "Extra": "Platform owns datatpdb and of1_hrm_db, TMS owns datatp_tms_db, CRM owns datatp_crm_db. In OF1 the split follows business blocks, not tenants: HRM is a separate database inside the same Platform JVM.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "8ae8401855b0cf45",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566584,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "What assembles the OF1 frontend out of separately built bundles at runtime?",
+   "Back": "<b>Module Federation</b>",
+   "Extra": "The host exposes a shared scope (React, core libs, session) and loads remote entries at /platform/plugin/<service>/webui/init.js. In OF1 the remotes are separate dev servers, so a broken remote breaks the plugin, not the whole shell.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "5030045132b93ea5",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566585,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which component issues the tokens the browser and backends present to OF1 APIs?",
+   "Back": "<b>Keycloak</b>, realm BeeCorp",
+   "Extra": "Login is Authorization Code + PKCE with the public client of1-web; backends validate the JWT and check issuer/audience. In OF1 Keycloak runs outside the local stack, so a VPN is required even when every local process is up.",
+   "Source": "D:/erp-overview 1/erp-overview/local-setup.md",
+   "CardKey": "4f988f568ba78029",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566586,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "How does an OF1 backend prove which company a request belongs to?",
+   "Back": "The <code>DATATP-COMPANY</code> header",
+   "Extra": "The browser sends the selected company on every API call; the backend reads it into company context before authorisation. In OF1 the older DATATP-USER-INFO header caused 'no permission' errors when a stale core JAR still read it.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "33a3fad6c720b49f",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566587,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which build tool compiles the Java side of OF1, and how many builds does a full stack need?",
+   "Back": "Gradle multi-project, one build per repository",
+   "Extra": "There is no aggregate build at the workspace root: you run gradle -p of1-core, then -p of1-platform, then -p of1-tms / -p of1-crm. In OF1 dependency direction is why the order cannot be shuffled.",
+   "Source": "D:/erp-overview 1/erp-overview/local-setup.md",
+   "CardKey": "0979a78e2f49f4df",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566588,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which tool applies database schema changes when an OF1 backend starts?",
+   "Back": "<b>Liquibase</b>",
+   "Extra": "Each backend runs its changesets at startup and records them in DATABASECHANGELOG; the lock table is why a missing grant fails the boot. In OF1 CRM reported 262 applied changesets and 0 new on a healthy start.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "77779ec23e4b8e36",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566589,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "What carries asynchronous integration between OF1 services?",
+   "Back": "<b>Kafka</b> (topics, producers, consumers)",
+   "Extra": "Events flow outside the request cycle; a backend can be healthy while no consumer is connected. In OF1 several producers/consumers are switched off locally by runtime flags, so event behaviour is untested by default.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "4945226434a97c77",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566590,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "What does the S3 integration store in OF1?",
+   "Back": "Attachments and generated files",
+   "Extra": "Storage is an object store, not a relational database: losing S3 credentials breaks uploads and previews while every health endpoint still says UP. In OF1 storage credentials are a separate secret from the database credentials.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "a12bed04593be0ea",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566591,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Why is a green /actuator/health not proof that an OF1 backend works?",
+   "Back": "It ignores cron, migration and integration state",
+   "Extra": "Health answers whether the web layer is up. In OF1 a CRM process reported health UP while its scheduler failed with 'permission denied for table shedlock' and migrations could not take the changelog lock.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "d402a9d68804df65",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566592,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which bundler builds the OF1 host and the CRM remote?",
+   "Back": "<b>Rsbuild</b> (Rspack)",
+   "Extra": "Rsbuild is the Rspack-based toolchain used for the host and CRM; the TMS remote still uses webpack 5. In OF1 the two frontends therefore have different dev-server configs, which is why proxy rewrites differ per plugin.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "d1276e3fc3d0b09f",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566593,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "What does 'polyrepo' mean for the OF1 workspace?",
+   "Back": "One Git repository and one build per module",
+   "Extra": "The workspace folder is not a Git repository; you run Git inside each subfolder and each has its own settings.gradle. In OF1 this is why a branch change must be made repo by repo and can leave artifacts from different branches mixed.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "37128468abf2d7b5",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566594,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which two headers/tokens does a browser request carry into an OF1 domain API?",
+   "Back": "A user JWT plus <code>DATATP-COMPANY</code>",
+   "Extra": "Authentication says who the user is; the company header says which tenant context to authorise against. In OF1 an ACL load happens right after login, before any domain screen can request data.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "ed6fb43aacdb294e",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751566595,
+  "deck": "10 OF1 Stack::00 Big Picture",
+  "fields": {
+   "Front": "Which OF1 backend do TMS and CRM call over HTTP/RPC, and for what?",
+   "Back": "Platform (:7080), for shared services",
+   "Extra": "Company resolution, account and permission data live in Platform; TMS and CRM hold their own business data. In OF1 that call is made with a service token, so a missing service-client secret surfaces as HTTP 500 during company resolution.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "447a682f5c896541",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::00-big-picture"
+  ]
+ },
+ {
+  "noteId": 1795751571197,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "What does settings.gradle declare in a Gradle multi-project build?",
+   "Back": "The root project name and the included subprojects",
+   "Extra": "settings.gradle runs before any build script and defines which projects exist; each included project then gets its own build.gradle. In OF1 every repo has its own settings.gradle, which is why the workspace root cannot build the system in one command.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/multi_project_builds.html",
+   "CardKey": "473422b8e80aa094",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571198,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "How does include('services:api') map to a directory on disk?",
+   "Back": "<code>./services/api</code>, relative to the root project",
+   "Extra": "A project path uses ':' as separator and by default mirrors the directory layout. In OF1 this is why the Gradle project name can differ from the folder name only when a project descriptor overrides projectDir.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/multi_project_builds.html",
+   "CardKey": "080f7f23bf25e890",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571199,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "Which three things can a project descriptor in settings.gradle change?",
+   "Back": "name, projectDir, buildFileName",
+   "Extra": "project(':app').projectDir = file('custom/app') moves the project; buildFileName renames its build script. In OF1 a module whose directory name differs from its Gradle name is exactly this mapping, not a broken checkout.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/multi_project_builds.html",
+   "CardKey": "c2e8c2b9170b7a1b",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571200,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "Is a build.gradle at the root of a multi-project build required?",
+   "Back": "No - root build logic is optional",
+   "Extra": "The root project can be empty apart from settings.gradle; each subproject supplies its own plugins and dependencies. In OF1 the root of each repository carries shared configuration, but the buildable units are the modules it includes.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/multi_project_builds.html",
+   "CardKey": "d26ccc4803d0eeed",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571201,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "Which two JVM processes does a single gradle command start?",
+   "Back": "The Gradle client and the Gradle daemon",
+   "Extra": "The client lives for one invocation and streams output; the daemon is long-lived and runs the build. In OF1 a slow first build followed by fast ones is the daemon being reused, and `gradle --stop` releases its ~1-2 GB of heap.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html",
+   "CardKey": "b1b039d50645b7b6",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571202,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "When does Gradle start a new daemon instead of reusing one?",
+   "Back": "When the Java home or JVM args differ",
+   "Extra": "Reuse requires an identical Java home and identical JVM arguments such as org.gradle.jvmargs. In OF1 changing -Xmx for the build silently spawns a second daemon, so the old heap stays allocated until it idles out or is stopped.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html",
+   "CardKey": "bba947e12f882cb4",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571203,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "What makes the Gradle daemon faster than starting a fresh JVM per build?",
+   "Back": "Cached state, JIT warm-up and file watching",
+   "Extra": "The daemon keeps project information and incremental state, benefits from runtime optimisation, and watches the file system to decide what changed. In OF1 that is why the second `gradle -p of1-core jar` after an edit is far quicker than the first.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html",
+   "CardKey": "50ca39ba6eba9b5e",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571204,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "Which JVM does the daemon run on if nothing is configured?",
+   "Back": "The same JVM that launched the client",
+   "Extra": "Precedence is org.gradle.java.home, then tooling API requests, then daemon JVM toolchains, else the client's JVM. In OF1 that means JAVA_HOME decides both the build JVM and the default compile JVM unless a toolchain overrides it.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/gradle_daemon.html",
+   "CardKey": "e050d58fba028c3c",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571205,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "What is a Java toolchain in Gradle?",
+   "Back": "The javac/java/javadoc set for one language version",
+   "Extra": "Declaring java { toolchain { languageVersion = JavaLanguageVersion.of(21) } } makes the build pick a JDK 21 installation instead of whatever runs Gradle. In OF1 this is how a repo pinned to 21 still builds on a machine whose default JVM is newer.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/toolchains.html",
+   "CardKey": "4f79428ff93682e7",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571206,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "Why does Gradle recommend options.release over sourceCompatibility?",
+   "Back": "It compiles against that JDK's API surface",
+   "Extra": "sourceCompatibility only sets the class-file target, so newer APIs still compile and then fail at runtime. In OF1 mixing a JDK 25 toolchain with release 21 is the safe way to keep bytecode loadable by the 21 runtime.",
+   "Source": "https://docs.gradle.org/8.14.3/userguide/toolchains.html",
+   "CardKey": "f43f0f4c4ea5ea45",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571207,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "What happens when a repository has no Gradle wrapper at its root?",
+   "Back": "The installed <code>gradle</code> version decides the build",
+   "Extra": "Without gradlew the version is whatever is on PATH, which is why the blueprint pins 8.14.3 globally. In OF1 a machine with Gradle 9 would fail on removed plugin APIs with no file in the repo to blame.",
+   "Source": "D:/erp-overview 1/erp-overview/local-setup.md",
+   "CardKey": "fa94b3a9f2d277dc",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751571208,
+  "deck": "10 OF1 Stack::01 Build and Runtime::01 Gradle Multi-Project",
+  "fields": {
+   "Front": "What does publishToMavenLocal put on the machine, and where?",
+   "Back": "The project's artifacts, into ~/.m2/repository",
+   "Extra": "It installs JARs and POMs into the local Maven cache so other builds resolve them without a remote registry. In OF1 core is published this way before Platform is built, which is why a core change needs a republish, not just a rebuild.",
+   "Source": "D:/erp-overview 1/erp-overview/local-setup.md",
+   "CardKey": "3d9b23d39966745f",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::01-build-and-runtime",
+   "topic::01-gradle-multi-project"
+  ]
+ },
+ {
+  "noteId": 1795751807767,
+  "deck": "10 OF1 Stack::02 Data Layer::01 PostgreSQL",
+  "fields": {
+   "Front": "What does PostgreSQL's MVCC let a reader do that a table lock would not allow?",
+   "Back": "Read a consistent snapshot without blocking writers",
+   "Extra": "Multi-version concurrency control keeps old row versions so a SELECT sees the state as of its snapshot instead of waiting for a writer to commit. In OF1 this is why a long report query does not freeze the screens writing bills.",
+   "Source": "https://www.postgresql.org/docs/17/mvcc-intro.html",
+   "CardKey": "cc5bdc36b29d6e6b",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::01-postgresql"
+  ]
+ },
+ {
+  "noteId": 1795751807768,
+  "deck": "10 OF1 Stack::02 Data Layer::01 PostgreSQL",
+  "fields": {
+   "Front": "What is PostgreSQL's default transaction isolation level?",
+   "Back": "<b>Read Committed</b>",
+   "Extra": "Each statement sees a fresh snapshot of committed data, so two identical SELECTs in one transaction can return different rows. In OF1 this default explains a read that looks inconsistent between two service calls in the same request.",
+   "Source": "https://www.postgresql.org/docs/17/transaction-iso.html",
+   "CardKey": "fbb105eadeac0cdf",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::01-postgresql"
+  ]
+ },
+ {
+  "noteId": 1795751807769,
+  "deck": "10 OF1 Stack::02 Data Layer::01 PostgreSQL",
+  "fields": {
+   "Front": "What does REPEATABLE READ give you in PostgreSQL that Read Committed does not?",
+   "Back": "One snapshot for the whole transaction",
+   "Extra": "Every statement in the transaction sees the same view, so non-repeatable reads disappear; a conflicting concurrent update raises a serialization failure instead. In OF1 a multi-statement read that must be consistent needs this level or one query.",
+   "Source": "https://www.postgresql.org/docs/17/transaction-iso.html",
+   "CardKey": "e090c39211da2589",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::01-postgresql"
+  ]
+ },
+ {
+  "noteId": 1795751807770,
+  "deck": "10 OF1 Stack::02 Data Layer::01 PostgreSQL",
+  "fields": {
+   "Front": "What is a PostgreSQL advisory lock for?",
+   "Back": "An application-level lock on an arbitrary key",
+   "Extra": "It is not tied to a table or row; the application chooses a number and coordinates itself. In OF1 this is the natural tool for jobs that must run once across several instances, which is why shedlock-style tables exist in the same role.",
+   "Source": "https://www.postgresql.org/docs/17/explicit-locking.html",
+   "CardKey": "06e37992c6e5ef69",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::01-postgresql"
+  ]
+ },
+ {
+  "noteId": 1795751807771,
+  "deck": "10 OF1 Stack::02 Data Layer::01 PostgreSQL",
+  "fields": {
+   "Front": "What is the difference between a PostgreSQL role and a privilege?",
+   "Back": "A role is an identity; privileges are what it may do",
+   "Extra": "GRANT attaches SELECT/INSERT/UPDATE/DDL rights to a role, and roles can be members of other roles to bundle them. In OF1 the CRM 'permission denied for table' errors are missing privileges on a role, not a missing role.",
+   "Source": "https://www.postgresql.org/docs/17/sql-grant.html",
+   "CardKey": "a1796dedab52f3c3",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::01-postgresql"
+  ]
+ },
+ {
+  "noteId": 1795751807772,
+  "deck": "10 OF1 Stack::02 Data Layer::01 PostgreSQL",
+  "fields": {
+   "Front": "Why can a database user pass health checks but fail cron jobs?",
+   "Back": "Health does not touch the scheduler tables",
+   "Extra": "A health endpoint opens a connection and runs the simplest query; a cron job needs INSERT/UPDATE on its own lock and history tables. In OF1 CRM reported UP while failing on shedlock and crm_cron_job_run_record - the grant, not the connection, was missing.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "406e0e47941ba079",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::01-postgresql"
+  ]
+ },
+ {
+  "noteId": 1795751812210,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "What are the four JPA entity lifecycle states?",
+   "Back": "new, managed, detached, removed",
+   "Extra": "A new entity is unknown to any persistence context; managed is tracked; detached was tracked but its context closed; removed is scheduled for DELETE. In OF1 the state decides whether a field change reaches the database without an explicit update call.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "9ffc6d2c527d36b5",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812211,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "What is the JPA persistence context?",
+   "Back": "A per-EntityManager first-level cache of managed entities",
+   "Extra": "Loading the same row twice in one context returns the same instance, and identity is guaranteed inside it. In OF1 each request usually gets one context, which is why two services loading the same entity in one transaction cannot disagree.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "b562c82906c51b55",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812212,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "How does Hibernate detect that a managed entity changed without an update call?",
+   "Back": "Dirty checking against a loaded snapshot",
+   "Extra": "At flush time the current field values are compared with the snapshot taken when the entity was loaded. In OF1 this is why mutating a loaded entity inside a transaction persists even when nobody calls save().",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "fe50b440ca92b5ea",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812213,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "When does Hibernate flush the persistence context?",
+   "Back": "Before a query on affected tables, on commit, or explicitly",
+   "Extra": "Flush writes pending changes as SQL but does not commit them. In OF1 a query that must see earlier in-transaction changes either relies on auto-flush or calls flush() to force the write order.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "db80123a8cdb2075",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812214,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "What is the N+1 select problem?",
+   "Back": "One query for parents, then one per child",
+   "Extra": "A lazy association touched inside a loop issues a query per row, so a 200-row list costs 201 round trips. In OF1 grid loads widen this: the fix is a fetch join or batch fetching, chosen per query, not globally.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "981f519497761256",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812215,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "What does the Hibernate dialect control?",
+   "Back": "The SQL syntax and features used for a database",
+   "Extra": "Pagination syntax, identity columns and function names all come from the dialect; Hibernate 6 can detect it from the connection. In OF1 a wrong dialect shows up as invalid SQL at startup, not as a data error later.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "79d2ef3ed9df9f4f",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812216,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "Why does saving a detached entity behave as a merge rather than an insert?",
+   "Back": "Merge copies state onto a managed instance",
+   "Extra": "The detached object has an id, so the context loads the managed row and copies the fields across before flushing. In OF1 a merge of a stale detached object silently overwrites columns that another transaction changed.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "b7047afa1cae9e12",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751812217,
+  "deck": "10 OF1 Stack::02 Data Layer::02 JPA and Hibernate",
+  "fields": {
+   "Front": "What does orphanRemoval=true do on a collection mapping?",
+   "Back": "Deletes the child when it leaves the collection",
+   "Extra": "Without it, removing a child from the list only nulls the foreign key or leaves the row. In OF1 this is the difference between detaching a line item and actually deleting it, and it is why the mapping is chosen deliberately.",
+   "Source": "https://docs.jboss.org/hibernate/orm/6.6/userguide/html_single/Hibernate_User_Guide.html",
+   "CardKey": "005c4228fd766181",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::02-jpa-and-hibernate"
+  ]
+ },
+ {
+  "noteId": 1795751816679,
+  "deck": "10 OF1 Stack::02 Data Layer::03 Liquibase",
+  "fields": {
+   "Front": "What uniquely identifies a Liquibase changeset?",
+   "Back": "author + id, plus the changelog file path",
+   "Extra": "The pair author:id is only unique inside one changelog file, so the same pair in another file is a different changeset. In OF1 this is why copying a changeset between files re-runs it, while editing one in place is detected as a checksum change instead.",
+   "Source": "https://docs.liquibase.com/concepts/changelogs/changeset.html",
+   "CardKey": "d36b97a4cb6af44c",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::03-liquibase"
+  ]
+ },
+ {
+  "noteId": 1795751816680,
+  "deck": "10 OF1 Stack::02 Data Layer::03 Liquibase",
+  "fields": {
+   "Front": "What is the basic unit of change in a Liquibase changelog?",
+   "Back": "The <b>changeset</b>",
+   "Extra": "A changeset holds one or more change types such as createTable or addColumn, and is applied as a unit. In OF1 CRM reported 262 applied changesets - the count is changesets, not tables, so it says nothing about row counts.",
+   "Source": "https://docs.liquibase.com/concepts/changelogs/changeset.html",
+   "CardKey": "22a9d72667a18571",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::03-liquibase"
+  ]
+ },
+ {
+  "noteId": 1795751816681,
+  "deck": "10 OF1 Stack::02 Data Layer::03 Liquibase",
+  "fields": {
+   "Front": "Which table records which changesets have already run?",
+   "Back": "<b>DATABASECHANGELOG</b>",
+   "Extra": "Each applied changeset gets a row with its id, author, filename, checksum and timestamp. In OF1 a DBA can answer 'did the migration run?' by counting rows here, without reading application logs.",
+   "Source": "https://docs.liquibase.com/concepts/changelogs/changeset.html",
+   "CardKey": "f063e920c729e6de",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::03-liquibase"
+  ]
+ },
+ {
+  "noteId": 1795751816682,
+  "deck": "10 OF1 Stack::02 Data Layer::03 Liquibase",
+  "fields": {
+   "Front": "What is DATABASECHANGELOGLOCK for?",
+   "Back": "Ensuring only one instance migrates at a time",
+   "Extra": "A runner takes the lock row before applying changesets, so two starting backends cannot race the same DDL. In OF1 CRM startup failed with 'permission denied for table databasechangeloglock' - the user could read the schema but not take the lock.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "50719741ccd5d8b5",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::03-liquibase"
+  ]
+ },
+ {
+  "noteId": 1795751816683,
+  "deck": "10 OF1 Stack::02 Data Layer::03 Liquibase",
+  "fields": {
+   "Front": "What happens when a changeset's checksum no longer matches the recorded one?",
+   "Back": "Validation fails and startup stops",
+   "Extra": "Liquibase treats an edited applied changeset as a different change and refuses to guess. In OF1 the correct response is a new changeset, not editing history and not disabling validation to get past it.",
+   "Source": "https://docs.liquibase.com/concepts/changelogs/changeset.html",
+   "CardKey": "f76a694c24aab0eb",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::03-liquibase"
+  ]
+ },
+ {
+  "noteId": 1795751816684,
+  "deck": "10 OF1 Stack::02 Data Layer::03 Liquibase",
+  "fields": {
+   "Front": "Why can a failed migration keep failing after the code is fixed?",
+   "Back": "The lock row stays held or marked",
+   "Extra": "A crashed run can leave DATABASECHANGELOGLOCK locked, so every later attempt waits or errors regardless of the DDL. In OF1 that presents as a backend that never becomes healthy, with the real cause one table away from the error message.",
+   "Source": "D:/erp-overview 1/erp-overview/overview.md",
+   "CardKey": "93ead915c525b396",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::03-liquibase"
+  ]
+ },
+ {
+  "noteId": 1795751821179,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "What does @Transactional(propagation = REQUIRED) do when a transaction already exists?",
+   "Back": "Joins it; otherwise starts a new one",
+   "Extra": "REQUIRED is the default, so nested service calls share one physical transaction and one commit point. In OF1 this is why a failure in an inner service rolls back the whole request rather than part of it.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/tx-propagation.html",
+   "CardKey": "b05957ee4f7ce533",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821180,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "What does readOnly = true on @Transactional actually change?",
+   "Back": "A hint to skip dirty checking and use a read-only connection",
+   "Extra": "Hibernate sets FlushMode.MANUAL so it does not try to write, and some drivers route to a replica. In OF1 marking a reporting method read-only prevents an accidental managed-entity change from being flushed.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+   "CardKey": "5ecabfeecf4ac3db",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821181,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "Why does calling a @Transactional method from another method in the same class skip the transaction?",
+   "Back": "The call bypasses the Spring proxy",
+   "Extra": "Spring wraps the bean and applies the interceptor only on calls that enter through the proxy. In OF1 an internal this.save() therefore runs in whatever transaction the caller has, often none - a classic silent bug.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+   "CardKey": "1afb319f0f0da77c",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821182,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "By default, which exceptions cause a Spring transaction to roll back?",
+   "Back": "Runtime exceptions and Errors only",
+   "Extra": "Checked exceptions commit unless rollbackFor lists them. In OF1 a checked exception thrown after a write leaves the row committed, which looks like a half-applied operation to the user.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+   "CardKey": "8bc9c4369d9b526c",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821183,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "What binds a transaction to a specific database in a multi-datasource application?",
+   "Back": "The PlatformTransactionManager bean",
+   "Extra": "Each datasource needs its own transaction manager, and @Transactional picks one (by qualifier or by being the only candidate). In OF1 TMS has tmsTransactionManager, so a method annotated without qualification uses the wrong database.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative/annotations.html",
+   "CardKey": "da8dbf9e0835b5d8",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821184,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "What does a single @Transactional method spanning two datasources give you?",
+   "Back": "No atomicity - two independent transactions",
+   "Extra": "Spring commits each manager separately, so a failure after the first commit leaves partial data; distributed transactions need XA or a saga. In OF1 Platform writes to datatpdb and of1_hrm_db in one request, which is exactly this boundary.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction.html",
+   "CardKey": "387c820a030618b5",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821185,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "What does transaction isolation on @Transactional control?",
+   "Back": "The isolation level applied to the physical connection",
+   "Extra": "It is a per-transaction request to the database, and the driver may ignore it. In OF1 the default is left at the PostgreSQL level (Read Committed) unless a method asks for more.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction.html",
+   "CardKey": "e8f06403d0f59579",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ },
+ {
+  "noteId": 1795751821186,
+  "deck": "10 OF1 Stack::02 Data Layer::04 Datasources and Transactions",
+  "fields": {
+   "Front": "Why does a @Transactional method run its query but the write disappear?",
+   "Back": "The transaction rolled back or was never started",
+   "Extra": "Check three things in order: was the call made through the proxy, was the exception checked (no rollback by default), and does the method use the right transaction manager. In OF1 that order resolves most 'the save did nothing' reports.",
+   "Source": "https://docs.spring.io/spring-framework/reference/data-access/transaction.html",
+   "CardKey": "7f9fee21a51f9775",
+   "Example": ""
+  },
+  "tags": [
+   "roadmap::of1",
+   "sec::02-data-layer",
+   "topic::04-datasources-and-transactions"
+  ]
+ }
+]
